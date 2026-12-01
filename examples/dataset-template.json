@@ -1,0 +1,2512 @@
+{
+  "schema_version": 1,
+  "title": "中国车型方法演示与奥迪 A3 公开标称值小样本",
+  "sources": [
+    {
+      "id": "synthetic-method",
+      "institution": "项目维护者（合成演示）",
+      "url": "about:blank",
+      "locator": "examples/generate_demo.py：演示参数；并非公开统计或实测",
+      "year": 2025,
+      "region": "中国示例地区",
+      "unit": "kg CO2e/L、kg CO2e/kWh、CNY、km、人、t",
+      "boundary": "使用阶段；燃料假定因子与电力假定因子仅用于方法演示",
+      "reuse": "本项目原创合成数据，CC0-1.0"
+    },
+    {
+      "id": "audi-a3-brochure",
+      "institution": "一汽奥迪官网",
+      "url": "https://www.audi.cn/content/dam/OneWeb/faw_vw/pdf/2025/A3_Sportback_%E8%BD%A6%E5%9E%8B%E6%8A%98%E9%A1%B5.pdf",
+      "locator": "第 1 页底部装备价格表；新奥迪 A3 Sportback 35 TFSI；飞驰悦享型/飞驰尊享型两列；WLTC 燃料消耗量及最大允许总重量两行",
+      "year": "官网目录 2025；车型年款待核实；访问 2026-12-01",
+      "region": "中国市场",
+      "unit": "L/100 km、kg",
+      "boundary": "厂商标称 WLTC 油耗及最大允许总质量；不含制造排放或真实道路运营实测",
+      "reuse": "原始资料版权归原权利人；未确认再分发许可，本仓库仅保存少量事实数值和官方入口，不分发原 PDF"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "sedan",
+      "name": "示例汽油轿车",
+      "original_name": "示例汽油轿车",
+      "model_year": 2025,
+      "category": "乘用车",
+      "subtype": null,
+      "body": "轿车",
+      "mass_class": null,
+      "structure": "轿车",
+      "powertrain": "汽油",
+      "gross_mass_kg": null,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "electric-sedan",
+      "name": "示例纯电轿车",
+      "original_name": "示例纯电轿车",
+      "model_year": 2025,
+      "category": "乘用车",
+      "subtype": null,
+      "body": "轿车",
+      "mass_class": null,
+      "structure": "轿车",
+      "powertrain": "纯电",
+      "gross_mass_kg": null,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "electricity": 14
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "suv",
+      "name": "示例家用 SUV",
+      "original_name": "示例家用 SUV",
+      "model_year": 2025,
+      "category": "乘用车",
+      "subtype": null,
+      "body": "SUV",
+      "mass_class": null,
+      "structure": "SUV",
+      "powertrain": "汽油",
+      "gross_mass_kg": null,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "gasoline": 8
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "electric-suv",
+      "name": "示例纯电 SUV",
+      "original_name": "示例纯电 SUV",
+      "model_year": 2025,
+      "category": "乘用车",
+      "subtype": null,
+      "body": "SUV",
+      "mass_class": null,
+      "structure": "SUV",
+      "powertrain": "纯电",
+      "gross_mass_kg": null,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "electricity": 18
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "mpv",
+      "name": "示例家用 MPV",
+      "original_name": "示例家用 MPV",
+      "model_year": 2025,
+      "category": "乘用车",
+      "subtype": null,
+      "body": "MPV",
+      "mass_class": null,
+      "structure": "MPV",
+      "powertrain": "汽油",
+      "gross_mass_kg": null,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "gasoline": 9
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "light-truck",
+      "name": "示例城市配送轻卡",
+      "original_name": "示例城市配送轻卡",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "货车",
+      "body": "载货车",
+      "mass_class": "轻卡",
+      "structure": "普通载货",
+      "powertrain": "纯电",
+      "gross_mass_kg": 4495,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "electricity": 38
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "medium-truck",
+      "name": "示例城际中卡",
+      "original_name": "示例城际中卡",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "货车",
+      "body": "载货车",
+      "mass_class": "中卡",
+      "structure": "普通载货",
+      "powertrain": "柴油",
+      "gross_mass_kg": 11990,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "diesel": 18
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "heavy-truck",
+      "name": "示例重型载货车",
+      "original_name": "示例重型载货车",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "货车",
+      "body": "载货车",
+      "mass_class": "重卡",
+      "structure": "普通载货",
+      "powertrain": "柴油",
+      "gross_mass_kg": 25000,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "diesel": 30
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "tractor",
+      "name": "示例重型半挂牵引车",
+      "original_name": "示例重型半挂牵引车",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "货车",
+      "body": "牵引车",
+      "mass_class": "重卡",
+      "structure": "半挂牵引车",
+      "powertrain": "柴油",
+      "gross_mass_kg": 49000,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "diesel": 35
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "bus",
+      "name": "示例商用客车",
+      "original_name": "示例商用客车",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "客车",
+      "body": "客车",
+      "mass_class": null,
+      "structure": "客车",
+      "powertrain": "纯电",
+      "gross_mass_kg": 18000,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "electricity": 75
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "hev-sedan",
+      "name": "示例轿车 · 油电混动 HEV",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "乘用车",
+      "subtype": null,
+      "body": "轿车",
+      "mass_class": null,
+      "structure": "轿车",
+      "powertrain": "油电混动 HEV",
+      "gross_mass_kg": null,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "gasoline": 5.2
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "phev-sedan",
+      "name": "示例轿车 · 插电混动 PHEV",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "乘用车",
+      "subtype": null,
+      "body": "轿车",
+      "mass_class": null,
+      "structure": "轿车",
+      "powertrain": "插电混动 PHEV",
+      "gross_mass_kg": null,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "gasoline": 2.6,
+        "electricity": 7.7
+      },
+      "energy_units": {
+        "gasoline": "L",
+        "electricity": "kWh"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "hev-suv",
+      "name": "示例SUV · 油电混动 HEV",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "乘用车",
+      "subtype": null,
+      "body": "SUV",
+      "mass_class": null,
+      "structure": "SUV",
+      "powertrain": "油电混动 HEV",
+      "gross_mass_kg": null,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "gasoline": 6.4
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "phev-suv",
+      "name": "示例SUV · 插电混动 PHEV",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "乘用车",
+      "subtype": null,
+      "body": "SUV",
+      "mass_class": null,
+      "structure": "SUV",
+      "powertrain": "插电混动 PHEV",
+      "gross_mass_kg": null,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "gasoline": 3.2,
+        "electricity": 9.9
+      },
+      "energy_units": {
+        "gasoline": "L",
+        "electricity": "kWh"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "electric-mpv",
+      "name": "示例MPV · 纯电",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "乘用车",
+      "subtype": null,
+      "body": "MPV",
+      "mass_class": null,
+      "structure": "MPV",
+      "powertrain": "纯电",
+      "gross_mass_kg": null,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "electricity": 22
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "hev-mpv",
+      "name": "示例MPV · 油电混动 HEV",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "乘用车",
+      "subtype": null,
+      "body": "MPV",
+      "mass_class": null,
+      "structure": "MPV",
+      "powertrain": "油电混动 HEV",
+      "gross_mass_kg": null,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "gasoline": 7.2
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "phev-mpv",
+      "name": "示例MPV · 插电混动 PHEV",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "乘用车",
+      "subtype": null,
+      "body": "MPV",
+      "mass_class": null,
+      "structure": "MPV",
+      "powertrain": "插电混动 PHEV",
+      "gross_mass_kg": null,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "gasoline": 3.6,
+        "electricity": 12.1
+      },
+      "energy_units": {
+        "gasoline": "L",
+        "electricity": "kWh"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "ice-light-truck",
+      "name": "示例轻卡 · 柴油",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "货车",
+      "body": "载货车",
+      "mass_class": "轻卡",
+      "structure": "普通载货",
+      "powertrain": "柴油",
+      "gross_mass_kg": 4495,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "diesel": 11
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "hev-light-truck",
+      "name": "示例轻卡 · 油电混动 HEV",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "货车",
+      "body": "载货车",
+      "mass_class": "轻卡",
+      "structure": "普通载货",
+      "powertrain": "油电混动 HEV",
+      "gross_mass_kg": 4495,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "diesel": 8.8
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "phev-light-truck",
+      "name": "示例轻卡 · 插电混动 PHEV",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "货车",
+      "body": "载货车",
+      "mass_class": "轻卡",
+      "structure": "普通载货",
+      "powertrain": "插电混动 PHEV",
+      "gross_mass_kg": 4495,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "diesel": 4.4,
+        "electricity": 20.9
+      },
+      "energy_units": {
+        "diesel": "L",
+        "electricity": "kWh"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "electric-medium-truck",
+      "name": "示例中卡 · 纯电",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "货车",
+      "body": "载货车",
+      "mass_class": "中卡",
+      "structure": "普通载货",
+      "powertrain": "纯电",
+      "gross_mass_kg": 11990,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "electricity": 65
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "hev-medium-truck",
+      "name": "示例中卡 · 油电混动 HEV",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "货车",
+      "body": "载货车",
+      "mass_class": "中卡",
+      "structure": "普通载货",
+      "powertrain": "油电混动 HEV",
+      "gross_mass_kg": 11990,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "diesel": 14.4
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "phev-medium-truck",
+      "name": "示例中卡 · 插电混动 PHEV",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "货车",
+      "body": "载货车",
+      "mass_class": "中卡",
+      "structure": "普通载货",
+      "powertrain": "插电混动 PHEV",
+      "gross_mass_kg": 11990,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "diesel": 7.2,
+        "electricity": 35.75
+      },
+      "energy_units": {
+        "diesel": "L",
+        "electricity": "kWh"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "electric-heavy-truck",
+      "name": "示例重型载货车 · 纯电",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "货车",
+      "body": "载货车",
+      "mass_class": "重卡",
+      "structure": "普通载货",
+      "powertrain": "纯电",
+      "gross_mass_kg": 25000,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "electricity": 115
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "hev-heavy-truck",
+      "name": "示例重型载货车 · 油电混动 HEV",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "货车",
+      "body": "载货车",
+      "mass_class": "重卡",
+      "structure": "普通载货",
+      "powertrain": "油电混动 HEV",
+      "gross_mass_kg": 25000,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "diesel": 24.0
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "phev-heavy-truck",
+      "name": "示例重型载货车 · 插电混动 PHEV",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "货车",
+      "body": "载货车",
+      "mass_class": "重卡",
+      "structure": "普通载货",
+      "powertrain": "插电混动 PHEV",
+      "gross_mass_kg": 25000,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "diesel": 12.0,
+        "electricity": 63.25
+      },
+      "energy_units": {
+        "diesel": "L",
+        "electricity": "kWh"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "electric-tractor",
+      "name": "示例重型半挂牵引车 · 纯电",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "货车",
+      "body": "牵引车",
+      "mass_class": "重卡",
+      "structure": "半挂牵引车",
+      "powertrain": "纯电",
+      "gross_mass_kg": 49000,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "electricity": 145
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "hev-tractor",
+      "name": "示例重型半挂牵引车 · 油电混动 HEV",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "货车",
+      "body": "牵引车",
+      "mass_class": "重卡",
+      "structure": "半挂牵引车",
+      "powertrain": "油电混动 HEV",
+      "gross_mass_kg": 49000,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "diesel": 28.0
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "phev-tractor",
+      "name": "示例重型半挂牵引车 · 插电混动 PHEV",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "货车",
+      "body": "牵引车",
+      "mass_class": "重卡",
+      "structure": "半挂牵引车",
+      "powertrain": "插电混动 PHEV",
+      "gross_mass_kg": 49000,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "diesel": 14.0,
+        "electricity": 79.75
+      },
+      "energy_units": {
+        "diesel": "L",
+        "electricity": "kWh"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "ice-bus",
+      "name": "示例商用客车 · 柴油",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "客车",
+      "body": "客车",
+      "mass_class": null,
+      "structure": "客车",
+      "powertrain": "柴油",
+      "gross_mass_kg": 18000,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "diesel": 28
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "hev-bus",
+      "name": "示例商用客车 · 油电混动 HEV",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "客车",
+      "body": "客车",
+      "mass_class": null,
+      "structure": "客车",
+      "powertrain": "油电混动 HEV",
+      "gross_mass_kg": 18000,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "diesel": 22.4
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "phev-bus",
+      "name": "示例商用客车 · 插电混动 PHEV",
+      "original_name": "假想动力对照（非在售车型）",
+      "model_year": 2025,
+      "category": "商用车",
+      "subtype": "客车",
+      "body": "客车",
+      "mass_class": null,
+      "structure": "客车",
+      "powertrain": "插电混动 PHEV",
+      "gross_mass_kg": 18000,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "合成示例；实际规格待核实",
+      "energy_per_100km": {
+        "diesel": 11.2,
+        "electricity": 41.25
+      },
+      "energy_units": {
+        "diesel": "L",
+        "electricity": "kWh"
+      },
+      "energy_kind": "合成示例",
+      "consumption_basis": "合成",
+      "test_cycle": "合成统一运行工况",
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "audi-a3-enjoy",
+      "name": "新奥迪 A3 Sportback 35 TFSI 飞驰悦享型",
+      "original_name": "新奥迪 A3 Sportback 35 TFSI 飞驰悦享型",
+      "model_year": null,
+      "category": "乘用车",
+      "subtype": null,
+      "body": "轿车",
+      "mass_class": null,
+      "structure": "轿车",
+      "powertrain": "汽油",
+      "gross_mass_kg": 1870,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "乘用车及车身为研究分类，具体标准对应关系待核实",
+      "energy_per_100km": {
+        "gasoline": 5.87
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "energy_kind": "公开实值",
+      "consumption_basis": "标称",
+      "test_cycle": "WLTC",
+      "source_ids": [
+        "audi-a3-brochure"
+      ],
+      "model_year_note": "官网目录为 2025，原资料车型年款未核实"
+    },
+    {
+      "id": "audi-a3-premium",
+      "name": "新奥迪 A3 Sportback 35 TFSI 飞驰尊享型",
+      "original_name": "新奥迪 A3 Sportback 35 TFSI 飞驰尊享型",
+      "model_year": null,
+      "category": "乘用车",
+      "subtype": null,
+      "body": "轿车",
+      "mass_class": null,
+      "structure": "轿车",
+      "powertrain": "汽油",
+      "gross_mass_kg": 1870,
+      "classification_standard": "演示分类字段；参考 GB/T 3730.1—2022、GA 802—2019 术语，未作车型公告认定",
+      "classification_status": "乘用车及车身为研究分类，具体标准对应关系待核实",
+      "energy_per_100km": {
+        "gasoline": 6.04
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "energy_kind": "公开实值",
+      "consumption_basis": "标称",
+      "test_cycle": "WLTC",
+      "source_ids": [
+        "audi-a3-brochure"
+      ],
+      "model_year_note": "官网目录为 2025，原资料车型年款未核实"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sedan-home",
+      "vehicle_id": "sedan",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "家庭出行",
+      "annual_km": 12000,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 2500,
+        "residual": 25000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 12000,
+          "factors": {
+            "gasoline": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "gasoline": 8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "electric-sedan-home",
+      "vehicle_id": "electric-sedan",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "家庭出行",
+      "annual_km": 12000,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 120000,
+        "maintenance_per_year": 2500,
+        "residual": 25000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 12000,
+          "factors": {
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "electricity": 0.8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "suv-home",
+      "vehicle_id": "suv",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "家庭出行",
+      "annual_km": 15000,
+      "occupancy": 2,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 160000,
+        "maintenance_per_year": 2500,
+        "residual": 40000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 15000,
+          "factors": {
+            "gasoline": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "gasoline": 8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "electric-suv-home",
+      "vehicle_id": "electric-suv",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "家庭出行",
+      "annual_km": 15000,
+      "occupancy": 2,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 180000,
+        "maintenance_per_year": 2500,
+        "residual": 40000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 15000,
+          "factors": {
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "electricity": 0.8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "mpv-home",
+      "vehicle_id": "mpv",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "家庭出行",
+      "annual_km": 18000,
+      "occupancy": 3,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 220000,
+        "maintenance_per_year": 2500,
+        "residual": 60000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 18000,
+          "factors": {
+            "gasoline": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "gasoline": 8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "light-truck-work",
+      "vehicle_id": "light-truck",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "城市配送",
+      "annual_km": 50000,
+      "occupancy": null,
+      "payload_t": 2,
+      "empty_ratio": 0.2,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 180000,
+        "maintenance_per_year": 5000,
+        "residual": 45000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 50000,
+          "factors": {
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "electricity": 0.8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "medium-truck-work",
+      "vehicle_id": "medium-truck",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "城际货运",
+      "annual_km": 70000,
+      "occupancy": null,
+      "payload_t": 6,
+      "empty_ratio": 0.2,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 230000,
+        "maintenance_per_year": 12000,
+        "residual": 50000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 70000,
+          "factors": {
+            "diesel": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "diesel": 7.5
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "heavy-truck-work",
+      "vehicle_id": "heavy-truck",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "干线货运",
+      "annual_km": 100000,
+      "occupancy": null,
+      "payload_t": 10,
+      "empty_ratio": 0.25,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 350000,
+        "maintenance_per_year": 18000,
+        "residual": 70000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 100000,
+          "factors": {
+            "diesel": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "diesel": 7.5
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "tractor-work",
+      "vehicle_id": "tractor",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "干线货运",
+      "annual_km": 140000,
+      "occupancy": null,
+      "payload_t": 25,
+      "empty_ratio": 0.15,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 430000,
+        "maintenance_per_year": 22000,
+        "residual": 90000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 140000,
+          "factors": {
+            "diesel": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "diesel": 7.5
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "bus-work",
+      "vehicle_id": "bus",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "客运服务",
+      "annual_km": 60000,
+      "occupancy": 25,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 800000,
+        "maintenance_per_year": 15000,
+        "residual": 160000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 60000,
+          "factors": {
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "electricity": 0.8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "hev-sedan-home",
+      "vehicle_id": "hev-sedan",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "家庭出行",
+      "annual_km": 12000,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 2500,
+        "residual": 25000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 12000,
+          "factors": {
+            "gasoline": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "gasoline": 8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "phev-sedan-home",
+      "vehicle_id": "phev-sedan",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "家庭出行",
+      "annual_km": 12000,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 2500,
+        "residual": 25000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 12000,
+          "factors": {
+            "gasoline": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "gasoline": 8,
+            "electricity": 0.8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "hev-suv-home",
+      "vehicle_id": "hev-suv",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "家庭出行",
+      "annual_km": 15000,
+      "occupancy": 2,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 160000,
+        "maintenance_per_year": 2500,
+        "residual": 40000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 15000,
+          "factors": {
+            "gasoline": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "gasoline": 8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "phev-suv-home",
+      "vehicle_id": "phev-suv",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "家庭出行",
+      "annual_km": 15000,
+      "occupancy": 2,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 160000,
+        "maintenance_per_year": 2500,
+        "residual": 40000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 15000,
+          "factors": {
+            "gasoline": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "gasoline": 8,
+            "electricity": 0.8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "electric-mpv-home",
+      "vehicle_id": "electric-mpv",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "家庭出行",
+      "annual_km": 18000,
+      "occupancy": 3,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 220000,
+        "maintenance_per_year": 2500,
+        "residual": 60000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 18000,
+          "factors": {
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "electricity": 0.8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "hev-mpv-home",
+      "vehicle_id": "hev-mpv",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "家庭出行",
+      "annual_km": 18000,
+      "occupancy": 3,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 220000,
+        "maintenance_per_year": 2500,
+        "residual": 60000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 18000,
+          "factors": {
+            "gasoline": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "gasoline": 8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "phev-mpv-home",
+      "vehicle_id": "phev-mpv",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "家庭出行",
+      "annual_km": 18000,
+      "occupancy": 3,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 220000,
+        "maintenance_per_year": 2500,
+        "residual": 60000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 18000,
+          "factors": {
+            "gasoline": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "gasoline": 8,
+            "electricity": 0.8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "ice-light-truck-work",
+      "vehicle_id": "ice-light-truck",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "城市配送",
+      "annual_km": 50000,
+      "occupancy": null,
+      "payload_t": 2,
+      "empty_ratio": 0.2,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 180000,
+        "maintenance_per_year": 5000,
+        "residual": 45000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 50000,
+          "factors": {
+            "diesel": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "diesel": 7.5
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "hev-light-truck-work",
+      "vehicle_id": "hev-light-truck",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "城市配送",
+      "annual_km": 50000,
+      "occupancy": null,
+      "payload_t": 2,
+      "empty_ratio": 0.2,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 180000,
+        "maintenance_per_year": 5000,
+        "residual": 45000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 50000,
+          "factors": {
+            "diesel": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "diesel": 7.5
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "phev-light-truck-work",
+      "vehicle_id": "phev-light-truck",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "城市配送",
+      "annual_km": 50000,
+      "occupancy": null,
+      "payload_t": 2,
+      "empty_ratio": 0.2,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 180000,
+        "maintenance_per_year": 5000,
+        "residual": 45000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 50000,
+          "factors": {
+            "diesel": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "diesel": 7.5,
+            "electricity": 0.8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "electric-medium-truck-work",
+      "vehicle_id": "electric-medium-truck",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "城际货运",
+      "annual_km": 70000,
+      "occupancy": null,
+      "payload_t": 6,
+      "empty_ratio": 0.2,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 230000,
+        "maintenance_per_year": 12000,
+        "residual": 50000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 70000,
+          "factors": {
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "electricity": 0.8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "hev-medium-truck-work",
+      "vehicle_id": "hev-medium-truck",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "城际货运",
+      "annual_km": 70000,
+      "occupancy": null,
+      "payload_t": 6,
+      "empty_ratio": 0.2,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 230000,
+        "maintenance_per_year": 12000,
+        "residual": 50000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 70000,
+          "factors": {
+            "diesel": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "diesel": 7.5
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "phev-medium-truck-work",
+      "vehicle_id": "phev-medium-truck",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "城际货运",
+      "annual_km": 70000,
+      "occupancy": null,
+      "payload_t": 6,
+      "empty_ratio": 0.2,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 230000,
+        "maintenance_per_year": 12000,
+        "residual": 50000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 70000,
+          "factors": {
+            "diesel": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "diesel": 7.5,
+            "electricity": 0.8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "electric-heavy-truck-work",
+      "vehicle_id": "electric-heavy-truck",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "干线货运",
+      "annual_km": 100000,
+      "occupancy": null,
+      "payload_t": 10,
+      "empty_ratio": 0.25,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 350000,
+        "maintenance_per_year": 18000,
+        "residual": 70000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 100000,
+          "factors": {
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "electricity": 0.8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "hev-heavy-truck-work",
+      "vehicle_id": "hev-heavy-truck",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "干线货运",
+      "annual_km": 100000,
+      "occupancy": null,
+      "payload_t": 10,
+      "empty_ratio": 0.25,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 350000,
+        "maintenance_per_year": 18000,
+        "residual": 70000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 100000,
+          "factors": {
+            "diesel": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "diesel": 7.5
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "phev-heavy-truck-work",
+      "vehicle_id": "phev-heavy-truck",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "干线货运",
+      "annual_km": 100000,
+      "occupancy": null,
+      "payload_t": 10,
+      "empty_ratio": 0.25,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 350000,
+        "maintenance_per_year": 18000,
+        "residual": 70000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 100000,
+          "factors": {
+            "diesel": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "diesel": 7.5,
+            "electricity": 0.8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "electric-tractor-work",
+      "vehicle_id": "electric-tractor",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "干线货运",
+      "annual_km": 140000,
+      "occupancy": null,
+      "payload_t": 25,
+      "empty_ratio": 0.15,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 430000,
+        "maintenance_per_year": 22000,
+        "residual": 90000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 140000,
+          "factors": {
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "electricity": 0.8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "hev-tractor-work",
+      "vehicle_id": "hev-tractor",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "干线货运",
+      "annual_km": 140000,
+      "occupancy": null,
+      "payload_t": 25,
+      "empty_ratio": 0.15,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 430000,
+        "maintenance_per_year": 22000,
+        "residual": 90000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 140000,
+          "factors": {
+            "diesel": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "diesel": 7.5
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "phev-tractor-work",
+      "vehicle_id": "phev-tractor",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "干线货运",
+      "annual_km": 140000,
+      "occupancy": null,
+      "payload_t": 25,
+      "empty_ratio": 0.15,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 430000,
+        "maintenance_per_year": 22000,
+        "residual": 90000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 140000,
+          "factors": {
+            "diesel": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "diesel": 7.5,
+            "electricity": 0.8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "ice-bus-work",
+      "vehicle_id": "ice-bus",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "客运服务",
+      "annual_km": 60000,
+      "occupancy": 25,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 800000,
+        "maintenance_per_year": 15000,
+        "residual": 160000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 60000,
+          "factors": {
+            "diesel": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "diesel": 7.5
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "hev-bus-work",
+      "vehicle_id": "hev-bus",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "客运服务",
+      "annual_km": 60000,
+      "occupancy": 25,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 800000,
+        "maintenance_per_year": 15000,
+        "residual": 160000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 60000,
+          "factors": {
+            "diesel": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "diesel": 7.5
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "phev-bus-work",
+      "vehicle_id": "phev-bus",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "客运服务",
+      "annual_km": 60000,
+      "occupancy": 25,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 800000,
+        "maintenance_per_year": 15000,
+        "residual": 160000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 60000,
+          "factors": {
+            "diesel": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "diesel": 7.5,
+            "electricity": 0.8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+    },
+    {
+      "id": "sedan-ridehail",
+      "vehicle_id": "sedan",
+      "region": "中国示例地区",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "网约运营",
+      "annual_km": 60000,
+      "occupancy": 1.2,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（合成统一核算边界）",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 2500,
+        "residual": 25000
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 60000,
+          "factors": {
+            "gasoline": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "gasoline": 8
+          }
+        }
+      ],
+      "source_ids": [
+        "synthetic-method"
+      ]
+    },
+    {
+      "id": "audi-a3-enjoy-home",
+      "vehicle_id": "audi-a3-enjoy",
+      "region": "中国市场（假定运行地区）",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "家庭出行",
+      "annual_km": 12000,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "公开实值",
+      "price_kind": "用户输入",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（假定汽油因子 2.5 kg CO2e/L；非实测排放）",
+      "cost": {
+        "purchase": null,
+        "maintenance_per_year": null,
+        "residual": null
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 12000,
+          "factors": {
+            "gasoline": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "gasoline": 8
+          }
+        }
+      ],
+      "source_ids": [
+        "audi-a3-brochure",
+        "synthetic-method"
+      ],
+      "assumption_note": "2025 年、12000 km/年、1.5 人及 8 元/L 均为演示运行条件；不代表该车型实际使用记录"
+    },
+    {
+      "id": "audi-a3-premium-home",
+      "vehicle_id": "audi-a3-premium",
+      "region": "中国市场（假定运行地区）",
+      "year": 2025,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "use": "家庭出行",
+      "annual_km": 12000,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "公开实值",
+      "price_kind": "用户输入",
+      "factor_kind": "合成示例",
+      "boundary": "使用阶段（假定汽油因子 2.5 kg CO2e/L；非实测排放）",
+      "cost": {
+        "purchase": null,
+        "maintenance_per_year": null,
+        "residual": null
+      },
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 12000,
+          "factors": {
+            "gasoline": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          },
+          "prices": {
+            "gasoline": 8
+          }
+        }
+      ],
+      "source_ids": [
+        "audi-a3-brochure",
+        "synthetic-method"
+      ],
+      "assumption_note": "2025 年、12000 km/年、1.5 人及 8 元/L 均为演示运行条件；不代表该车型实际使用记录"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+id,group,name,upfront_cost,net_cost,abatement_t,scenario_id,vehicle_count,evaluation_years,currency,currency_year,data_status
+delivery-route,配送车队,配送路线优化（合成独立措施）,5000,-1200,10,independent-delivery-route,10,5,CNY,2025,合成示例
+official-tuning,公务车队,公务车维护调校（合成独立措施）,3000,-900,4,independent-official-tuning,10,5,CNY,2025,合成示例

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "data_status": "合成示例",
+  "scenario_id": "sedan-home-lightweight",
+  "source_scenario_id": "sedan-home",
+  "horizon_km": 60000,
+  "persistent_crossover_km": 24000,
+  "net_abatement_kg_per_vehicle": 900,
+  "vehicle_count": 10,
+  "fleet_abatement_t": 9,
+  "evaluation_years": 5,
+  "currency": "CNY",
+  "currency_year": 2025,
+  "budget_best_abatement_t": 19,
+  "budget_best_net_cost": 1600,
+  "target_best_abatement_t": 14,
+  "target_best_net_cost": -2100,
+  "provenance_check": "Full source objects preserved in crossover/summary.json input.provenance; CSV/optimizer preserve scenario ID linkage.",
+  "execution": "All three installed CLIs executed with python -I -m; no network calls."
+}

@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "configuration_count": 3,
+  "scenario_count": 3,
+  "sample_only": true,
+  "currency": "CNY",
+  "rows": [
+    {
+      "scenario_id": "sedan-home",
+      "vehicle_id": "sedan",
+      "name": "示例汽油轿车",
+      "use": "家庭出行",
+      "category": "乘用车",
+      "body": "轿车",
+      "subtype": null,
+      "mass_class": null,
+      "powertrain": "汽油",
+      "region": "中国示例地区",
+      "year": 2025,
+      "test_cycle": "合成统一运行工况",
+      "consumption_basis": "合成",
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "nominal_energy_per_100km": null,
+      "measured_energy_per_100km": null,
+      "annual_km": 12000.0,
+      "energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "annual_emissions_kg": 1950.0,
+      "g_per_vehicle_km": 162.5,
+      "annual_energy_cost_cny": 6240.0,
+      "cny_per_vehicle_km": 0.52,
+      "transport_work": 18000.0,
+      "transport_unit": "人公里",
+      "g_per_transport_unit": 108.33333333333333,
+      "cny_per_transport_unit": 0.3466666666666667,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0.0,
+      "evaluation_years": 5.0,
+      "tco_cny": 118700.0,
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 2500,
+        "residual": 25000
+      },
+      "currency": "CNY",
+      "currency_year": 2025,
+      "boundary": "使用阶段（合成统一核算边界）",
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 12000.0,
+          "emissions_kg": 1950.0,
+          "energy_per_100km": {
+            "gasoline": 6.5
+          },
+          "prices": {
+            "gasoline": 8
+          },
+          "factors": {
+            "gasoline": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          }
+        }
+      ],
+      "missing": [],
+      "equal_service_baseline_id": "sedan-home",
+      "equal_service_annual_saving_kg": 0.0,
+      "equal_service_reference_work": 18000.0
+    },
+    {
+      "scenario_id": "electric-sedan-home",
+      "vehicle_id": "electric-sedan",
+      "name": "示例纯电轿车",
+      "use": "家庭出行",
+      "category": "乘用车",
+      "body": "轿车",
+      "subtype": null,
+      "mass_class": null,
+      "powertrain": "纯电",
+      "region": "中国示例地区",
+      "year": 2025,
+      "test_cycle": "合成统一运行工况",
+      "consumption_basis": "合成",
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "nominal_energy_per_100km": null,
+      "measured_energy_per_100km": null,
+      "annual_km": 12000.0,
+      "energy_per_100km": {
+        "electricity": 14.000000000000002
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "annual_emissions_kg": 924.0000000000001,
+      "g_per_vehicle_km": 77.00000000000001,
+      "annual_energy_cost_cny": 1344.0,
+      "cny_per_vehicle_km": 0.112,
+      "transport_work": 18000.0,
+      "transport_unit": "人公里",
+      "g_per_transport_unit": 51.33333333333334,
+      "cny_per_transport_unit": 0.07466666666666667,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0.0,
+      "evaluation_years": 5.0,
+      "tco_cny": 114220.0,
+      "cost": {
+        "purchase": 120000,
+        "maintenance_per_year": 2500,
+        "residual": 25000
+      },
+      "currency": "CNY",
+      "currency_year": 2025,
+      "boundary": "使用阶段（合成统一核算边界）",
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 12000.0,
+          "emissions_kg": 924.0000000000001,
+          "energy_per_100km": {
+            "electricity": 14
+          },
+          "prices": {
+            "electricity": 0.8
+          },
+          "factors": {
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          }
+        }
+      ],
+      "missing": [],
+      "equal_service_baseline_id": "sedan-home",
+      "equal_service_annual_saving_kg": 1025.9999999999998,
+      "equal_service_reference_work": 18000.0
+    },
+    {
+      "scenario_id": "phev-sedan-home",
+      "vehicle_id": "phev-sedan",
+      "name": "示例轿车 · 插电混动 PHEV",
+      "use": "家庭出行",
+      "category": "乘用车",
+      "body": "轿车",
+      "subtype": null,
+      "mass_class": null,
+      "powertrain": "插电混动 PHEV",
+      "region": "中国示例地区",
+      "year": 2025,
+      "test_cycle": "合成统一运行工况",
+      "consumption_basis": "合成",
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "nominal_energy_per_100km": null,
+      "measured_energy_per_100km": null,
+      "annual_km": 12000.0,
+      "energy_per_100km": {
+        "gasoline": 2.6,
+        "electricity": 7.7
+      },
+      "energy_units": {
+        "gasoline": "L",
+        "electricity": "kWh"
+      },
+      "annual_emissions_kg": 1288.2,
+      "g_per_vehicle_km": 107.35,
+      "annual_energy_cost_cny": 3235.2,
+      "cny_per_vehicle_km": 0.2696,
+      "transport_work": 18000.0,
+      "transport_unit": "人公里",
+      "g_per_transport_unit": 71.56666666666666,
+      "cny_per_transport_unit": 0.17973333333333333,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0.0,
+      "evaluation_years": 5.0,
+      "tco_cny": 103676.0,
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 2500,
+        "residual": 25000
+      },
+      "currency": "CNY",
+      "currency_year": 2025,
+      "boundary": "使用阶段（合成统一核算边界）",
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 12000.0,
+          "emissions_kg": 1288.2,
+          "energy_per_100km": {
+            "gasoline": 2.6,
+            "electricity": 7.7
+          },
+          "prices": {
+            "gasoline": 8,
+            "electricity": 0.8
+          },
+          "factors": {
+            "gasoline": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          }
+        }
+      ],
+      "missing": [],
+      "equal_service_baseline_id": "sedan-home",
+      "equal_service_annual_saving_kg": 661.8,
+      "equal_service_reference_work": 18000.0
+    }
+  ],
+  "sources": [
+    {
+      "id": "synthetic-method",
+      "institution": "项目维护者（合成演示）",
+      "url": "about:blank",
+      "locator": "examples/generate_demo.py：演示参数；并非公开统计或实测",
+      "year": 2025,
+      "region": "中国示例地区",
+      "unit": "kg CO2e/L、kg CO2e/kWh、CNY、km、人、t",
+      "boundary": "使用阶段；燃料假定因子与电力假定因子仅用于方法演示",
+      "reuse": "本项目原创合成数据，CC0-1.0"
+    }
+  ]
+}
