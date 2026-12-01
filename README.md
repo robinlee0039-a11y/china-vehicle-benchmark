@@ -61,7 +61,15 @@ python -m china_vehicle_benchmark crossover --scenario sedan-home --vehicle-coun
 
 导出的合成轻量化对照包含场景 ID、车型 ID、车数、评价期、币种和完整来源，可直接交给 `vehicle-carbon-crossover`。默认输入为 6.5→5.5 L/100 km，制造排放 6000→6600 kg CO₂e/辆，60000 km、因子 2.5 kg CO₂e/L；预期持平里程 24000 km，期末每辆净减排 900 kg。10 辆车应换算为 **9 t CO₂e**，再配上整项车队投资与全周期净成本导入 `abatement-budget`。
 
-对照制造排放、节油幅度不来自上述奥迪折页。看板导出的轻量化对照使用选中汽油车的原始场景条件，研究条件区域临时改动只影响比较表；需要将改动带入对照时，请先保存到本地数据文件。其他动力对照可依据字段规范创建两套能耗，不应把燃油改造节省率直接套给纯电或混动。
+对照制造排放、节油或节电幅度不来自上述奥迪折页。看板可明确选择基准场景和改进能源，燃油、纯电、HEV、PHEV 均可导出。每次只减少所选能源，其余能源保持不变；节约量使用原单位 L、kWh 或 kg / 100 km，不能直接跨能源套用同一节省率。默认优先汽油，否则选第一个非零能源，`--energy` 可指定：
+
+```bash
+python -m china_vehicle_benchmark crossover --scenario electric-sedan-home --energy electricity --reduction 2 --out results/bev-crossover.json
+python -m china_vehicle_benchmark crossover --scenario heavy-truck-work --energy diesel --reduction 3 --out results/diesel-crossover.json
+python -m china_vehicle_benchmark crossover --scenario phev-sedan-home --energy electricity --reduction 1.2 --out results/phev-crossover.json
+```
+
+看板导出使用基准原始场景条件；研究条件区域临时改动只影响比较表。需要将改动带入对照时，请先保存到本地数据文件。各动力的制造排放基准 6000 kg 与制造增排 600 kg 都只是可编辑的合成假设，不代表不同动力真实制造排放。
 
 ## 计算口径
 

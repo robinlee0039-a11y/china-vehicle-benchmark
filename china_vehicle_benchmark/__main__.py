@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -67,7 +68,7 @@ def make_handler(dataset):
                     result["svg"] = result_svg(result)
                     return self.send(200, dump(result))
                 if path == "/api/crossover":
-                    allowed = ("reduction", "manufacturing_delta", "manufacturing_baseline", "vehicle_count", "evaluation_years")
+                    allowed = ("energy", "reduction", "manufacturing_delta", "manufacturing_baseline", "vehicle_count", "evaluation_years")
                     options = {k: v for k, v in payload.get("options", {}).items() if k in allowed}
                     return self.send(200, dump(export_crossover(data, payload.get("scenario_id"), **options)))
                 if path == "/api/validate":
@@ -83,6 +84,9 @@ def make_handler(dataset):
 
 
 def main(argv=None):
+    for stream in (sys.stdout, sys.stderr):
+        if callable(getattr(stream, "reconfigure", None)):
+            stream.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description="中国车型减碳与经济性分析（离线）")
     sub = parser.add_subparsers(dest="command", required=True)
     serve = sub.add_parser("serve", help="启动本机中文看板")
@@ -97,6 +101,7 @@ def main(argv=None):
     cross.add_argument("--scenario", default="sedan-home")
     cross.add_argument("--out", type=Path, default=Path("results/crossover.json"))
     cross.add_argument("--reduction", type=float, default=1)
+    cross.add_argument("--energy", help="改进能源；默认优先汽油，否则首个非零能源。reduction 单位为其原单位/100 km")
     cross.add_argument("--manufacturing-delta", type=float, default=600)
     cross.add_argument("--manufacturing-baseline", type=float, default=6000)
     cross.add_argument("--vehicle-count", type=int, default=10)
@@ -127,7 +132,7 @@ def main(argv=None):
             (args.out / "comparison.svg").write_text(result_svg(result), encoding="utf-8")
             print(f"已导出 {result['configuration_count']} 个配置、{result['scenario_count']} 个场景至 {args.out}")
         elif args.command == "crossover":
-            result = export_crossover(data, args.scenario, reduction=args.reduction, manufacturing_delta=args.manufacturing_delta,
+            result = export_crossover(data, args.scenario, energy=args.energy, reduction=args.reduction, manufacturing_delta=args.manufacturing_delta,
                                       manufacturing_baseline=args.manufacturing_baseline, vehicle_count=args.vehicle_count, evaluation_years=args.evaluation_years)
             args.out.parent.mkdir(parents=True, exist_ok=True)
             args.out.write_text(dump(result), encoding="utf-8")

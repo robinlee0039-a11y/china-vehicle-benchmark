@@ -3,6 +3,10 @@ import csv
 import io
 import json
 import math
+import os
+import subprocess
+import sys
+import tempfile
 import unittest
 
 from china_vehicle_benchmark.model import calculate, compare, export_crossover, export_csv, load_dataset, result_svg, validate_dataset
@@ -146,9 +150,28 @@ class ModelTests(unittest.TestCase):
         self.assertEqual(r["improved"]["manufacturing_kg"], 6600)
         self.assertTrue(r["provenance"]["sources"])
 
-    def test_crossover_electric_only_rejected(self):
-        with self.assertRaisesRegex(ValueError, "汽油"):
-            export_crossover(self.data, "electric-sedan-home")
+    def test_crossover_bev_and_diesel_supported(self):
+        bev = export_crossover(self.data, "electric-sedan-home", reduction=2)
+        self.assertEqual(bev["improved"]["energy_per_100km"], {"electricity": 12})
+        self.assertEqual(bev["improved"]["energy_units"], {"electricity": "kWh"})
+        diesel = export_crossover(self.data, "heavy-truck-work", reduction=3)
+        self.assertEqual(diesel["improved"]["energy_per_100km"], {"diesel": 27})
+
+    def test_crossover_phev_selected_energy_retains_other_energy(self):
+        result = export_crossover(self.data, "phev-sedan-home", energy="electricity", reduction=1.2)
+        self.assertEqual(result["improved"]["energy_per_100km"]["gasoline"], 2.6)
+        self.assertAlmostEqual(result["improved"]["energy_per_100km"]["electricity"], 6.5)
+        with self.assertRaises(ValueError):
+            export_crossover(self.data, "phev-sedan-home", energy="electricity", reduction=8)
+        with self.assertRaises(ValueError):
+            export_crossover(self.data, "electric-sedan-home", energy="gasoline")
+
+    def test_cli_utf8_even_when_console_defaults_cp1252(self):
+        env = dict(os.environ, PYTHONIOENCODING="cp1252", PYTHONUTF8="0")
+        with tempfile.TemporaryDirectory() as directory:
+            proc = subprocess.run([sys.executable, "-m", "china_vehicle_benchmark", "compare", "--scenario", "sedan-home", "--out", directory], env=env, capture_output=True)
+            self.assertEqual(proc.returncode, 0, proc.stderr.decode("utf-8", errors="replace"))
+            self.assertIn("已导出", proc.stdout.decode("utf-8"))
 
     def test_svg_escapes_user_text(self):
         r = compare(self.data, ["sedan-home"])

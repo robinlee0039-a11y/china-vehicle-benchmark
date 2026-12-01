@@ -266,16 +266,18 @@ def export_csv(result):
     return out.getvalue()
 
 
-def export_crossover(data, scenario_id, *, reduction=1.0, manufacturing_delta=600.0, manufacturing_baseline=6000.0, vehicle_count=10, evaluation_years=5):
-    """Synthetic lightweight counterfactual, never an observed retrofit claim."""
+def export_crossover(data, scenario_id, *, energy=None, reduction=1.0, manufacturing_delta=600.0, manufacturing_baseline=6000.0, vehicle_count=10, evaluation_years=5):
+    """Synthetic energy-saving counterfactual; other energy inputs stay unchanged."""
     validate_dataset(data)
     scenario = next((s for s in data["scenarios"] if s["id"] == scenario_id), None)
     if scenario is None:
         raise ValueError("scenario_id: 场景不存在")
     vehicle = next(v for v in data["vehicles"] if v["id"] == scenario["vehicle_id"])
-    energy = "gasoline"
-    if energy not in vehicle["energy_per_100km"]:
-        raise ValueError("对照导出目前仅接受含汽油能耗的场景；其他动力请手工编写对照文件")
+    consumption = vehicle["energy_per_100km"]
+    if energy is None:
+        energy = "gasoline" if consumption.get("gasoline", 0) > 0 else next((key for key, value in consumption.items() if value > 0), None)
+    if energy not in consumption or consumption[energy] <= 0:
+        raise ValueError("energy: 请选择该车型具有非零用量的能源")
     reduction = number(reduction, "reduction", maximum=vehicle["energy_per_100km"][energy])
     years = number(evaluation_years, "evaluation_years", minimum=0.0000001)
     count = number(vehicle_count, "vehicle_count", minimum=1)
@@ -283,7 +285,7 @@ def export_crossover(data, scenario_id, *, reduction=1.0, manufacturing_delta=60
         raise ValueError("vehicle_count: 必须为正整数")
     baseline = {"name": vehicle["name"], "manufacturing_kg": number(manufacturing_baseline, "manufacturing_baseline"), "energy_per_100km": copy.deepcopy(vehicle["energy_per_100km"]), "energy_units": vehicle["energy_units"]}
     improved = copy.deepcopy(baseline)
-    improved["name"] += "（合成轻量化对照）"
+    improved["name"] += "（合成轻量化对照）" if energy == "gasoline" else "（合成能耗改进对照）"
     improved["manufacturing_kg"] += number(manufacturing_delta, "manufacturing_delta")
     improved["energy_per_100km"][energy] -= reduction
     # Crossover schema currently holds fixed per-vehicle energy use across stages.
@@ -299,7 +301,7 @@ def export_crossover(data, scenario_id, *, reduction=1.0, manufacturing_delta=60
         stages.append({"distance_km": stage["km"] * years, "factors": factors})
     return {"schema_version": 1, "scenario_id": scenario_id + "-lightweight", "currency": scenario["currency"], "currency_year": scenario["currency_year"], "vehicle_count": int(count), "evaluation_years": years,
             "baseline": baseline, "improved": improved, "stages": stages,
-            "provenance": {"vehicle_id": vehicle["id"], "source_scenario_id": scenario_id, "assumption_kind": "合成示例", "note": "制造排放与节油幅度为用户可改的合成假设，非实车改造效果。", "source_ids": vehicle.get("source_ids", []) + scenario.get("source_ids", []), "sources": [source_lookup[sid] for sid in dict.fromkeys(vehicle.get("source_ids", []) + scenario.get("source_ids", []) + [f["source_id"] for s in scenario["stages"] for f in s["factors"].values()])]}}
+            "provenance": {"vehicle_id": vehicle["id"], "source_scenario_id": scenario_id, "assumption_kind": "合成示例", "note": "制造排放与节油幅度为用户可改的合成假设，非实车改造效果。" if energy == "gasoline" else f"制造排放与每百公里 {energy} 减少 {reduction:g} {vehicle['energy_units'][energy]} 为可改合成假设，其他能源用量不变，非实车改造效果。", "source_ids": vehicle.get("source_ids", []) + scenario.get("source_ids", []), "sources": [source_lookup[sid] for sid in dict.fromkeys(vehicle.get("source_ids", []) + scenario.get("source_ids", []) + [f["source_id"] for s in scenario["stages"] for f in s["factors"].values()])]}}
 
 
 def result_svg(result):

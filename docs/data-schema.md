@@ -71,4 +71,4 @@ UTF-8 JSON 顶层为 `{schema_version:1, sources:[], vehicles:[], scenarios:[]}`
 
 `crossover` 命令导出 schema_version、scenario_id、currency、currency_year、vehicle_count、evaluation_years；baseline/improved 各含 name、manufacturing_kg、energy_per_100km、energy_units；stages 含 distance_km、每能源因子的 value/unit/source/year/region/boundary。provenance 保留原场景、车型、假设及完整来源对象。
 
-当前快捷对照为汽油车轻量化假设；制造基准 6000 kg、制造增排 600 kg 与每百公里节油 1 L 都是可改输入。分阶段能耗不同的场景拒绝快捷导出，避免把阶段实测错误压成固定能耗。能源因子可随阶段变化。其他动力请依据同一交换格式建立显式基准和备选参数。
+快捷对照适用于燃油、纯电、HEV、PHEV。`energy` 指定要减少的能源；未给时优先非零汽油，否则首个非零能源。`reduction` 的单位为所选能源的原单位/100 km，范围 0 至基准能源用量；其余能源不变。制造基准 6000 kg、制造增排 600 kg 与默认节约量 1 都是可改合成输入，不能用作跨动力制造排放事实。分阶段能耗不同的场景拒绝快捷导出，避免把阶段实测错误压成固定能耗。能源因子可随阶段变化。
