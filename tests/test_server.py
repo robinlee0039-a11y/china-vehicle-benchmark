@@ -70,6 +70,35 @@ class ServerTests(unittest.TestCase):
             urllib.request.urlopen(req)
         self.assertNotRegex(json.load(err.exception)["error"], r"[\u4e00-\u9fff]")
 
+    def test_lifecycle_api_full_inventory_and_missing_total(self):
+        data = load_dataset(market="US")
+        sid = "epa-47343-operation"
+        body = {"dataset": data, "scenario_ids": [sid], "analysis_basis": "lifecycle", "lang": "en", "units": "us"}
+        req = urllib.request.Request(self.base + "/api/calculate", json.dumps(body).encode(), {"Content-Type": "application/json", "X-Language": "en"})
+        with urllib.request.urlopen(req) as r:
+            result = json.load(r)
+            self.assertEqual(result["analysis_basis"], "lifecycle")
+            self.assertEqual(result["rows"][0]["lifecycle"]["coverage"], "complete")
+            self.assertIn("lifecycle_json", result["csv"])
+            self.assertIn("lifecycle within declared scope", result["svg"])
+        scenario = next(s for s in data["scenarios"] if s["id"] == sid)
+        scenario["lifecycle"]["production"]["materials_kg"] = None
+        req = urllib.request.Request(self.base + "/api/calculate", json.dumps(body).encode(), {"Content-Type": "application/json", "X-Language": "en"})
+        with urllib.request.urlopen(req) as r:
+            life = json.load(r)["rows"][0]["lifecycle"]
+            self.assertIsNone(life["total_kg"])
+            self.assertGreater(life["known_subtotal_kg"], 0)
+
+    def test_lifecycle_crossover_api_full_period_and_paired_production(self):
+        body = {"dataset": load_dataset(market="US"), "scenario_id": "epa-47500-operation", "analysis_basis": "lifecycle", "lang": "en", "options": {"energy": "electricity", "reduction": 1, "vehicle_count": 10}}
+        req = urllib.request.Request(self.base + "/api/crossover", json.dumps(body).encode(), {"Content-Type": "application/json", "X-Language": "en"})
+        with urllib.request.urlopen(req) as r:
+            result = json.load(r)
+            self.assertEqual(result["evaluation_years"], 15)
+            self.assertEqual(len(result["stages"]), 30)
+            for side in ("baseline", "improved"):
+                self.assertEqual(result[side]["manufacturing_kg"], sum(item["value"] for item in result[side]["lifecycle"]["production"].values()))
+
 
 if __name__ == "__main__":
     unittest.main()

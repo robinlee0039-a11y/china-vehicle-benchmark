@@ -32,6 +32,19 @@ china-vehicle-benchmark serve --port 8765
 
 构建时需要 setuptools；运行时只用 Python 标准库。已经下载源码后，源码演示与测试均可完全离线运行。
 
+## 全生命周期分析（0.3）
+
+看板新增“全生命周期”视图，覆盖材料、装配、初始电池、交付、全燃料链、维护、更换、报废与回收抵扣。可调整寿命、逐项清单、能源上游边界和更换事件，查看分阶段排放、来源覆盖、缺项及全寿命 TCO。原“运行阶段”口径保留。
+
+所有随仓新增生命周期数字均为合成场景假设，包括奥迪及 EPA 实车；不代表官方 LCA、ISO 核证或 GREET 计算结果。未知清单项不会补零；总量显示不可用，并列已知部分与缺项。完整只指已声明范围内完整，排除过程仍然显示。
+
+```bash
+python -m china_vehicle_benchmark compare --analysis-basis lifecycle --scenario sedan-home --scenario electric-sedan-home --scenario phev-sedan-home --out results/lifecycle
+python -m china_vehicle_benchmark crossover --analysis-basis lifecycle --scenario sedan-home --vehicle-count 10 --out results/lifecycle/crossover.json
+```
+
+默认生命周期为可编辑的 15 年；导出使用相同寿命评价期。年度阶段逐年重复，部件更换保持显式里程，报废与回收只在寿命终点应用。详见 [生命周期清单规范](docs/lifecycle-data-schema.md)、[方法与来源范围](docs/lifecycle-methodology.md) 和 [三工具生命周期流水线](examples/lifecycle-pipeline/README.md)（[可移植执行脚本](examples/lifecycle-pipeline/run_pipeline.py)）。
+
 ## 当前实际覆盖
 
 随仓数据共 **34 个车型配置、35 个运行场景**，包括：
@@ -85,7 +98,7 @@ python -m china_vehicle_benchmark crossover --scenario phev-sedan-home --energy 
 - 同服务量减排 = (基准强度 − 备选强度) × 基准年运输服务量。客货分别计算，组内首个场景为基准；不同上下文不混用。
 - 未折现 TCO = 购置 + 评价年数 × (年能源费 + 年维护) − 期末残值。金额需使用同币值年。缺购置、价格、维护或残值时，不补零；仅相应成本指标为空。
 
-模型不含制造排放、充电设施、融资、税补、折现、车辆更新、能源价格未来变化或载荷影响能耗的物理模型。载荷调整只改变服务量分母；需要考虑载重能耗变化时，应同时替换阶段能耗。
+运行阶段默认口径不含制造排放、充电设施、融资、税补、折现、车辆更新、能源价格未来变化或载荷影响能耗的物理模型。载荷调整只改变服务量分母；需要考虑载重能耗变化时，应同时替换阶段能耗。
 
 ## 替换本地数据
 

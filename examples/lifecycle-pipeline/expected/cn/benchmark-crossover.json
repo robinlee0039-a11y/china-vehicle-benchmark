@@ -1,0 +1,481 @@
+{
+  "schema_version": 1,
+  "scenario_id": "sedan-home-lightweight",
+  "currency": "CNY",
+  "currency_year": 2025,
+  "vehicle_count": 10,
+  "evaluation_years": 15.0,
+  "baseline": {
+    "name": "示例汽油轿车",
+    "manufacturing_kg": 6300.0,
+    "energy_per_100km": {
+      "gasoline": 6.5
+    },
+    "energy_units": {
+      "gasoline": "L"
+    },
+    "lifecycle": {
+      "schema_version": 1,
+      "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+      "lifetime_km": 180000.0,
+      "lifetime_years": 15.0,
+      "energy_factor_scope": "well_to_wheel",
+      "production": {
+        "materials_kg": {
+          "value": 5000,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "assembly_kg": {
+          "value": 1200,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "battery_kg": {
+          "value": 100,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        }
+      },
+      "distribution_kg": {
+        "value": 150,
+        "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+        "kind": "synthetic",
+        "year": 2025,
+        "region": "中国示例地区"
+      },
+      "maintenance_kg_per_km": {
+        "value": 0.012,
+        "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+        "kind": "synthetic",
+        "year": 2025,
+        "region": "中国示例地区"
+      },
+      "replacement_events": [],
+      "end_of_life": {
+        "processing_kg": {
+          "value": 300,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "recycling_credit_kg": {
+          "value": 0,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "allocation_method": "cutoff"
+      },
+      "excluded_processes": [
+        "road construction",
+        "charging-station construction",
+        "user travel unrelated to vehicle operation"
+      ],
+      "maintenance_cost_includes_replacements": false,
+      "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+      "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+    }
+  },
+  "improved": {
+    "name": "示例汽油轿车（合成轻量化对照）",
+    "manufacturing_kg": 6900.0,
+    "energy_per_100km": {
+      "gasoline": 5.5
+    },
+    "energy_units": {
+      "gasoline": "L"
+    },
+    "lifecycle": {
+      "schema_version": 1,
+      "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+      "lifetime_km": 180000.0,
+      "lifetime_years": 15.0,
+      "energy_factor_scope": "well_to_wheel",
+      "production": {
+        "materials_kg": {
+          "value": 5600.0,
+          "source": "Synthetic counterfactual: baseline material inventory plus additional manufacturing assumption",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "assembly_kg": {
+          "value": 1200,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "battery_kg": {
+          "value": 100,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        }
+      },
+      "distribution_kg": {
+        "value": 150,
+        "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+        "kind": "synthetic",
+        "year": 2025,
+        "region": "中国示例地区"
+      },
+      "maintenance_kg_per_km": {
+        "value": 0.012,
+        "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+        "kind": "synthetic",
+        "year": 2025,
+        "region": "中国示例地区"
+      },
+      "replacement_events": [],
+      "end_of_life": {
+        "processing_kg": {
+          "value": 300,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "recycling_credit_kg": {
+          "value": 0,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "allocation_method": "cutoff"
+      },
+      "excluded_processes": [
+        "road construction",
+        "charging-station construction",
+        "user travel unrelated to vehicle operation"
+      ],
+      "maintenance_cost_includes_replacements": false,
+      "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+      "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+    }
+  },
+  "stages": [
+    {
+      "distance_km": 12000.0,
+      "factors": {
+        "gasoline": {
+          "value": 2.5,
+          "unit": "kg CO2e/L",
+          "source": "项目维护者（合成演示）: examples/generate_demo.py：演示参数；并非公开统计或实测 (about:blank)",
+          "year": 2025,
+          "region": "中国示例地区",
+          "boundary": "使用阶段（合成统一核算边界）"
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 5.5
+      }
+    },
+    {
+      "distance_km": 12000.0,
+      "factors": {
+        "gasoline": {
+          "value": 2.5,
+          "unit": "kg CO2e/L",
+          "source": "项目维护者（合成演示）: examples/generate_demo.py：演示参数；并非公开统计或实测 (about:blank)",
+          "year": 2025,
+          "region": "中国示例地区",
+          "boundary": "使用阶段（合成统一核算边界）"
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 5.5
+      }
+    },
+    {
+      "distance_km": 12000.0,
+      "factors": {
+        "gasoline": {
+          "value": 2.5,
+          "unit": "kg CO2e/L",
+          "source": "项目维护者（合成演示）: examples/generate_demo.py：演示参数；并非公开统计或实测 (about:blank)",
+          "year": 2025,
+          "region": "中国示例地区",
+          "boundary": "使用阶段（合成统一核算边界）"
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 5.5
+      }
+    },
+    {
+      "distance_km": 12000.0,
+      "factors": {
+        "gasoline": {
+          "value": 2.5,
+          "unit": "kg CO2e/L",
+          "source": "项目维护者（合成演示）: examples/generate_demo.py：演示参数；并非公开统计或实测 (about:blank)",
+          "year": 2025,
+          "region": "中国示例地区",
+          "boundary": "使用阶段（合成统一核算边界）"
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 5.5
+      }
+    },
+    {
+      "distance_km": 12000.0,
+      "factors": {
+        "gasoline": {
+          "value": 2.5,
+          "unit": "kg CO2e/L",
+          "source": "项目维护者（合成演示）: examples/generate_demo.py：演示参数；并非公开统计或实测 (about:blank)",
+          "year": 2025,
+          "region": "中国示例地区",
+          "boundary": "使用阶段（合成统一核算边界）"
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 5.5
+      }
+    },
+    {
+      "distance_km": 12000.0,
+      "factors": {
+        "gasoline": {
+          "value": 2.5,
+          "unit": "kg CO2e/L",
+          "source": "项目维护者（合成演示）: examples/generate_demo.py：演示参数；并非公开统计或实测 (about:blank)",
+          "year": 2025,
+          "region": "中国示例地区",
+          "boundary": "使用阶段（合成统一核算边界）"
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 5.5
+      }
+    },
+    {
+      "distance_km": 12000.0,
+      "factors": {
+        "gasoline": {
+          "value": 2.5,
+          "unit": "kg CO2e/L",
+          "source": "项目维护者（合成演示）: examples/generate_demo.py：演示参数；并非公开统计或实测 (about:blank)",
+          "year": 2025,
+          "region": "中国示例地区",
+          "boundary": "使用阶段（合成统一核算边界）"
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 5.5
+      }
+    },
+    {
+      "distance_km": 12000.0,
+      "factors": {
+        "gasoline": {
+          "value": 2.5,
+          "unit": "kg CO2e/L",
+          "source": "项目维护者（合成演示）: examples/generate_demo.py：演示参数；并非公开统计或实测 (about:blank)",
+          "year": 2025,
+          "region": "中国示例地区",
+          "boundary": "使用阶段（合成统一核算边界）"
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 5.5
+      }
+    },
+    {
+      "distance_km": 12000.0,
+      "factors": {
+        "gasoline": {
+          "value": 2.5,
+          "unit": "kg CO2e/L",
+          "source": "项目维护者（合成演示）: examples/generate_demo.py：演示参数；并非公开统计或实测 (about:blank)",
+          "year": 2025,
+          "region": "中国示例地区",
+          "boundary": "使用阶段（合成统一核算边界）"
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 5.5
+      }
+    },
+    {
+      "distance_km": 12000.0,
+      "factors": {
+        "gasoline": {
+          "value": 2.5,
+          "unit": "kg CO2e/L",
+          "source": "项目维护者（合成演示）: examples/generate_demo.py：演示参数；并非公开统计或实测 (about:blank)",
+          "year": 2025,
+          "region": "中国示例地区",
+          "boundary": "使用阶段（合成统一核算边界）"
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 5.5
+      }
+    },
+    {
+      "distance_km": 12000.0,
+      "factors": {
+        "gasoline": {
+          "value": 2.5,
+          "unit": "kg CO2e/L",
+          "source": "项目维护者（合成演示）: examples/generate_demo.py：演示参数；并非公开统计或实测 (about:blank)",
+          "year": 2025,
+          "region": "中国示例地区",
+          "boundary": "使用阶段（合成统一核算边界）"
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 5.5
+      }
+    },
+    {
+      "distance_km": 12000.0,
+      "factors": {
+        "gasoline": {
+          "value": 2.5,
+          "unit": "kg CO2e/L",
+          "source": "项目维护者（合成演示）: examples/generate_demo.py：演示参数；并非公开统计或实测 (about:blank)",
+          "year": 2025,
+          "region": "中国示例地区",
+          "boundary": "使用阶段（合成统一核算边界）"
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 5.5
+      }
+    },
+    {
+      "distance_km": 12000.0,
+      "factors": {
+        "gasoline": {
+          "value": 2.5,
+          "unit": "kg CO2e/L",
+          "source": "项目维护者（合成演示）: examples/generate_demo.py：演示参数；并非公开统计或实测 (about:blank)",
+          "year": 2025,
+          "region": "中国示例地区",
+          "boundary": "使用阶段（合成统一核算边界）"
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 5.5
+      }
+    },
+    {
+      "distance_km": 12000.0,
+      "factors": {
+        "gasoline": {
+          "value": 2.5,
+          "unit": "kg CO2e/L",
+          "source": "项目维护者（合成演示）: examples/generate_demo.py：演示参数；并非公开统计或实测 (about:blank)",
+          "year": 2025,
+          "region": "中国示例地区",
+          "boundary": "使用阶段（合成统一核算边界）"
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 5.5
+      }
+    },
+    {
+      "distance_km": 12000.0,
+      "factors": {
+        "gasoline": {
+          "value": 2.5,
+          "unit": "kg CO2e/L",
+          "source": "项目维护者（合成演示）: examples/generate_demo.py：演示参数；并非公开统计或实测 (about:blank)",
+          "year": 2025,
+          "region": "中国示例地区",
+          "boundary": "使用阶段（合成统一核算边界）"
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 5.5
+      }
+    }
+  ],
+  "provenance": {
+    "vehicle_id": "sedan",
+    "source_scenario_id": "sedan-home",
+    "assumption_kind": "合成示例",
+    "note": "制造排放与节油幅度为用户可改的合成假设，非实车改造效果。",
+    "source_ids": [
+      "synthetic-method",
+      "synthetic-method"
+    ],
+    "sources": [
+      {
+        "id": "synthetic-method",
+        "institution": "项目维护者（合成演示）",
+        "url": "about:blank",
+        "locator": "examples/generate_demo.py：演示参数；并非公开统计或实测",
+        "year": 2025,
+        "region": "中国示例地区",
+        "unit": "kg CO2e/L、kg CO2e/kWh、CNY、km、人、t",
+        "boundary": "使用阶段；燃料假定因子与电力假定因子仅用于方法演示",
+        "reuse": "本项目原创合成数据，CC0-1.0"
+      }
+    ],
+    "lifecycle_assumptions": "Both scenarios retain explicitly shared distribution, maintenance, replacement and end-of-life assumptions; the chosen energy rate and material production delta differ. All demo lifecycle quantities are synthetic, including official-vehicle operating scenarios.",
+    "omitted_events_after_lifetime": [],
+    "inventory_coverage": "complete under the declared boundary only"
+  }
+}

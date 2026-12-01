@@ -1004,7 +1004,77 @@
       ],
       "source_ids": [
         "synthetic-method"
-      ]
+      ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 180000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 1200,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 100,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.012,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "electric-sedan-home",
@@ -1046,7 +1116,91 @@
       ],
       "source_ids": [
         "synthetic-method"
-      ]
+      ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 180000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 1500,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 7000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.008,
+          "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 5600,
+              "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 20000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "suv-home",
@@ -1088,7 +1242,77 @@
       ],
       "source_ids": [
         "synthetic-method"
-      ]
+      ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 225000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 1200,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 100,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.012,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "electric-suv-home",
@@ -1130,7 +1354,91 @@
       ],
       "source_ids": [
         "synthetic-method"
-      ]
+      ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 225000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 1500,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 7000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.008,
+          "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 5600,
+              "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 20000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "mpv-home",
@@ -1172,7 +1480,77 @@
       ],
       "source_ids": [
         "synthetic-method"
-      ]
+      ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 270000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 1200,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 100,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.012,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "light-truck-work",
@@ -1214,7 +1592,91 @@
       ],
       "source_ids": [
         "synthetic-method"
-      ]
+      ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 750000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 4500,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 21000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.024,
+          "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 16800,
+              "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 60000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "medium-truck-work",
@@ -1256,7 +1718,77 @@
       ],
       "source_ids": [
         "synthetic-method"
-      ]
+      ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1050000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 3600,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 300,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.036000000000000004,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "heavy-truck-work",
@@ -1298,7 +1830,77 @@
       ],
       "source_ids": [
         "synthetic-method"
-      ]
+      ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1500000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 3600,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 300,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.036000000000000004,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "tractor-work",
@@ -1340,7 +1942,77 @@
       ],
       "source_ids": [
         "synthetic-method"
-      ]
+      ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 2100000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 3600,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 300,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.036000000000000004,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "bus-work",
@@ -1382,7 +2054,91 @@
       ],
       "source_ids": [
         "synthetic-method"
-      ]
+      ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 900000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 4500,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 21000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.024,
+          "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 16800,
+              "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 60000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "hev-sedan-home",
@@ -1425,7 +2181,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 180000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5200,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 1300,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 1500,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.01,
+          "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 1000,
+              "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 6000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "phev-sedan-home",
@@ -1474,7 +2314,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 180000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5300,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 1400,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 3500,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.011,
+          "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 2500,
+              "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 12000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "hev-suv-home",
@@ -1517,7 +2441,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 225000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5200,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 1300,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 1500,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.01,
+          "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 1000,
+              "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 6000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "phev-suv-home",
@@ -1566,7 +2574,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 225000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5300,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 1400,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 3500,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.011,
+          "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 2500,
+              "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 12000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "electric-mpv-home",
@@ -1609,7 +2701,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 270000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 1500,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 7000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.008,
+          "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 5600,
+              "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 20000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "hev-mpv-home",
@@ -1652,7 +2828,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 270000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5200,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 1300,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 1500,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.01,
+          "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 1000,
+              "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 6000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "phev-mpv-home",
@@ -1701,7 +2961,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 270000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5300,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 1400,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 3500,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.011,
+          "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 2500,
+              "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 12000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "ice-light-truck-work",
@@ -1744,7 +3088,77 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 750000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 3600,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 300,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.036000000000000004,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "hev-light-truck-work",
@@ -1787,7 +3201,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 750000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15600,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 3900,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 4500,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.03,
+          "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 3000,
+              "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 18000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "phev-light-truck-work",
@@ -1836,7 +3334,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 750000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15900,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 4200,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 10500,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.033,
+          "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 7500,
+              "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 36000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "electric-medium-truck-work",
@@ -1879,7 +3461,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1050000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 4500,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 21000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.024,
+          "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 16800,
+              "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 60000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "hev-medium-truck-work",
@@ -1922,7 +3588,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1050000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15600,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 3900,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 4500,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.03,
+          "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 3000,
+              "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 18000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "phev-medium-truck-work",
@@ -1971,7 +3721,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1050000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15900,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 4200,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 10500,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.033,
+          "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 7500,
+              "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 36000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "electric-heavy-truck-work",
@@ -2014,7 +3848,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1500000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 4500,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 21000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.024,
+          "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 16800,
+              "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 60000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "hev-heavy-truck-work",
@@ -2057,7 +3975,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1500000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15600,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 3900,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 4500,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.03,
+          "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 3000,
+              "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 18000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "phev-heavy-truck-work",
@@ -2106,7 +4108,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1500000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15900,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 4200,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 10500,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.033,
+          "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 7500,
+              "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 36000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "electric-tractor-work",
@@ -2149,7 +4235,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 2100000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 4500,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 21000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.024,
+          "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 16800,
+              "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 60000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "hev-tractor-work",
@@ -2192,7 +4362,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 2100000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15600,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 3900,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 4500,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.03,
+          "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 3000,
+              "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 18000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "phev-tractor-work",
@@ -2241,7 +4495,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 2100000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15900,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 4200,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 10500,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.033,
+          "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 7500,
+              "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 36000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "ice-bus-work",
@@ -2284,7 +4622,77 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 900000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 3600,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 300,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.036000000000000004,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "hev-bus-work",
@@ -2327,7 +4735,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 900000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15600,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 3900,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 4500,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.03,
+          "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 3000,
+              "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 18000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "phev-bus-work",
@@ -2376,7 +4868,91 @@
       "source_ids": [
         "synthetic-method"
       ],
-      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。"
+      "assumption_note": "跨动力参数均为假想方法演示，非在售车型、不代表实车改造效果。",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 900000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15900,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 4200,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 10500,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.033,
+          "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 7500,
+              "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 36000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "sedan-ridehail",
@@ -2418,7 +4994,77 @@
       ],
       "source_ids": [
         "synthetic-method"
-      ]
+      ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 900000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "assembly_kg": {
+            "value": 1200,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "battery_kg": {
+            "value": 100,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.012,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国示例地区"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "audi-a3-enjoy-home",
@@ -2462,7 +5108,77 @@
         "audi-a3-brochure",
         "synthetic-method"
       ],
-      "assumption_note": "2025 年、12000 km/年、1.5 人及 8 元/L 均为演示运行条件；不代表该车型实际使用记录"
+      "assumption_note": "2025 年、12000 km/年、1.5 人及 8 元/L 均为演示运行条件；不代表该车型实际使用记录",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 180000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国市场（假定运行地区）"
+          },
+          "assembly_kg": {
+            "value": 1200,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国市场（假定运行地区）"
+          },
+          "battery_kg": {
+            "value": 100,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国市场（假定运行地区）"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国市场（假定运行地区）"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.012,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国市场（假定运行地区）"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国市场（假定运行地区）"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国市场（假定运行地区）"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "audi-a3-premium-home",
@@ -2506,7 +5222,77 @@
         "audi-a3-brochure",
         "synthetic-method"
       ],
-      "assumption_note": "2025 年、12000 km/年、1.5 人及 8 元/L 均为演示运行条件；不代表该车型实际使用记录"
+      "assumption_note": "2025 年、12000 km/年、1.5 人及 8 元/L 均为演示运行条件；不代表该车型实际使用记录",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 180000,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国市场（假定运行地区）"
+          },
+          "assembly_kg": {
+            "value": 1200,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国市场（假定运行地区）"
+          },
+          "battery_kg": {
+            "value": 100,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国市场（假定运行地区）"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国市场（假定运行地区）"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.012,
+          "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2025,
+          "region": "中国市场（假定运行地区）"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国市场（假定运行地区）"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国市场（假定运行地区）"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     }
   ]
 }

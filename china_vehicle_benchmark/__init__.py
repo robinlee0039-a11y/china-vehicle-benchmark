@@ -2,5 +2,5 @@
 
 from .model import calculate, compare, export_crossover, load_dataset, validate_dataset
 
-__version__ = "0.2.0"
+__version__ = "0.3.0"
 __all__ = ["calculate", "compare", "export_crossover", "load_dataset", "validate_dataset"]

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "mode": "budget",
+  "budget": 7000.0,
+  "target_t": null,
+  "feasible": true,
+  "reason": null,
+  "currency": "USD",
+  "currency_year": "2024",
+  "evaluation_years": "15",
+  "max_achievable_abatement_t": 80.904576,
+  "units": {
+    "abatement": "t CO2e",
+    "cost": "USD",
+    "cost_per_t": "USD/t CO2e"
+  },
+  "method": "exact Decimal 3D Pareto dynamic programming",
+  "pareto_state_count": 2,
+  "best": {
+    "selected_ids": [
+      "lifetime-retrofit"
+    ],
+    "selected_measures": [
+      {
+        "id": "lifetime-retrofit",
+        "group": "US passenger fleet",
+        "name": "2024 Toyota Corolla / ICE (synthetic energy-saving counterfactual)",
+        "upfront_cost": 7000.0,
+        "net_cost": 2800.0,
+        "abatement_t": 80.904576,
+        "scenario_id": "epa-47343-operation-lightweight",
+        "vehicle_count": "10",
+        "evaluation_years": "15",
+        "currency": "USD",
+        "currency_year": "2024",
+        "emissions_basis": "cradle_to_grave",
+        "lifecycle_boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifecycle_allocation_method": "cutoff",
+        "lifecycle_energy_factor_scope": "well_to_wheel",
+        "lifecycle_coverage": "complete",
+        "lifetime_km": "289681.92"
+      }
+    ],
+    "upfront_cost": 7000.0,
+    "budget_remaining": 0.0,
+    "net_cost": 2800.0,
+    "abatement_t": 80.904576,
+    "cost_per_t": 34.60867281474907
+  },
+  "alternatives": [
+    {
+      "selected_ids": [],
+      "selected_measures": [],
+      "upfront_cost": 0.0,
+      "budget_remaining": 7000.0,
+      "net_cost": 0.0,
+      "abatement_t": 0.0,
+      "cost_per_t": null
+    }
+  ],
+  "assumptions": [
+    "Across-group effects are additive; at most one measure per group.",
+    "Net cost includes upfront cost. Future savings never offset upfront budget.",
+    "Alternatives are non-dominated states, not every feasible subset.",
+    "Amounts are undiscounted in one currency year; no automatic currency conversion.",
+    "t CO2e always means metric tonnes (1 t = 1000 kg), never US short tons.",
+    "Lifecycle completeness is an input declaration under its stated boundary, not independent inventory verification. Costs are supplied whole-measure totals; no missing vehicle or replacement costs are inferred."
+  ],
+  "emissions_accounting": {
+    "declared": true,
+    "emissions_basis": "cradle_to_grave",
+    "lifecycle_boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+    "lifecycle_allocation_method": "cutoff",
+    "lifecycle_energy_factor_scope": "well_to_wheel",
+    "lifecycle_coverage": "complete",
+    "source_references": [
+      {
+        "measure_id": "lifetime-retrofit",
+        "scenario_id": "epa-47343-operation-lightweight",
+        "source": null
+      }
+    ],
+    "lifetime_km_by_measure": {
+      "lifetime-retrofit": "289681.92"
+    },
+    "label": "Emissions basis: cradle-to-grave; coverage complete under declared scope"
+  }
+}

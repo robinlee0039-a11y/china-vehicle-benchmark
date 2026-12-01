@@ -62,6 +62,8 @@ for vid, name, amount in (("audi-a3-enjoy", "新奥迪 A3 Sportback 35 TFSI 飞�
     vehicle.update(model_year=None, model_year_note="官网目录为 2025，原资料车型年款未核实", energy_kind="公开实值", consumption_basis="标称", test_cycle="WLTC", source_ids=["audi-a3-brochure"], classification_status="乘用车及车身为研究分类，具体标准对应关系待核实")
     scenario.update(region="中国市场（假定运行地区）", energy_kind="公开实值", price_kind="用户输入", factor_kind="合成示例", boundary="使用阶段（假定汽油因子 2.5 kg CO2e/L；非实测排放）", source_ids=["audi-a3-brochure", "synthetic-method"], assumption_note="2025 年、12000 km/年、1.5 人及 8 元/L 均为演示运行条件；不代表该车型实际使用记录")
 
+from lifecycle_demo import attach_lifecycle
+attach_lifecycle(DATA)
 text = json.dumps(DATA, ensure_ascii=False, indent=2) + "\n"
 (ROOT / "china_vehicle_benchmark/data/demo.json").write_text(text, encoding="utf-8")
 (ROOT / "examples/dataset-template.json").write_text(text, encoding="utf-8")

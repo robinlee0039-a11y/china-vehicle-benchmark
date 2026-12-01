@@ -28,6 +28,19 @@ china-vehicle-benchmark serve --lang en --market US
 
 Building needs setuptools. Running from source, viewing examples, and executing the standard-library tests work offline.
 
+## Full lifecycle mode (0.3)
+
+Choose **Full lifecycle** alongside the existing operating view. The dashboard exposes lifespan, materials, assembly, initial battery, distribution, full fuel cycle, maintenance, replacement events, end-of-life treatment and recycling credit, with editable inventories and explicit source coverage. It also reports lifetime distance/service intensities and replacement-aware TCO.
+
+Every added bundled lifecycle number is a **synthetic scenario assumption**, including the EPA and Audi configurations. These are not official vehicle LCAs, ISO verifications, or GREET results. Unknown inventory entries produce a null total and exact gaps, never assumed zeros. Complete means complete only under the declared boundary; exclusions remain visible.
+
+```bash
+python -m china_vehicle_benchmark compare --analysis-basis lifecycle --lang en --market US --scenario epa-47343-operation --scenario epa-47909-operation --scenario epa-47243-operation --scenario epa-47500-operation --out results/lifecycle
+python -m china_vehicle_benchmark crossover --analysis-basis lifecycle --lang en --market US --scenario epa-47500-operation --energy electricity --reduction 1 --vehicle-count 10 --out results/lifecycle/phev-crossover.json
+```
+
+Default demo lifespan is an editable 15 years. Annual mode/route sequences repeat across the lifespan; replacement events stay at their declared distances, and end-of-life applies only at the exact endpoint. Full paired export keeps the matching lifetime evaluation period. See the [inventory contract](docs/lifecycle-data-schema.en.md), [methodology and exclusions](docs/lifecycle-methodology.en.md), and [three-tool lifecycle pipeline](examples/lifecycle-pipeline/README.md) ([portable runner](examples/lifecycle-pipeline/run_pipeline.py)).
+
 ## US data actually included
 
 The US sample contains **36 configurations and 36 scenarios**: **32 hypothetical configurations** across sedan, SUV, MPV, light truck, medium truck, heavy rigid truck, semitrailer tractor, and commercial bus, each with ICE/BEV/HEV/PHEV variants; plus **four MY2024 passenger-car records** from US EPA/DOE FuelEconomy.gov:

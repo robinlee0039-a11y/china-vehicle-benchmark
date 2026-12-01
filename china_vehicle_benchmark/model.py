@@ -265,12 +265,17 @@ def compare(data, scenario_ids=None, overrides=None, *, lang="zh", units="metric
 def export_csv(result):
     out = io.StringIO(newline="")
     fields = ["market", "annual_energy_cost", "cost_per_vehicle_km", "cost_per_transport_unit", "tco", "display_json", "scenario_id", "vehicle_id", "name", "use", "category", "body", "mass_class", "powertrain", "region", "year", "test_cycle", "consumption_basis", "energy_kind", "price_kind", "factor_kind", "annual_km", "energy_per_100km", "nominal_energy_per_100km", "measured_energy_per_100km", "energy_units", "annual_emissions_kg", "g_per_vehicle_km", "annual_energy_cost_cny", "cny_per_vehicle_km", "transport_work", "transport_unit", "g_per_transport_unit", "cny_per_transport_unit", "occupancy", "payload_t", "empty_ratio", "evaluation_years", "tco_cny", "currency", "currency_year", "boundary", "equal_service_baseline_id", "equal_service_annual_saving_kg", "equal_service_reference_work", "source_ids", "sources_json", "stages_json", "cost_json"]
+    if result.get("analysis_basis") == "lifecycle":
+        fields = ["emissions_basis", "lifecycle_total_kg", "lifecycle_g_per_vehicle_km", "lifecycle_g_per_transport_unit", "lifecycle_tco", "lifecycle_equal_service_baseline_id", "lifecycle_equal_service_saving_kg", "lifecycle_json"] + fields
     if any(r["currency"] != "CNY" for r in result["rows"]):
         fields = [f for f in fields if f not in ("annual_energy_cost_cny", "cny_per_vehicle_km", "cny_per_transport_unit", "tco_cny")]
     writer = csv.DictWriter(out, fieldnames=fields, extrasaction="ignore")
     writer.writeheader()
     for row in result["rows"]:
         record = dict(row)
+        if "lifecycle" in row:
+            record["emissions_basis"] = "cradle_to_grave" if row["lifecycle"]["coverage"] == "complete" else row["lifecycle"]["coverage"]
+            record["lifecycle_json"] = json.dumps(row["lifecycle"], ensure_ascii=False, separators=(",", ":"))
         record["display_json"] = json.dumps(row.get("display", present_row(row)), ensure_ascii=False, separators=(",", ":"))
         record["sources_json"] = [s for s in result["sources"] if s["id"] in row["source_ids"]]
         record["stages_json"] = row["stages"]
@@ -315,6 +320,10 @@ def export_crossover(data, scenario_id, *, energy=None, reduction=1.0, manufactu
         for key, factor in stage["factors"].items():
             source = source_lookup[factor["source_id"]]
             factors[key] = {"value": factor["value"], "unit": factor["unit"], "source": source["institution"] + ": " + source["locator"] + " (" + source["url"] + ")", "year": factor.get("year", source["year"]), "region": factor.get("region", source["region"]), "boundary": scenario["boundary"]}
+            if "upstream_value" in factor:
+                factors[key]["upstream_value"] = factor["upstream_value"]
+            if "upstream_source" in factor:
+                factors[key]["upstream_source"] = factor["upstream_source"]
         exported_stage = {"distance_km": stage["km"] * years, "factors": factors}
         if variable_energy:
             original = copy.deepcopy(stage.get("energy_per_100km", vehicle["energy_per_100km"]))
@@ -332,17 +341,24 @@ def result_svg(result):
     rows = result["rows"]
     english = result.get("lang") == "en"
     us = result.get("display_units") == "us"
-    value = lambda row: row["g_per_vehicle_km"] * (KM_PER_MILE if us else 1)
-    title = "Vehicle operating emissions" if english else "中国车型运行排放比较"
+    lifecycle = result.get("analysis_basis") == "lifecycle"
+    value = lambda row: (row.get("lifecycle_g_per_vehicle_km") if lifecycle else row["g_per_vehicle_km"]) * (KM_PER_MILE if us else 1) if (not lifecycle or row.get("lifecycle_g_per_vehicle_km") is not None) else None
+    title = ("Vehicle lifecycle emissions" if lifecycle else "Vehicle operating emissions") if english else ("车辆全生命周期排放" if lifecycle else "中国车型运行排放比较")
     subtitle = (f"Sample: {len(rows)} scenarios / {result['configuration_count']} configurations; operating phase; g CO2e/" + ("mile" if us else "km")) if english else f"样本 {len(rows)} 个场景 / {result['configuration_count']} 个配置；使用阶段；g CO₂e/" + ("车英里" if us else "车公里")
+    if lifecycle:
+        subtitle = (f"Sample: {len(rows)} scenarios / {result['configuration_count']} configurations; lifecycle within declared scope; g CO2e/" + ("mile" if us else "km")) if english else f"样本 {len(rows)} 个场景 / {result['configuration_count']} 个配置；生命周期（声明范围）；g CO₂e/" + ("车英里" if us else "车公里")
     height = 150 + len(rows) * 52
-    maxv = max((value(r) for r in rows), default=1) or 1
+    maxv = max((value(r) for r in rows if value(r) is not None), default=1) or 1
     lines = [f'<svg xmlns="http://www.w3.org/2000/svg" width="960" height="{height}" viewBox="0 0 960 {height}"><rect width="100%" height="100%" fill="#f5f8fd"/><g font-family="Microsoft YaHei,Arial,sans-serif" fill="#172d4f"><text x="32" y="38" font-size="24" font-weight="bold">{escape(title)}</text>', f'<text x="32" y="66" font-size="13">{escape(subtitle)}</text>']
     contexts = sorted({f'{r["year"]} {r["region"]} {r["test_cycle"]}' for r in rows})
     lines.append(f'<text x="32" y="90" font-size="12">{escape("；".join(contexts))}</text>')
     for i, r in enumerate(rows):
         y = 120 + i * 52
         color = "#db7029" if r["transport_unit"] in ("吨公里", "tonne-km") else "#245dd0"
-        lines.append(f'<text x="32" y="{y+18}" font-size="13">{escape(r["name"][:19])}</text><rect x="300" y="{y}" width="{value(r)/maxv*510:.2f}" height="25" rx="3" fill="{color}"/><text x="{310+value(r)/maxv*510:.2f}" y="{y+18}" font-size="13">{value(r):.1f}</text>')
+        val = value(r)
+        if val is None:
+            lines.append(f'<text x="32" y="{y+18}" font-size="13">{escape(r["name"][:19])}</text><text x="310" y="{y+18}" font-size="13">{"Unavailable: incomplete inventory" if english else "缺数据：清单不完整"}</text>')
+        else:
+            lines.append(f'<text x="32" y="{y+18}" font-size="13">{escape(r["name"][:19])}</text><rect x="300" y="{y}" width="{max(0,val)/maxv*510:.2f}" height="25" rx="3" fill="{color}"/><text x="{310+max(0,val)/maxv*510:.2f}" y="{y+18}" font-size="13">{val:.1f}</text>')
     lines.append('</g></svg>')
     return "".join(lines)

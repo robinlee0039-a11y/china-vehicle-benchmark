@@ -11,6 +11,7 @@ from urllib.parse import urlsplit, parse_qs
 
 from .model import compare, export_csv, export_crossover, load_dataset, result_svg, validate_dataset
 from .units import localize_error, overrides_from_display
+from .lifecycle import compare_lifecycle, export_lifecycle_crossover
 
 
 def dump(value):
@@ -55,7 +56,7 @@ def make_handler(dataset, *, default_lang="zh", default_market="CN"):
             if path == "/api/demo":
                 selected = dataset if market == default_market else load_dataset(market=market)
                 return self.send(200, dump(selected))
-            files = {"/": ("index.html", "text/html; charset=utf-8"), "/app.js": ("app.js", "text/javascript; charset=utf-8"), "/style.css": ("style.css", "text/css; charset=utf-8")}
+            files = {"/": ("index.html", "text/html; charset=utf-8"), "/app.js": ("app.js", "text/javascript; charset=utf-8"), "/lifecycle-ui.js": ("lifecycle-ui.js", "text/javascript; charset=utf-8"), "/style.css": ("style.css", "text/css; charset=utf-8")}
             if path in files:
                 filename, mime = files[path]
                 if path == "/":
@@ -83,14 +84,21 @@ def make_handler(dataset, *, default_lang="zh", default_market="CN"):
                         raise ValueError("每次请选择 1 至 4 个运行场景")
                     units = payload.get("units", "metric")
                     overrides = overrides_from_display(payload.get("overrides", {}), units) if payload.get("display_inputs") else payload.get("overrides")
-                    result = compare(data, ids, overrides, lang=payload.get("lang", default_lang), units=units)
+                    calculator = compare_lifecycle if payload.get("analysis_basis") == "lifecycle" else compare
+                    result = calculator(data, ids, overrides, lang=payload.get("lang", default_lang), units=units)
                     result["csv"] = export_csv(result)
                     result["svg"] = result_svg(result)
                     return self.send(200, dump(result))
                 if path == "/api/crossover":
                     allowed = ("energy", "reduction", "manufacturing_delta", "manufacturing_baseline", "vehicle_count", "evaluation_years")
                     options = {k: v for k, v in payload.get("options", {}).items() if k in allowed}
-                    return self.send(200, dump(export_crossover(data, payload.get("scenario_id"), lang=payload.get("lang", default_lang), **options)))
+                    exporter = export_lifecycle_crossover if payload.get("analysis_basis") == "lifecycle" else export_crossover
+                    if payload.get("analysis_basis") == "lifecycle":
+                        overrides = payload.get("overrides", {})
+                        if payload.get("display_inputs"):
+                            overrides = overrides_from_display({payload.get("scenario_id"): overrides}, payload.get("units", "metric"))[payload.get("scenario_id")]
+                        options["overrides"] = overrides
+                    return self.send(200, dump(exporter(data, payload.get("scenario_id"), lang=payload.get("lang", default_lang), **options)))
                 if path == "/api/validate":
                     return self.send(200, dump({"configurations": len(data["vehicles"]), "scenarios": len(data["scenarios"])}))
                 self.send(404, dump({"error": "接口不存在"}))
@@ -135,6 +143,10 @@ def main(argv=None):
         command.add_argument("--lang", choices=("zh", "en"), default="zh", help="Interface / output language")
         command.add_argument("--market", choices=("CN", "US"), default="CN", help="Dataset market, independent of language")
         command.add_argument("--units", choices=("metric", "us"), help="Display units; default follows market")
+    for command in (calc, cross):
+        command.add_argument("--analysis-basis", choices=("operating", "lifecycle"), default="operating")
+        command.add_argument("--lifetime-years", type=float, help="Lifecycle lifetime years; default uses sourced scenario inventory")
+        command.add_argument("--lifetime-km", type=float, help="Explicit lifecycle lifetime distance in canonical km")
     args = parser.parse_args(argv)
     try:
         data = load_dataset(args.data, market=args.market)
@@ -152,7 +164,10 @@ def main(argv=None):
             finally:
                 server.server_close()
         elif args.command == "compare":
-            result = compare(data, args.scenarios, lang=args.lang, units=args.units or ("us" if args.market == "US" else "metric"))
+            ids = args.scenarios or [s["id"] for s in data["scenarios"]]
+            life_override = {key: value for key, value in (("lifetime_years", args.lifetime_years), ("lifetime_km", args.lifetime_km)) if value is not None}
+            calculator = compare_lifecycle if args.analysis_basis == "lifecycle" else compare
+            result = calculator(data, args.scenarios, {sid: life_override for sid in ids}, lang=args.lang, units=args.units or ("us" if args.market == "US" else "metric"))
             args.out.mkdir(parents=True, exist_ok=True)
             (args.out / "comparison.json").write_text(dump(result), encoding="utf-8")
             (args.out / "comparison.csv").write_text(export_csv(result), encoding="utf-8-sig", newline="")
@@ -160,8 +175,15 @@ def main(argv=None):
             print(f"Exported {result['configuration_count']} configurations / {result['scenario_count']} scenarios to {args.out}" if args.lang == "en" else f"已导出 {result['configuration_count']} 个配置、{result['scenario_count']} 个场景至 {args.out}")
         elif args.command == "crossover":
             scenario_id = "epa-47343-operation" if args.market == "US" and args.scenario == "sedan-home" else args.scenario
-            result = export_crossover(data, scenario_id, energy=args.energy, reduction=args.reduction, manufacturing_delta=args.manufacturing_delta,
-                                      manufacturing_baseline=args.manufacturing_baseline, vehicle_count=args.vehicle_count, evaluation_years=args.evaluation_years, lang=args.lang)
+            options = dict(energy=args.energy, reduction=args.reduction, manufacturing_delta=args.manufacturing_delta,
+                           manufacturing_baseline=args.manufacturing_baseline, vehicle_count=args.vehicle_count, lang=args.lang)
+            if args.analysis_basis == "lifecycle":
+                options["overrides"] = {key: value for key, value in (("lifetime_years", args.lifetime_years), ("lifetime_km", args.lifetime_km)) if value is not None}
+                if "--evaluation-years" in raw_args:
+                    options["evaluation_years"] = args.evaluation_years
+                result = export_lifecycle_crossover(data, scenario_id, **options)
+            else:
+                result = export_crossover(data, scenario_id, evaluation_years=args.evaluation_years, **options)
             args.out.parent.mkdir(parents=True, exist_ok=True)
             args.out.write_text(dump(result), encoding="utf-8")
             print(f"Exported synthetic counterfactual to {args.out}" if args.lang == "en" else f"已导出合成对照场景至 {args.out}")

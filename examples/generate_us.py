@@ -51,6 +51,8 @@ factors = s["stages"][0]["factors"]
 prices = s["stages"][0]["prices"]
 s["stages"] = [{"name": "Charge-depleting (50% assumed distance)", "km": 6000 * KM, "energy_per_100km": {"gasoline": 0, "electricity": 29/KM}, "factors": copy.deepcopy(factors), "prices": prices}, {"name": "Charge-sustaining (50% assumed distance)", "km": 6000 * KM, "energy_per_100km": {"gasoline": 100*GAL/(48*KM), "electricity": 0}, "factors": copy.deepcopy(factors), "prices": prices}]
 DATA["scenarios"] = DATA["scenarios"][-4:] + DATA["scenarios"][:-4]
+from lifecycle_demo import attach_lifecycle
+attach_lifecycle(DATA)
 text = json.dumps(DATA, ensure_ascii=False, indent=2) + "\n"
 (ROOT / "china_vehicle_benchmark/data/us.json").write_text(text, encoding="utf-8")
 (ROOT / "examples/us-dataset.json").write_text(text, encoding="utf-8")

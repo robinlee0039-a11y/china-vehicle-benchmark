@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "market": "CN",
+      "language": "zh",
+      "status": "passed",
+      "lifetime_km": 180000,
+      "lifetime_years": 15,
+      "vehicle_count": 10,
+      "net_abatement_kg_per_vehicle": 3900.0,
+      "fleet_metric_tonnes_CO2e": 39.0,
+      "currency": "CNY",
+      "currency_year": 2025,
+      "whole_fleet_upfront_cost": 7000,
+      "whole_fleet_lifetime_net_cost": 2800
+    },
+    {
+      "market": "US",
+      "language": "en",
+      "status": "passed",
+      "lifetime_km": 289681.92,
+      "lifetime_years": 15,
+      "vehicle_count": 10,
+      "net_abatement_kg_per_vehicle": 8090.4576,
+      "fleet_metric_tonnes_CO2e": 80.90457599999999,
+      "currency": "USD",
+      "currency_year": 2024,
+      "whole_fleet_upfront_cost": 7000,
+      "whole_fleet_lifetime_net_cost": 2800
+    }
+  ],
+  "execution": "Three installed CLIs executed in isolated Python subprocesses, entirely offline.",
+  "data_note": "All lifecycle inventories, factors, retrofit effects and costs are synthetic scenario assumptions. EPA nominal fuel economy is retained as a separate source fact."
+}

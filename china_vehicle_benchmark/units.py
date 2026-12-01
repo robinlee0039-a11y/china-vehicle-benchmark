@@ -58,6 +58,8 @@ def overrides_from_display(overrides, units="metric"):
             values["annual_km"] = native_number(values.pop("annual_distance"), "overrides." + sid + ".annual_distance") * KM_PER_MILE
         if "payload" in values:
             values["payload_t"] = native_number(values.pop("payload"), "overrides." + sid + ".payload") * TONNES_PER_SHORT_TON
+        if "lifetime_distance" in values:
+            values["lifetime_km"] = native_number(values.pop("lifetime_distance"), "overrides." + sid + ".lifetime_distance") * KM_PER_MILE
         for energy in ("gasoline", "diesel"):
             if energy in values.get("prices", {}):
                 values["prices"][energy] = native_number(values["prices"][energy], "overrides." + sid + ".prices." + energy) / L_PER_US_GALLON

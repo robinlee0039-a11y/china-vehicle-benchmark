@@ -1168,7 +1168,77 @@
             "gasoline": 0.9246021832535195
           }
         }
-      ]
+      ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 289681.92,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1200,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 100,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.012,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "epa-47243-operation",
@@ -1213,7 +1283,91 @@
             "gasoline": 0.9246021832535195
           }
         }
-      ]
+      ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 289681.92,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5200,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1300,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 1500,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.01,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 1000,
+              "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 1000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "epa-47909-operation",
@@ -1258,7 +1412,91 @@
             "electricity": 0.16
           }
         }
-      ]
+      ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 289681.92,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1500,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 7000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.008,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 5600,
+              "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 3500
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "epa-47500-operation",
@@ -1338,7 +1576,91 @@
           }
         }
       ],
-      "test_cycle": "EPA combined (nominal)"
+      "test_cycle": "EPA combined (nominal)",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 289681.92,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5300,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1400,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 3500,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.011,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 2500,
+              "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 2000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
     },
     {
       "id": "us-sedan-operation",
@@ -1381,6 +1703,76 @@
       "source_ids": [
         "us-assumptions"
       ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 289681.92,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1200,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 100,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.012,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US",
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
     },
@@ -1425,6 +1817,90 @@
       "source_ids": [
         "us-assumptions"
       ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 289681.92,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1500,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 7000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.008,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 5600,
+              "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 3500
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US",
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
     },
@@ -1469,6 +1945,76 @@
       "source_ids": [
         "us-assumptions"
       ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 362102.4,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1200,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 100,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.012,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US",
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
     },
@@ -1513,6 +2059,90 @@
       "source_ids": [
         "us-assumptions"
       ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 362102.4,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1500,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 7000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.008,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 5600,
+              "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 3500
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US",
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
     },
@@ -1557,6 +2187,76 @@
       "source_ids": [
         "us-assumptions"
       ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 434522.88000000006,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1200,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 100,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.012,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US",
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
     },
@@ -1601,6 +2301,90 @@
       "source_ids": [
         "us-assumptions"
       ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1207008.0000000002,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 4500,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 21000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.024,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 16800,
+              "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 10500
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US",
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
     },
@@ -1645,6 +2429,76 @@
       "source_ids": [
         "us-assumptions"
       ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1689811.2,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 3600,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 300,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.036000000000000004,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US",
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
     },
@@ -1689,6 +2543,76 @@
       "source_ids": [
         "us-assumptions"
       ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 2414016.0000000005,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 3600,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 300,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.036000000000000004,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US",
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
     },
@@ -1733,6 +2657,76 @@
       "source_ids": [
         "us-assumptions"
       ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 3379622.4,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 3600,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 300,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.036000000000000004,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US",
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
     },
@@ -1777,6 +2771,90 @@
       "source_ids": [
         "us-assumptions"
       ],
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1448409.6,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 4500,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 21000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.024,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 16800,
+              "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 10500
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US",
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
     },
@@ -1822,6 +2900,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 289681.92,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5200,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1300,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 1500,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.01,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 1000,
+              "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 1000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -1872,6 +3034,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 289681.92,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5300,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1400,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 3500,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.011,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 2500,
+              "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 2000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -1916,6 +3162,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 362102.4,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5200,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1300,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 1500,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.01,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 1000,
+              "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 1000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -1966,6 +3296,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 362102.4,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5300,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1400,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 3500,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.011,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 2500,
+              "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 2000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2010,6 +3424,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 434522.88000000006,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1500,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 7000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.008,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 5600,
+              "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 3500
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2054,6 +3552,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 434522.88000000006,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5200,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1300,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 1500,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.01,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 1000,
+              "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 1000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2104,6 +3686,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 434522.88000000006,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5300,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1400,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 3500,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.011,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 2500,
+              "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 2000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2148,6 +3814,76 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1207008.0000000002,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 3600,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 300,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.036000000000000004,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2192,6 +3928,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1207008.0000000002,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15600,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 3900,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 4500,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.03,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 3000,
+              "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 3000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2242,6 +4062,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1207008.0000000002,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15900,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 4200,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 10500,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.033,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 7500,
+              "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 6000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2286,6 +4190,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1689811.2,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 4500,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 21000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.024,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 16800,
+              "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 10500
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2330,6 +4318,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1689811.2,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15600,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 3900,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 4500,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.03,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 3000,
+              "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 3000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2380,6 +4452,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1689811.2,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15900,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 4200,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 10500,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.033,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 7500,
+              "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 6000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2424,6 +4580,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 2414016.0000000005,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 4500,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 21000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.024,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 16800,
+              "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 10500
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2468,6 +4708,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 2414016.0000000005,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15600,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 3900,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 4500,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.03,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 3000,
+              "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 3000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2518,6 +4842,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 2414016.0000000005,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15900,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 4200,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 10500,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.033,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 7500,
+              "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 6000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2562,6 +4970,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 3379622.4,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 4500,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 21000,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.024,
+          "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 16800,
+              "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 10500
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2606,6 +5098,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 3379622.4,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15600,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 3900,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 4500,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.03,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 3000,
+              "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 3000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2656,6 +5232,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 3379622.4,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15900,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 4200,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 10500,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.033,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 7500,
+              "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 6000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2700,6 +5360,76 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1448409.6,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15000,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 3600,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 300,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.036000000000000004,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2744,6 +5474,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1448409.6,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15600,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 3900,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 4500,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.03,
+          "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 3000,
+              "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 3000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     },
     {
@@ -2794,6 +5608,90 @@
         "us-assumptions"
       ],
       "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 1448409.6,
+        "lifetime_years": 15,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 15900,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 4200,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 10500,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 450,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.033,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 7500,
+              "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2024,
+              "region": "United States (illustrative)"
+            },
+            "cost": 6000
+          }
+        ],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 900,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      },
       "market": "US"
     }
   ]

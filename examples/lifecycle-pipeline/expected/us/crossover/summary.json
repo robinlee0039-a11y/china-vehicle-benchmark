@@ -1,0 +1,1599 @@
+{
+  "schema_version": 1,
+  "scenario_id": "epa-47343-operation-lightweight",
+  "units": {
+    "distance": "km",
+    "emissions": "kg CO2e/vehicle",
+    "net_abatement": "kg CO2e/vehicle"
+  },
+  "horizon_km": 289681.92,
+  "equality_points_km": [
+    20000.0
+  ],
+  "equality_intervals_km": [],
+  "jump_crossovers": [],
+  "sustained_breakeven_km": 20000.0,
+  "sustained_breakeven_scope": "Right-continuous cumulative values through the supplied horizon; equality included",
+  "status": "Break-even reached within horizon",
+  "language": "en",
+  "display": {
+    "distance_unit": "mi",
+    "horizon_distance": 179999.99999999997,
+    "equality_points": [
+      12427.423844746678
+    ],
+    "equality_intervals": [],
+    "sustained_breakeven_distance": 12427.423844746678
+  },
+  "baseline_total_kg": 68629.679136,
+  "improved_total_kg": 60539.22153599998,
+  "net_abatement_kg": 8090.457600000023,
+  "vehicle_count": 10,
+  "evaluation_years": 15.0,
+  "currency": "USD",
+  "segments": [
+    {
+      "stage_index": 0,
+      "stage_name": "Stage 1",
+      "start_km": 0.0,
+      "end_km": 19312.128,
+      "distance_km": 19312.128,
+      "baseline_kg_per_km": 0.2136125,
+      "improved_kg_per_km": 0.1836125,
+      "baseline_use_kg": 3893.5664064000002,
+      "improved_use_kg": 3314.2025664000003,
+      "baseline_maintenance_kg": 231.74553600000002,
+      "improved_maintenance_kg": 231.74553600000002,
+      "baseline_start_kg": 6450.0,
+      "improved_start_kg": 7050.0,
+      "baseline_total_before_events_kg": 10575.3119424,
+      "improved_total_before_events_kg": 10595.9481024,
+      "baseline_total_kg": 10575.3119424,
+      "improved_total_kg": 10595.9481024,
+      "net_abatement_kg": -20.636160000000018,
+      "event_count_at_end": 0
+    },
+    {
+      "stage_index": 1,
+      "stage_name": "Stage 2",
+      "start_km": 19312.128,
+      "end_km": 38624.256,
+      "distance_km": 19312.128,
+      "baseline_kg_per_km": 0.2136125,
+      "improved_kg_per_km": 0.1836125,
+      "baseline_use_kg": 3893.5664064000002,
+      "improved_use_kg": 3314.2025664000003,
+      "baseline_maintenance_kg": 231.74553600000002,
+      "improved_maintenance_kg": 231.74553600000002,
+      "baseline_start_kg": 10575.3119424,
+      "improved_start_kg": 10595.9481024,
+      "baseline_total_before_events_kg": 14700.623884800001,
+      "improved_total_before_events_kg": 14141.896204800001,
+      "baseline_total_kg": 14700.623884800001,
+      "improved_total_kg": 14141.896204800001,
+      "net_abatement_kg": 558.72768,
+      "event_count_at_end": 0
+    },
+    {
+      "stage_index": 2,
+      "stage_name": "Stage 3",
+      "start_km": 38624.256,
+      "end_km": 57936.384000000005,
+      "distance_km": 19312.128000000004,
+      "baseline_kg_per_km": 0.2136125,
+      "improved_kg_per_km": 0.1836125,
+      "baseline_use_kg": 3893.5664064000007,
+      "improved_use_kg": 3314.2025664000007,
+      "baseline_maintenance_kg": 231.74553600000004,
+      "improved_maintenance_kg": 231.74553600000004,
+      "baseline_start_kg": 14700.623884800001,
+      "improved_start_kg": 14141.896204800001,
+      "baseline_total_before_events_kg": 18825.935827200003,
+      "improved_total_before_events_kg": 17687.8443072,
+      "baseline_total_kg": 18825.935827200003,
+      "improved_total_kg": 17687.8443072,
+      "net_abatement_kg": 1138.0915200000018,
+      "event_count_at_end": 0
+    },
+    {
+      "stage_index": 3,
+      "stage_name": "Stage 4",
+      "start_km": 57936.384000000005,
+      "end_km": 77248.512,
+      "distance_km": 19312.127999999997,
+      "baseline_kg_per_km": 0.2136125,
+      "improved_kg_per_km": 0.1836125,
+      "baseline_use_kg": 3893.5664063999993,
+      "improved_use_kg": 3314.2025663999993,
+      "baseline_maintenance_kg": 231.74553599999996,
+      "improved_maintenance_kg": 231.74553599999996,
+      "baseline_start_kg": 18825.935827200003,
+      "improved_start_kg": 17687.8443072,
+      "baseline_total_before_events_kg": 22951.247769600002,
+      "improved_total_before_events_kg": 21233.792409600002,
+      "baseline_total_kg": 22951.247769600002,
+      "improved_total_kg": 21233.792409600002,
+      "net_abatement_kg": 1717.45536,
+      "event_count_at_end": 0
+    },
+    {
+      "stage_index": 4,
+      "stage_name": "Stage 5",
+      "start_km": 77248.512,
+      "end_km": 96560.64,
+      "distance_km": 19312.127999999997,
+      "baseline_kg_per_km": 0.2136125,
+      "improved_kg_per_km": 0.1836125,
+      "baseline_use_kg": 3893.5664063999993,
+      "improved_use_kg": 3314.2025663999993,
+      "baseline_maintenance_kg": 231.74553599999996,
+      "improved_maintenance_kg": 231.74553599999996,
+      "baseline_start_kg": 22951.247769600002,
+      "improved_start_kg": 21233.792409600002,
+      "baseline_total_before_events_kg": 27076.559712,
+      "improved_total_before_events_kg": 24779.740512,
+      "baseline_total_kg": 27076.559712,
+      "improved_total_kg": 24779.740512,
+      "net_abatement_kg": 2296.819199999998,
+      "event_count_at_end": 0
+    },
+    {
+      "stage_index": 5,
+      "stage_name": "Stage 6",
+      "start_km": 96560.64,
+      "end_km": 115872.768,
+      "distance_km": 19312.127999999997,
+      "baseline_kg_per_km": 0.2136125,
+      "improved_kg_per_km": 0.1836125,
+      "baseline_use_kg": 3893.5664063999993,
+      "improved_use_kg": 3314.2025663999993,
+      "baseline_maintenance_kg": 231.74553599999996,
+      "improved_maintenance_kg": 231.74553599999996,
+      "baseline_start_kg": 27076.559712,
+      "improved_start_kg": 24779.740512,
+      "baseline_total_before_events_kg": 31201.871654399998,
+      "improved_total_before_events_kg": 28325.6886144,
+      "baseline_total_kg": 31201.871654399998,
+      "improved_total_kg": 28325.6886144,
+      "net_abatement_kg": 2876.18304,
+      "event_count_at_end": 0
+    },
+    {
+      "stage_index": 6,
+      "stage_name": "Stage 7",
+      "start_km": 115872.768,
+      "end_km": 135184.896,
+      "distance_km": 19312.12800000001,
+      "baseline_kg_per_km": 0.2136125,
+      "improved_kg_per_km": 0.1836125,
+      "baseline_use_kg": 3893.5664064000025,
+      "improved_use_kg": 3314.202566400002,
+      "baseline_maintenance_kg": 231.74553600000013,
+      "improved_maintenance_kg": 231.74553600000013,
+      "baseline_start_kg": 31201.871654399998,
+      "improved_start_kg": 28325.6886144,
+      "baseline_total_before_events_kg": 35327.1835968,
+      "improved_total_before_events_kg": 31871.636716800003,
+      "baseline_total_kg": 35327.1835968,
+      "improved_total_kg": 31871.636716800003,
+      "net_abatement_kg": 3455.546879999998,
+      "event_count_at_end": 0
+    },
+    {
+      "stage_index": 7,
+      "stage_name": "Stage 8",
+      "start_km": 135184.896,
+      "end_km": 154497.024,
+      "distance_km": 19312.127999999997,
+      "baseline_kg_per_km": 0.2136125,
+      "improved_kg_per_km": 0.1836125,
+      "baseline_use_kg": 3893.5664063999993,
+      "improved_use_kg": 3314.2025663999993,
+      "baseline_maintenance_kg": 231.74553599999996,
+      "improved_maintenance_kg": 231.74553599999996,
+      "baseline_start_kg": 35327.1835968,
+      "improved_start_kg": 31871.636716800003,
+      "baseline_total_before_events_kg": 39452.495539200005,
+      "improved_total_before_events_kg": 35417.584819200005,
+      "baseline_total_kg": 39452.495539200005,
+      "improved_total_kg": 35417.584819200005,
+      "net_abatement_kg": 4034.91072,
+      "event_count_at_end": 0
+    },
+    {
+      "stage_index": 8,
+      "stage_name": "Stage 9",
+      "start_km": 154497.024,
+      "end_km": 173809.152,
+      "distance_km": 19312.127999999997,
+      "baseline_kg_per_km": 0.2136125,
+      "improved_kg_per_km": 0.1836125,
+      "baseline_use_kg": 3893.5664063999993,
+      "improved_use_kg": 3314.2025663999993,
+      "baseline_maintenance_kg": 231.74553599999996,
+      "improved_maintenance_kg": 231.74553599999996,
+      "baseline_start_kg": 39452.495539200005,
+      "improved_start_kg": 35417.584819200005,
+      "baseline_total_before_events_kg": 43577.8074816,
+      "improved_total_before_events_kg": 38963.5329216,
+      "baseline_total_kg": 43577.8074816,
+      "improved_total_kg": 38963.5329216,
+      "net_abatement_kg": 4614.274559999998,
+      "event_count_at_end": 0
+    },
+    {
+      "stage_index": 9,
+      "stage_name": "Stage 10",
+      "start_km": 173809.152,
+      "end_km": 193121.28,
+      "distance_km": 19312.127999999997,
+      "baseline_kg_per_km": 0.2136125,
+      "improved_kg_per_km": 0.1836125,
+      "baseline_use_kg": 3893.5664063999993,
+      "improved_use_kg": 3314.2025663999993,
+      "baseline_maintenance_kg": 231.74553599999996,
+      "improved_maintenance_kg": 231.74553599999996,
+      "baseline_start_kg": 43577.8074816,
+      "improved_start_kg": 38963.5329216,
+      "baseline_total_before_events_kg": 47703.119424000004,
+      "improved_total_before_events_kg": 42509.481024,
+      "baseline_total_kg": 47703.119424000004,
+      "improved_total_kg": 42509.481024,
+      "net_abatement_kg": 5193.6384000000035,
+      "event_count_at_end": 0
+    },
+    {
+      "stage_index": 10,
+      "stage_name": "Stage 11",
+      "start_km": 193121.28,
+      "end_km": 212433.408,
+      "distance_km": 19312.127999999997,
+      "baseline_kg_per_km": 0.2136125,
+      "improved_kg_per_km": 0.1836125,
+      "baseline_use_kg": 3893.5664063999993,
+      "improved_use_kg": 3314.2025663999993,
+      "baseline_maintenance_kg": 231.74553599999996,
+      "improved_maintenance_kg": 231.74553599999996,
+      "baseline_start_kg": 47703.119424000004,
+      "improved_start_kg": 42509.481024,
+      "baseline_total_before_events_kg": 51828.43136640001,
+      "improved_total_before_events_kg": 46055.4291264,
+      "baseline_total_kg": 51828.43136640001,
+      "improved_total_kg": 46055.4291264,
+      "net_abatement_kg": 5773.002240000009,
+      "event_count_at_end": 0
+    },
+    {
+      "stage_index": 11,
+      "stage_name": "Stage 12",
+      "start_km": 212433.408,
+      "end_km": 231745.536,
+      "distance_km": 19312.127999999997,
+      "baseline_kg_per_km": 0.2136125,
+      "improved_kg_per_km": 0.1836125,
+      "baseline_use_kg": 3893.5664063999993,
+      "improved_use_kg": 3314.2025663999993,
+      "baseline_maintenance_kg": 231.74553599999996,
+      "improved_maintenance_kg": 231.74553599999996,
+      "baseline_start_kg": 51828.43136640001,
+      "improved_start_kg": 46055.4291264,
+      "baseline_total_before_events_kg": 55953.7433088,
+      "improved_total_before_events_kg": 49601.37722879999,
+      "baseline_total_kg": 55953.7433088,
+      "improved_total_kg": 49601.37722879999,
+      "net_abatement_kg": 6352.366080000014,
+      "event_count_at_end": 0
+    },
+    {
+      "stage_index": 12,
+      "stage_name": "Stage 13",
+      "start_km": 231745.536,
+      "end_km": 251057.664,
+      "distance_km": 19312.127999999997,
+      "baseline_kg_per_km": 0.2136125,
+      "improved_kg_per_km": 0.1836125,
+      "baseline_use_kg": 3893.5664063999993,
+      "improved_use_kg": 3314.2025663999993,
+      "baseline_maintenance_kg": 231.74553599999996,
+      "improved_maintenance_kg": 231.74553599999996,
+      "baseline_start_kg": 55953.7433088,
+      "improved_start_kg": 49601.37722879999,
+      "baseline_total_before_events_kg": 60079.05525120001,
+      "improved_total_before_events_kg": 53147.32533119999,
+      "baseline_total_kg": 60079.05525120001,
+      "improved_total_kg": 53147.32533119999,
+      "net_abatement_kg": 6931.72992000002,
+      "event_count_at_end": 0
+    },
+    {
+      "stage_index": 13,
+      "stage_name": "Stage 14",
+      "start_km": 251057.664,
+      "end_km": 270369.792,
+      "distance_km": 19312.128000000026,
+      "baseline_kg_per_km": 0.2136125,
+      "improved_kg_per_km": 0.1836125,
+      "baseline_use_kg": 3893.5664064000052,
+      "improved_use_kg": 3314.2025664000043,
+      "baseline_maintenance_kg": 231.74553600000033,
+      "improved_maintenance_kg": 231.74553600000033,
+      "baseline_start_kg": 60079.05525120001,
+      "improved_start_kg": 53147.32533119999,
+      "baseline_total_before_events_kg": 64204.36719360002,
+      "improved_total_before_events_kg": 56693.27343359999,
+      "baseline_total_kg": 64204.36719360002,
+      "improved_total_kg": 56693.27343359999,
+      "net_abatement_kg": 7511.093760000025,
+      "event_count_at_end": 0
+    },
+    {
+      "stage_index": 14,
+      "stage_name": "Stage 15",
+      "start_km": 270369.792,
+      "end_km": 289681.92,
+      "distance_km": 19312.127999999968,
+      "baseline_kg_per_km": 0.2136125,
+      "improved_kg_per_km": 0.1836125,
+      "baseline_use_kg": 3893.5664063999934,
+      "improved_use_kg": 3314.2025663999943,
+      "baseline_maintenance_kg": 231.74553599999962,
+      "improved_maintenance_kg": 231.74553599999962,
+      "baseline_start_kg": 64204.36719360002,
+      "improved_start_kg": 56693.27343359999,
+      "baseline_total_before_events_kg": 68329.679136,
+      "improved_total_before_events_kg": 60239.22153599998,
+      "baseline_total_kg": 68629.679136,
+      "improved_total_kg": 60539.22153599998,
+      "net_abatement_kg": 8090.457600000023,
+      "event_count_at_end": 2
+    }
+  ],
+  "points": [
+    {
+      "distance_km": 0.0,
+      "baseline_kg": 6450.0,
+      "improved_kg": 7050.0,
+      "net_abatement_kg": -600.0,
+      "event_position": "after_events"
+    },
+    {
+      "distance_km": 19312.128,
+      "baseline_kg": 10575.3119424,
+      "improved_kg": 10595.9481024,
+      "net_abatement_kg": -20.636160000000018,
+      "event_position": "after_events"
+    },
+    {
+      "distance_km": 38624.256,
+      "baseline_kg": 14700.623884800001,
+      "improved_kg": 14141.896204800001,
+      "net_abatement_kg": 558.72768,
+      "event_position": "after_events"
+    },
+    {
+      "distance_km": 57936.384000000005,
+      "baseline_kg": 18825.935827200003,
+      "improved_kg": 17687.8443072,
+      "net_abatement_kg": 1138.0915200000018,
+      "event_position": "after_events"
+    },
+    {
+      "distance_km": 77248.512,
+      "baseline_kg": 22951.247769600002,
+      "improved_kg": 21233.792409600002,
+      "net_abatement_kg": 1717.45536,
+      "event_position": "after_events"
+    },
+    {
+      "distance_km": 96560.64,
+      "baseline_kg": 27076.559712,
+      "improved_kg": 24779.740512,
+      "net_abatement_kg": 2296.819199999998,
+      "event_position": "after_events"
+    },
+    {
+      "distance_km": 115872.768,
+      "baseline_kg": 31201.871654399998,
+      "improved_kg": 28325.6886144,
+      "net_abatement_kg": 2876.18304,
+      "event_position": "after_events"
+    },
+    {
+      "distance_km": 135184.896,
+      "baseline_kg": 35327.1835968,
+      "improved_kg": 31871.636716800003,
+      "net_abatement_kg": 3455.546879999998,
+      "event_position": "after_events"
+    },
+    {
+      "distance_km": 154497.024,
+      "baseline_kg": 39452.495539200005,
+      "improved_kg": 35417.584819200005,
+      "net_abatement_kg": 4034.91072,
+      "event_position": "after_events"
+    },
+    {
+      "distance_km": 173809.152,
+      "baseline_kg": 43577.8074816,
+      "improved_kg": 38963.5329216,
+      "net_abatement_kg": 4614.274559999998,
+      "event_position": "after_events"
+    },
+    {
+      "distance_km": 193121.28,
+      "baseline_kg": 47703.119424000004,
+      "improved_kg": 42509.481024,
+      "net_abatement_kg": 5193.6384000000035,
+      "event_position": "after_events"
+    },
+    {
+      "distance_km": 212433.408,
+      "baseline_kg": 51828.43136640001,
+      "improved_kg": 46055.4291264,
+      "net_abatement_kg": 5773.002240000009,
+      "event_position": "after_events"
+    },
+    {
+      "distance_km": 231745.536,
+      "baseline_kg": 55953.7433088,
+      "improved_kg": 49601.37722879999,
+      "net_abatement_kg": 6352.366080000014,
+      "event_position": "after_events"
+    },
+    {
+      "distance_km": 251057.664,
+      "baseline_kg": 60079.05525120001,
+      "improved_kg": 53147.32533119999,
+      "net_abatement_kg": 6931.72992000002,
+      "event_position": "after_events"
+    },
+    {
+      "distance_km": 270369.792,
+      "baseline_kg": 64204.36719360002,
+      "improved_kg": 56693.27343359999,
+      "net_abatement_kg": 7511.093760000025,
+      "event_position": "after_events"
+    },
+    {
+      "distance_km": 289681.92,
+      "baseline_kg": 68329.679136,
+      "improved_kg": 60239.22153599998,
+      "net_abatement_kg": 8090.457600000023,
+      "event_position": "before_events"
+    },
+    {
+      "distance_km": 289681.92,
+      "baseline_kg": 68629.679136,
+      "improved_kg": 60539.22153599998,
+      "net_abatement_kg": 8090.457600000023,
+      "event_position": "after_events"
+    }
+  ],
+  "timeline": [
+    {
+      "distance_km": 0.0,
+      "baseline_kg": 6450.0,
+      "improved_kg": 7050.0,
+      "net_abatement_kg": -600.0,
+      "event_position": "after_events",
+      "events": [],
+      "note": "Manufacturing once plus distribution at distance zero"
+    },
+    {
+      "distance_km": 19312.128,
+      "baseline_kg": 10575.3119424,
+      "improved_kg": 10595.9481024,
+      "net_abatement_kg": -20.636160000000018,
+      "event_position": "after_events",
+      "events": []
+    },
+    {
+      "distance_km": 38624.256,
+      "baseline_kg": 14700.623884800001,
+      "improved_kg": 14141.896204800001,
+      "net_abatement_kg": 558.72768,
+      "event_position": "after_events",
+      "events": []
+    },
+    {
+      "distance_km": 57936.384000000005,
+      "baseline_kg": 18825.935827200003,
+      "improved_kg": 17687.8443072,
+      "net_abatement_kg": 1138.0915200000018,
+      "event_position": "after_events",
+      "events": []
+    },
+    {
+      "distance_km": 77248.512,
+      "baseline_kg": 22951.247769600002,
+      "improved_kg": 21233.792409600002,
+      "net_abatement_kg": 1717.45536,
+      "event_position": "after_events",
+      "events": []
+    },
+    {
+      "distance_km": 96560.64,
+      "baseline_kg": 27076.559712,
+      "improved_kg": 24779.740512,
+      "net_abatement_kg": 2296.819199999998,
+      "event_position": "after_events",
+      "events": []
+    },
+    {
+      "distance_km": 115872.768,
+      "baseline_kg": 31201.871654399998,
+      "improved_kg": 28325.6886144,
+      "net_abatement_kg": 2876.18304,
+      "event_position": "after_events",
+      "events": []
+    },
+    {
+      "distance_km": 135184.896,
+      "baseline_kg": 35327.1835968,
+      "improved_kg": 31871.636716800003,
+      "net_abatement_kg": 3455.546879999998,
+      "event_position": "after_events",
+      "events": []
+    },
+    {
+      "distance_km": 154497.024,
+      "baseline_kg": 39452.495539200005,
+      "improved_kg": 35417.584819200005,
+      "net_abatement_kg": 4034.91072,
+      "event_position": "after_events",
+      "events": []
+    },
+    {
+      "distance_km": 173809.152,
+      "baseline_kg": 43577.8074816,
+      "improved_kg": 38963.5329216,
+      "net_abatement_kg": 4614.274559999998,
+      "event_position": "after_events",
+      "events": []
+    },
+    {
+      "distance_km": 193121.28,
+      "baseline_kg": 47703.119424000004,
+      "improved_kg": 42509.481024,
+      "net_abatement_kg": 5193.6384000000035,
+      "event_position": "after_events",
+      "events": []
+    },
+    {
+      "distance_km": 212433.408,
+      "baseline_kg": 51828.43136640001,
+      "improved_kg": 46055.4291264,
+      "net_abatement_kg": 5773.002240000009,
+      "event_position": "after_events",
+      "events": []
+    },
+    {
+      "distance_km": 231745.536,
+      "baseline_kg": 55953.7433088,
+      "improved_kg": 49601.37722879999,
+      "net_abatement_kg": 6352.366080000014,
+      "event_position": "after_events",
+      "events": []
+    },
+    {
+      "distance_km": 251057.664,
+      "baseline_kg": 60079.05525120001,
+      "improved_kg": 53147.32533119999,
+      "net_abatement_kg": 6931.72992000002,
+      "event_position": "after_events",
+      "events": []
+    },
+    {
+      "distance_km": 270369.792,
+      "baseline_kg": 64204.36719360002,
+      "improved_kg": 56693.27343359999,
+      "net_abatement_kg": 7511.093760000025,
+      "event_position": "after_events",
+      "events": []
+    },
+    {
+      "distance_km": 289681.92,
+      "baseline_kg": 68329.679136,
+      "improved_kg": 60239.22153599998,
+      "net_abatement_kg": 8090.457600000023,
+      "event_position": "before_events",
+      "events": []
+    },
+    {
+      "distance_km": 289681.92,
+      "baseline_kg": 68629.679136,
+      "improved_kg": 60539.22153599998,
+      "net_abatement_kg": 8090.457600000023,
+      "event_position": "after_events",
+      "events": [
+        {
+          "vehicle": "baseline",
+          "type": "end_of_life",
+          "id": "end-of-life",
+          "processing_kg": 300,
+          "recycling_credit_kg": 0
+        },
+        {
+          "vehicle": "improved",
+          "type": "end_of_life",
+          "id": "end-of-life",
+          "processing_kg": 300,
+          "recycling_credit_kg": 0
+        }
+      ]
+    }
+  ],
+  "lifecycle_breakdown_kg": {
+    "baseline": {
+      "materials": 5000,
+      "assembly": 1200,
+      "initial_battery": 100,
+      "distribution": 150,
+      "energy_total": 58403.49609600001,
+      "energy_operation": null,
+      "energy_upstream": null,
+      "maintenance": 3476.1830399999994,
+      "replacements": 0.0,
+      "end_of_life_processing": 300.0,
+      "recycling_credit": 0.0,
+      "total": 68629.679136
+    },
+    "improved": {
+      "materials": 5600.0,
+      "assembly": 1200,
+      "initial_battery": 100,
+      "distribution": 150,
+      "energy_total": 49713.03849599999,
+      "energy_operation": null,
+      "energy_upstream": null,
+      "maintenance": 3476.1830399999994,
+      "replacements": 0.0,
+      "end_of_life_processing": 300.0,
+      "recycling_credit": 0.0,
+      "total": 60539.22153599998
+    }
+  },
+  "lifecycle_sources": {
+    "baseline": [
+      {
+        "stage_index": 0,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 1,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 2,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 3,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 4,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 5,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 6,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 7,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 8,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 9,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 10,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 11,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 12,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 13,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 14,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      }
+    ],
+    "improved": [
+      {
+        "stage_index": 0,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 1,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 2,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 3,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 4,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 5,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 6,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 7,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 8,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 9,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 10,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 11,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 12,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 13,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      {
+        "stage_index": 14,
+        "energy": "gasoline",
+        "energy_factor_scope": "well_to_wheel",
+        "kind": "unspecified",
+        "factor": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      }
+    ]
+  },
+  "lifecycle_metadata": {
+    "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+    "allocation_method": "cutoff",
+    "energy_factor_scope": "well_to_wheel",
+    "inventory_coverage": "complete",
+    "coverage": "complete",
+    "horizon_status": "full_lifetime",
+    "lifetime_km": 289681.92,
+    "lifetime_years": 15.0,
+    "end_of_life_applied": true,
+    "excluded_processes": {
+      "baseline": [
+        "road construction",
+        "charging-station construction",
+        "user travel unrelated to vehicle operation"
+      ],
+      "improved": [
+        "road construction",
+        "charging-station construction",
+        "user travel unrelated to vehicle operation"
+      ]
+    },
+    "method_note": "Parameterized inventory under declared exclusions; not GREET output or ISO-verified LCA"
+  },
+  "input": {
+    "schema_version": 1,
+    "scenario_id": "epa-47343-operation-lightweight",
+    "currency": "USD",
+    "currency_year": 2024,
+    "vehicle_count": 10,
+    "evaluation_years": 15.0,
+    "baseline": {
+      "name": "2024 Toyota Corolla / ICE",
+      "manufacturing_kg": 6300.0,
+      "energy_per_100km": {
+        "gasoline": 6.720416666666666
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 289681.92,
+        "lifetime_years": 15.0,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5000,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1200,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 100,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.012,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
+    },
+    "improved": {
+      "name": "2024 Toyota Corolla / ICE (synthetic energy-saving counterfactual)",
+      "manufacturing_kg": 6900.0,
+      "energy_per_100km": {
+        "gasoline": 5.720416666666666
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "lifecycle": {
+        "schema_version": 1,
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "lifetime_km": 289681.92,
+        "lifetime_years": 15.0,
+        "energy_factor_scope": "well_to_wheel",
+        "production": {
+          "materials_kg": {
+            "value": 5600.0,
+            "source": "Synthetic counterfactual: baseline material inventory plus additional manufacturing assumption",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "assembly_kg": {
+            "value": 1200,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "battery_kg": {
+            "value": 100,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          }
+        },
+        "distribution_kg": {
+          "value": 150,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "maintenance_kg_per_km": {
+          "value": 0.012,
+          "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "replacement_events": [],
+        "end_of_life": {
+          "processing_kg": {
+            "value": 300,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "recycling_credit_kg": {
+            "value": 0,
+            "source": "Original synthetic US ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "allocation_method": "cutoff"
+        },
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "maintenance_cost_includes_replacements": false,
+        "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+        "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+      }
+    },
+    "stages": [
+      {
+        "distance_km": 19312.128,
+        "factors": {
+          "gasoline": {
+            "value": 3,
+            "unit": "kg CO2e/L",
+            "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+            "year": 2024,
+            "region": "United States (illustrative)",
+            "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+          }
+        },
+        "baseline_energy_per_100km": {
+          "gasoline": 6.720416666666666
+        },
+        "improved_energy_per_100km": {
+          "gasoline": 5.720416666666666
+        }
+      },
+      {
+        "distance_km": 19312.128,
+        "factors": {
+          "gasoline": {
+            "value": 3,
+            "unit": "kg CO2e/L",
+            "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+            "year": 2024,
+            "region": "United States (illustrative)",
+            "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+          }
+        },
+        "baseline_energy_per_100km": {
+          "gasoline": 6.720416666666666
+        },
+        "improved_energy_per_100km": {
+          "gasoline": 5.720416666666666
+        }
+      },
+      {
+        "distance_km": 19312.128,
+        "factors": {
+          "gasoline": {
+            "value": 3,
+            "unit": "kg CO2e/L",
+            "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+            "year": 2024,
+            "region": "United States (illustrative)",
+            "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+          }
+        },
+        "baseline_energy_per_100km": {
+          "gasoline": 6.720416666666666
+        },
+        "improved_energy_per_100km": {
+          "gasoline": 5.720416666666666
+        }
+      },
+      {
+        "distance_km": 19312.128,
+        "factors": {
+          "gasoline": {
+            "value": 3,
+            "unit": "kg CO2e/L",
+            "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+            "year": 2024,
+            "region": "United States (illustrative)",
+            "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+          }
+        },
+        "baseline_energy_per_100km": {
+          "gasoline": 6.720416666666666
+        },
+        "improved_energy_per_100km": {
+          "gasoline": 5.720416666666666
+        }
+      },
+      {
+        "distance_km": 19312.128,
+        "factors": {
+          "gasoline": {
+            "value": 3,
+            "unit": "kg CO2e/L",
+            "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+            "year": 2024,
+            "region": "United States (illustrative)",
+            "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+          }
+        },
+        "baseline_energy_per_100km": {
+          "gasoline": 6.720416666666666
+        },
+        "improved_energy_per_100km": {
+          "gasoline": 5.720416666666666
+        }
+      },
+      {
+        "distance_km": 19312.128,
+        "factors": {
+          "gasoline": {
+            "value": 3,
+            "unit": "kg CO2e/L",
+            "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+            "year": 2024,
+            "region": "United States (illustrative)",
+            "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+          }
+        },
+        "baseline_energy_per_100km": {
+          "gasoline": 6.720416666666666
+        },
+        "improved_energy_per_100km": {
+          "gasoline": 5.720416666666666
+        }
+      },
+      {
+        "distance_km": 19312.128,
+        "factors": {
+          "gasoline": {
+            "value": 3,
+            "unit": "kg CO2e/L",
+            "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+            "year": 2024,
+            "region": "United States (illustrative)",
+            "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+          }
+        },
+        "baseline_energy_per_100km": {
+          "gasoline": 6.720416666666666
+        },
+        "improved_energy_per_100km": {
+          "gasoline": 5.720416666666666
+        }
+      },
+      {
+        "distance_km": 19312.128,
+        "factors": {
+          "gasoline": {
+            "value": 3,
+            "unit": "kg CO2e/L",
+            "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+            "year": 2024,
+            "region": "United States (illustrative)",
+            "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+          }
+        },
+        "baseline_energy_per_100km": {
+          "gasoline": 6.720416666666666
+        },
+        "improved_energy_per_100km": {
+          "gasoline": 5.720416666666666
+        }
+      },
+      {
+        "distance_km": 19312.128,
+        "factors": {
+          "gasoline": {
+            "value": 3,
+            "unit": "kg CO2e/L",
+            "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+            "year": 2024,
+            "region": "United States (illustrative)",
+            "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+          }
+        },
+        "baseline_energy_per_100km": {
+          "gasoline": 6.720416666666666
+        },
+        "improved_energy_per_100km": {
+          "gasoline": 5.720416666666666
+        }
+      },
+      {
+        "distance_km": 19312.128,
+        "factors": {
+          "gasoline": {
+            "value": 3,
+            "unit": "kg CO2e/L",
+            "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+            "year": 2024,
+            "region": "United States (illustrative)",
+            "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+          }
+        },
+        "baseline_energy_per_100km": {
+          "gasoline": 6.720416666666666
+        },
+        "improved_energy_per_100km": {
+          "gasoline": 5.720416666666666
+        }
+      },
+      {
+        "distance_km": 19312.128,
+        "factors": {
+          "gasoline": {
+            "value": 3,
+            "unit": "kg CO2e/L",
+            "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+            "year": 2024,
+            "region": "United States (illustrative)",
+            "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+          }
+        },
+        "baseline_energy_per_100km": {
+          "gasoline": 6.720416666666666
+        },
+        "improved_energy_per_100km": {
+          "gasoline": 5.720416666666666
+        }
+      },
+      {
+        "distance_km": 19312.128,
+        "factors": {
+          "gasoline": {
+            "value": 3,
+            "unit": "kg CO2e/L",
+            "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+            "year": 2024,
+            "region": "United States (illustrative)",
+            "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+          }
+        },
+        "baseline_energy_per_100km": {
+          "gasoline": 6.720416666666666
+        },
+        "improved_energy_per_100km": {
+          "gasoline": 5.720416666666666
+        }
+      },
+      {
+        "distance_km": 19312.128,
+        "factors": {
+          "gasoline": {
+            "value": 3,
+            "unit": "kg CO2e/L",
+            "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+            "year": 2024,
+            "region": "United States (illustrative)",
+            "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+          }
+        },
+        "baseline_energy_per_100km": {
+          "gasoline": 6.720416666666666
+        },
+        "improved_energy_per_100km": {
+          "gasoline": 5.720416666666666
+        }
+      },
+      {
+        "distance_km": 19312.128,
+        "factors": {
+          "gasoline": {
+            "value": 3,
+            "unit": "kg CO2e/L",
+            "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+            "year": 2024,
+            "region": "United States (illustrative)",
+            "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+          }
+        },
+        "baseline_energy_per_100km": {
+          "gasoline": 6.720416666666666
+        },
+        "improved_energy_per_100km": {
+          "gasoline": 5.720416666666666
+        }
+      },
+      {
+        "distance_km": 19312.127999999993,
+        "factors": {
+          "gasoline": {
+            "value": 3,
+            "unit": "kg CO2e/L",
+            "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+            "year": 2024,
+            "region": "United States (illustrative)",
+            "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+          }
+        },
+        "baseline_energy_per_100km": {
+          "gasoline": 6.720416666666666
+        },
+        "improved_energy_per_100km": {
+          "gasoline": 5.720416666666666
+        }
+      }
+    ],
+    "provenance": {
+      "vehicle_id": "epa-47343",
+      "source_scenario_id": "epa-47343-operation",
+      "assumption_kind": "synthetic",
+      "note": "Synthetic manufacturing emissions and reduction of 1 L/100 km in gasoline; other energy unchanged. Mode-specific consumption is reduced proportionally to preserve the assumed distance mix. Not an observed retrofit effect.",
+      "source_ids": [
+        "epa-47343",
+        "epa-47343",
+        "us-assumptions"
+      ],
+      "sources": [
+        {
+          "id": "epa-47343",
+          "institution": "US EPA / US Department of Energy, FuelEconomy.gov",
+          "url": "https://www.fueleconomy.gov/ws/rest/vehicle/47343",
+          "locator": "MY2024 vehicle record 47343; source-native fields: {\"comb08\": 35, \"fuel_economy_unit\": \"US mpg\", \"VClass\": \"Compact Cars\", \"displ\": 2.0, \"trany\": \"Automatic (AV-S10)\", \"drive\": \"Front-Wheel Drive\"}",
+          "year": 2024,
+          "region": "United States",
+          "unit": "mpg (US); kWh/100 mi; MPGe where explicitly noted",
+          "boundary": "EPA nominal fuel economy and mode-specific energy, not harmonized CO2e factors",
+          "reuse": "US federal factual vehicle data; retain official attribution and field definitions; no logos or full source document redistributed"
+        },
+        {
+          "id": "us-assumptions",
+          "institution": "Project contributors (synthetic assumptions)",
+          "url": "about:blank",
+          "locator": "examples/generate_us.py: US operating conditions and hypothetical commercial variants",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "unit": "USD; USgal; kWh; mi; metric tonnes internally",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+          "reuse": "Original synthetic data: CC0-1.0"
+        }
+      ],
+      "lifecycle_assumptions": "Both scenarios retain explicitly shared distribution, maintenance, replacement and end-of-life assumptions; the chosen energy rate and material production delta differ. All demo lifecycle quantities are synthetic, including official-vehicle operating scenarios.",
+      "omitted_events_after_lifetime": [],
+      "inventory_coverage": "complete under the declared boundary only"
+    }
+  }
+}

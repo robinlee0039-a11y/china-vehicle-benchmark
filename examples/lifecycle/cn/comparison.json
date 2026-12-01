@@ -1,0 +1,2139 @@
+{
+  "schema_version": 1,
+  "lang": "zh",
+  "display_units": "metric",
+  "configuration_count": 4,
+  "scenario_count": 4,
+  "sample_only": true,
+  "currency": "CNY",
+  "currencies": [
+    "CNY"
+  ],
+  "rows": [
+    {
+      "scenario_id": "sedan-home",
+      "market": "CN",
+      "vehicle_id": "sedan",
+      "name": "示例汽油轿车",
+      "use": "家庭出行",
+      "category": "乘用车",
+      "body": "轿车",
+      "subtype": null,
+      "mass_class": null,
+      "powertrain": "汽油",
+      "region": "中国示例地区",
+      "year": 2025,
+      "test_cycle": "合成统一运行工况",
+      "consumption_basis": "合成",
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "nominal_energy_per_100km": null,
+      "measured_energy_per_100km": null,
+      "annual_km": 12000.0,
+      "energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "annual_emissions_kg": 1950.0,
+      "g_per_vehicle_km": 162.5,
+      "annual_energy_cost": 6240.0,
+      "cost_per_vehicle_km": 0.52,
+      "transport_work": 18000.0,
+      "transport_unit": "人公里",
+      "g_per_transport_unit": 108.33333333333333,
+      "cost_per_transport_unit": 0.3466666666666667,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0.0,
+      "evaluation_years": 5.0,
+      "tco": 118700.0,
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 2500,
+        "residual": 25000
+      },
+      "currency": "CNY",
+      "currency_year": 2025,
+      "boundary": "使用阶段（合成统一核算边界）",
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 12000.0,
+          "emissions_kg": 1950.0,
+          "energy_per_100km": {
+            "gasoline": 6.5
+          },
+          "prices": {
+            "gasoline": 8
+          },
+          "factors": {
+            "gasoline": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          }
+        }
+      ],
+      "missing": [],
+      "annual_energy_cost_cny": 6240.0,
+      "cny_per_vehicle_km": 0.52,
+      "cny_per_transport_unit": 0.3466666666666667,
+      "tco_cny": 118700.0,
+      "equal_service_baseline_id": "sedan-home",
+      "equal_service_annual_saving_kg": 0.0,
+      "equal_service_reference_work": 18000.0,
+      "display": {
+        "units": "metric",
+        "distance_unit": "km",
+        "currency": "CNY",
+        "annual_distance": 12000.0,
+        "g_per_vehicle_distance": 162.5,
+        "cost_per_vehicle_distance": 0.52,
+        "energy_per_100_distance": {
+          "gasoline": 6.5
+        },
+        "energy_units": {
+          "gasoline": "L"
+        },
+        "gasoline_mpg": null,
+        "diesel_mpg": null,
+        "payload": null,
+        "payload_unit": "metric tonne",
+        "transport_work": 18000.0,
+        "transport_unit": "passenger-km",
+        "g_per_transport_unit": 108.33333333333333,
+        "cost_per_transport_unit": 0.3466666666666667,
+        "lifecycle_g_per_vehicle_distance": 212.0,
+        "lifecycle_g_per_transport_unit": 141.33333333333334
+      },
+      "lifecycle": {
+        "coverage": "complete",
+        "inventory_complete": true,
+        "coverage_statement": "Complete only under the declared boundary; not ISO verification or a GREET model result",
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "allocation_method": "cutoff",
+        "energy_factor_scope": "well_to_wheel",
+        "lifetime_km": 180000.0,
+        "lifetime_years": 15.0,
+        "horizon_km": 180000.0,
+        "end_of_life_applied": true,
+        "lifecycle_breakdown_kg": {
+          "materials": 5000.0,
+          "assembly": 1200.0,
+          "initial_battery": 100.0,
+          "distribution": 150.0,
+          "maintenance": 2160.0,
+          "energy_total": 29250.0,
+          "energy_operation": null,
+          "energy_upstream": null,
+          "replacements": 0.0,
+          "end_of_life_processing": 300.0,
+          "recycling_credit": -0.0,
+          "total": 38160.0
+        },
+        "total_kg": 38160.0,
+        "known_subtotal_kg": 38160.0,
+        "g_per_vehicle_km": 212.0,
+        "transport_work": 270000.0,
+        "g_per_transport_unit": 141.33333333333334,
+        "missing": [],
+        "source_coverage": [
+          {
+            "field": "lifecycle.production.materials_kg",
+            "value": 5000,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.production.assembly_kg",
+            "value": 1200,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.production.battery_kg",
+            "value": 100,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.distribution_kg",
+            "value": 150,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.maintenance_kg_per_km",
+            "value": 0.012,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.end_of_life.processing_kg",
+            "value": 300,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.end_of_life.recycling_credit_kg",
+            "value": 0,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          }
+        ],
+        "energy_sources": [
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          }
+        ],
+        "applied_replacement_events": [],
+        "excluded_replacement_events": [],
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "tco": 206100.0,
+        "energy_cost": 93600.0,
+        "tco_missing": [],
+        "replacement_cost_added": 0.0,
+        "maintenance_cost_includes_replacements": false,
+        "inventory": {
+          "schema_version": 1,
+          "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+          "lifetime_km": 180000.0,
+          "lifetime_years": 15.0,
+          "energy_factor_scope": "well_to_wheel",
+          "production": {
+            "materials_kg": {
+              "value": 5000,
+              "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "assembly_kg": {
+              "value": 1200,
+              "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "battery_kg": {
+              "value": 100,
+              "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            }
+          },
+          "distribution_kg": {
+            "value": 150,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "maintenance_kg_per_km": {
+            "value": 0.012,
+            "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "replacement_events": [],
+          "end_of_life": {
+            "processing_kg": {
+              "value": 300,
+              "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "recycling_credit_kg": {
+              "value": 0,
+              "source": "Original synthetic CN ICE lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "allocation_method": "cutoff"
+          },
+          "excluded_processes": [
+            "road construction",
+            "charging-station construction",
+            "user travel unrelated to vehicle operation"
+          ],
+          "maintenance_cost_includes_replacements": false,
+          "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+          "powertrain_assumption": "ICE: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+        }
+      },
+      "lifecycle_total_kg": 38160.0,
+      "lifecycle_g_per_vehicle_km": 212.0,
+      "lifecycle_g_per_transport_unit": 141.33333333333334,
+      "lifecycle_tco": 206100.0,
+      "lifecycle_equal_service_baseline_id": "sedan-home",
+      "lifecycle_equal_service_saving_kg": 0.0
+    },
+    {
+      "scenario_id": "electric-sedan-home",
+      "market": "CN",
+      "vehicle_id": "electric-sedan",
+      "name": "示例纯电轿车",
+      "use": "家庭出行",
+      "category": "乘用车",
+      "body": "轿车",
+      "subtype": null,
+      "mass_class": null,
+      "powertrain": "纯电",
+      "region": "中国示例地区",
+      "year": 2025,
+      "test_cycle": "合成统一运行工况",
+      "consumption_basis": "合成",
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "nominal_energy_per_100km": null,
+      "measured_energy_per_100km": null,
+      "annual_km": 12000.0,
+      "energy_per_100km": {
+        "electricity": 14.000000000000002
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "annual_emissions_kg": 924.0000000000001,
+      "g_per_vehicle_km": 77.00000000000001,
+      "annual_energy_cost": 1344.0,
+      "cost_per_vehicle_km": 0.112,
+      "transport_work": 18000.0,
+      "transport_unit": "人公里",
+      "g_per_transport_unit": 51.33333333333334,
+      "cost_per_transport_unit": 0.07466666666666667,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0.0,
+      "evaluation_years": 5.0,
+      "tco": 114220.0,
+      "cost": {
+        "purchase": 120000,
+        "maintenance_per_year": 2500,
+        "residual": 25000
+      },
+      "currency": "CNY",
+      "currency_year": 2025,
+      "boundary": "使用阶段（合成统一核算边界）",
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 12000.0,
+          "emissions_kg": 924.0000000000001,
+          "energy_per_100km": {
+            "electricity": 14
+          },
+          "prices": {
+            "electricity": 0.8
+          },
+          "factors": {
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          }
+        }
+      ],
+      "missing": [],
+      "annual_energy_cost_cny": 1344.0,
+      "cny_per_vehicle_km": 0.112,
+      "cny_per_transport_unit": 0.07466666666666667,
+      "tco_cny": 114220.0,
+      "equal_service_baseline_id": "sedan-home",
+      "equal_service_annual_saving_kg": 1025.9999999999998,
+      "equal_service_reference_work": 18000.0,
+      "display": {
+        "units": "metric",
+        "distance_unit": "km",
+        "currency": "CNY",
+        "annual_distance": 12000.0,
+        "g_per_vehicle_distance": 77.00000000000001,
+        "cost_per_vehicle_distance": 0.112,
+        "energy_per_100_distance": {
+          "electricity": 14.000000000000002
+        },
+        "energy_units": {
+          "electricity": "kWh"
+        },
+        "gasoline_mpg": null,
+        "diesel_mpg": null,
+        "payload": null,
+        "payload_unit": "metric tonne",
+        "transport_work": 18000.0,
+        "transport_unit": "passenger-km",
+        "g_per_transport_unit": 51.33333333333334,
+        "cost_per_transport_unit": 0.07466666666666667,
+        "lifecycle_g_per_vehicle_distance": 193.61111111111111,
+        "lifecycle_g_per_transport_unit": 129.07407407407408
+      },
+      "lifecycle": {
+        "coverage": "complete",
+        "inventory_complete": true,
+        "coverage_statement": "Complete only under the declared boundary; not ISO verification or a GREET model result",
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "allocation_method": "cutoff",
+        "energy_factor_scope": "well_to_wheel",
+        "lifetime_km": 180000.0,
+        "lifetime_years": 15.0,
+        "horizon_km": 180000.0,
+        "end_of_life_applied": true,
+        "lifecycle_breakdown_kg": {
+          "materials": 5000.0,
+          "assembly": 1500.0,
+          "initial_battery": 7000.0,
+          "distribution": 150.0,
+          "maintenance": 1440.0,
+          "energy_total": 13860.000000000002,
+          "energy_operation": null,
+          "energy_upstream": null,
+          "replacements": 5600.0,
+          "end_of_life_processing": 300.0,
+          "recycling_credit": -0.0,
+          "total": 34850.0
+        },
+        "total_kg": 34850.0,
+        "known_subtotal_kg": 34850.0,
+        "g_per_vehicle_km": 193.61111111111111,
+        "transport_work": 270000.0,
+        "g_per_transport_unit": 129.07407407407408,
+        "missing": [],
+        "source_coverage": [
+          {
+            "field": "lifecycle.production.materials_kg",
+            "value": 5000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.production.assembly_kg",
+            "value": 1500,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.production.battery_kg",
+            "value": 7000,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.distribution_kg",
+            "value": 150,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.maintenance_kg_per_km",
+            "value": 0.008,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.replacement_events[0].emissions_kg",
+            "value": 5600,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.end_of_life.processing_kg",
+            "value": 300,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.end_of_life.recycling_credit_kg",
+            "value": 0,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          }
+        ],
+        "energy_sources": [
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          }
+        ],
+        "applied_replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 5600,
+              "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 20000
+          }
+        ],
+        "excluded_replacement_events": [],
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "tco": 172660.0,
+        "energy_cost": 20160.0,
+        "tco_missing": [],
+        "replacement_cost_added": 20000.0,
+        "maintenance_cost_includes_replacements": false,
+        "inventory": {
+          "schema_version": 1,
+          "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+          "lifetime_km": 180000.0,
+          "lifetime_years": 15.0,
+          "energy_factor_scope": "well_to_wheel",
+          "production": {
+            "materials_kg": {
+              "value": 5000,
+              "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "assembly_kg": {
+              "value": 1500,
+              "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "battery_kg": {
+              "value": 7000,
+              "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            }
+          },
+          "distribution_kg": {
+            "value": 150,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "maintenance_kg_per_km": {
+            "value": 0.008,
+            "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "replacement_events": [
+            {
+              "id": "battery-1",
+              "distance_km": 120000,
+              "category": "battery_replacement",
+              "emissions_kg": {
+                "value": 5600,
+                "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+                "kind": "synthetic",
+                "year": 2025,
+                "region": "中国示例地区"
+              },
+              "cost": 20000
+            }
+          ],
+          "end_of_life": {
+            "processing_kg": {
+              "value": 300,
+              "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "recycling_credit_kg": {
+              "value": 0,
+              "source": "Original synthetic CN BEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "allocation_method": "cutoff"
+          },
+          "excluded_processes": [
+            "road construction",
+            "charging-station construction",
+            "user travel unrelated to vehicle operation"
+          ],
+          "maintenance_cost_includes_replacements": false,
+          "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+          "powertrain_assumption": "BEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+        }
+      },
+      "lifecycle_total_kg": 34850.0,
+      "lifecycle_g_per_vehicle_km": 193.61111111111111,
+      "lifecycle_g_per_transport_unit": 129.07407407407408,
+      "lifecycle_tco": 172660.0,
+      "lifecycle_equal_service_baseline_id": "sedan-home",
+      "lifecycle_equal_service_saving_kg": 3310.000000000002
+    },
+    {
+      "scenario_id": "hev-sedan-home",
+      "market": "CN",
+      "vehicle_id": "hev-sedan",
+      "name": "示例轿车 · 油电混动 HEV",
+      "use": "家庭出行",
+      "category": "乘用车",
+      "body": "轿车",
+      "subtype": null,
+      "mass_class": null,
+      "powertrain": "油电混动 HEV",
+      "region": "中国示例地区",
+      "year": 2025,
+      "test_cycle": "合成统一运行工况",
+      "consumption_basis": "合成",
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "nominal_energy_per_100km": null,
+      "measured_energy_per_100km": null,
+      "annual_km": 12000.0,
+      "energy_per_100km": {
+        "gasoline": 5.2
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "annual_emissions_kg": 1560.0,
+      "g_per_vehicle_km": 130.0,
+      "annual_energy_cost": 4992.0,
+      "cost_per_vehicle_km": 0.416,
+      "transport_work": 18000.0,
+      "transport_unit": "人公里",
+      "g_per_transport_unit": 86.66666666666667,
+      "cost_per_transport_unit": 0.2773333333333333,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0.0,
+      "evaluation_years": 5.0,
+      "tco": 112460.0,
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 2500,
+        "residual": 25000
+      },
+      "currency": "CNY",
+      "currency_year": 2025,
+      "boundary": "使用阶段（合成统一核算边界）",
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 12000.0,
+          "emissions_kg": 1560.0,
+          "energy_per_100km": {
+            "gasoline": 5.2
+          },
+          "prices": {
+            "gasoline": 8
+          },
+          "factors": {
+            "gasoline": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            }
+          }
+        }
+      ],
+      "missing": [],
+      "annual_energy_cost_cny": 4992.0,
+      "cny_per_vehicle_km": 0.416,
+      "cny_per_transport_unit": 0.2773333333333333,
+      "tco_cny": 112460.0,
+      "equal_service_baseline_id": "sedan-home",
+      "equal_service_annual_saving_kg": 389.99999999999983,
+      "equal_service_reference_work": 18000.0,
+      "display": {
+        "units": "metric",
+        "distance_unit": "km",
+        "currency": "CNY",
+        "annual_distance": 12000.0,
+        "g_per_vehicle_distance": 130.0,
+        "cost_per_vehicle_distance": 0.416,
+        "energy_per_100_distance": {
+          "gasoline": 5.2
+        },
+        "energy_units": {
+          "gasoline": "L"
+        },
+        "gasoline_mpg": null,
+        "diesel_mpg": null,
+        "payload": null,
+        "payload_unit": "metric tonne",
+        "transport_work": 18000.0,
+        "transport_unit": "passenger-km",
+        "g_per_transport_unit": 86.66666666666667,
+        "cost_per_transport_unit": 0.2773333333333333,
+        "lifecycle_g_per_vehicle_distance": 192.5,
+        "lifecycle_g_per_transport_unit": 128.33333333333334
+      },
+      "lifecycle": {
+        "coverage": "complete",
+        "inventory_complete": true,
+        "coverage_statement": "Complete only under the declared boundary; not ISO verification or a GREET model result",
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "allocation_method": "cutoff",
+        "energy_factor_scope": "well_to_wheel",
+        "lifetime_km": 180000.0,
+        "lifetime_years": 15.0,
+        "horizon_km": 180000.0,
+        "end_of_life_applied": true,
+        "lifecycle_breakdown_kg": {
+          "materials": 5200.0,
+          "assembly": 1300.0,
+          "initial_battery": 1500.0,
+          "distribution": 150.0,
+          "maintenance": 1800.0,
+          "energy_total": 23400.0,
+          "energy_operation": null,
+          "energy_upstream": null,
+          "replacements": 1000.0,
+          "end_of_life_processing": 300.0,
+          "recycling_credit": -0.0,
+          "total": 34650.0
+        },
+        "total_kg": 34650.0,
+        "known_subtotal_kg": 34650.0,
+        "g_per_vehicle_km": 192.5,
+        "transport_work": 270000.0,
+        "g_per_transport_unit": 128.33333333333334,
+        "missing": [],
+        "source_coverage": [
+          {
+            "field": "lifecycle.production.materials_kg",
+            "value": 5200,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.production.assembly_kg",
+            "value": 1300,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.production.battery_kg",
+            "value": 1500,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.distribution_kg",
+            "value": 150,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.maintenance_kg_per_km",
+            "value": 0.01,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.replacement_events[0].emissions_kg",
+            "value": 1000,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.end_of_life.processing_kg",
+            "value": 300,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.end_of_life.recycling_credit_kg",
+            "value": 0,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          }
+        ],
+        "energy_sources": [
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          }
+        ],
+        "applied_replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 150000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 1000,
+              "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 6000
+          }
+        ],
+        "excluded_replacement_events": [],
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "tco": 193380.0,
+        "energy_cost": 74880.0,
+        "tco_missing": [],
+        "replacement_cost_added": 6000.0,
+        "maintenance_cost_includes_replacements": false,
+        "inventory": {
+          "schema_version": 1,
+          "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+          "lifetime_km": 180000.0,
+          "lifetime_years": 15.0,
+          "energy_factor_scope": "well_to_wheel",
+          "production": {
+            "materials_kg": {
+              "value": 5200,
+              "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "assembly_kg": {
+              "value": 1300,
+              "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "battery_kg": {
+              "value": 1500,
+              "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            }
+          },
+          "distribution_kg": {
+            "value": 150,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "maintenance_kg_per_km": {
+            "value": 0.01,
+            "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "replacement_events": [
+            {
+              "id": "battery-1",
+              "distance_km": 150000,
+              "category": "battery_replacement",
+              "emissions_kg": {
+                "value": 1000,
+                "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+                "kind": "synthetic",
+                "year": 2025,
+                "region": "中国示例地区"
+              },
+              "cost": 6000
+            }
+          ],
+          "end_of_life": {
+            "processing_kg": {
+              "value": 300,
+              "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "recycling_credit_kg": {
+              "value": 0,
+              "source": "Original synthetic CN HEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "allocation_method": "cutoff"
+          },
+          "excluded_processes": [
+            "road construction",
+            "charging-station construction",
+            "user travel unrelated to vehicle operation"
+          ],
+          "maintenance_cost_includes_replacements": false,
+          "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+          "powertrain_assumption": "HEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+        }
+      },
+      "lifecycle_total_kg": 34650.0,
+      "lifecycle_g_per_vehicle_km": 192.5,
+      "lifecycle_g_per_transport_unit": 128.33333333333334,
+      "lifecycle_tco": 193380.0,
+      "lifecycle_equal_service_baseline_id": "sedan-home",
+      "lifecycle_equal_service_saving_kg": 3510.0
+    },
+    {
+      "scenario_id": "phev-sedan-home",
+      "market": "CN",
+      "vehicle_id": "phev-sedan",
+      "name": "示例轿车 · 插电混动 PHEV",
+      "use": "家庭出行",
+      "category": "乘用车",
+      "body": "轿车",
+      "subtype": null,
+      "mass_class": null,
+      "powertrain": "插电混动 PHEV",
+      "region": "中国示例地区",
+      "year": 2025,
+      "test_cycle": "合成统一运行工况",
+      "consumption_basis": "合成",
+      "energy_kind": "合成示例",
+      "price_kind": "合成示例",
+      "factor_kind": "合成示例",
+      "nominal_energy_per_100km": null,
+      "measured_energy_per_100km": null,
+      "annual_km": 12000.0,
+      "energy_per_100km": {
+        "gasoline": 2.6,
+        "electricity": 7.7
+      },
+      "energy_units": {
+        "gasoline": "L",
+        "electricity": "kWh"
+      },
+      "annual_emissions_kg": 1288.2,
+      "g_per_vehicle_km": 107.35,
+      "annual_energy_cost": 3235.2,
+      "cost_per_vehicle_km": 0.2696,
+      "transport_work": 18000.0,
+      "transport_unit": "人公里",
+      "g_per_transport_unit": 71.56666666666666,
+      "cost_per_transport_unit": 0.17973333333333333,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0.0,
+      "evaluation_years": 5.0,
+      "tco": 103676.0,
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 2500,
+        "residual": 25000
+      },
+      "currency": "CNY",
+      "currency_year": 2025,
+      "boundary": "使用阶段（合成统一核算边界）",
+      "source_ids": [
+        "synthetic-method"
+      ],
+      "stages": [
+        {
+          "name": "全年运行",
+          "km": 12000.0,
+          "emissions_kg": 1288.2,
+          "energy_per_100km": {
+            "gasoline": 2.6,
+            "electricity": 7.7
+          },
+          "prices": {
+            "gasoline": 8,
+            "electricity": 0.8
+          },
+          "factors": {
+            "gasoline": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "electricity": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            }
+          }
+        }
+      ],
+      "missing": [],
+      "annual_energy_cost_cny": 3235.2,
+      "cny_per_vehicle_km": 0.2696,
+      "cny_per_transport_unit": 0.17973333333333333,
+      "tco_cny": 103676.0,
+      "equal_service_baseline_id": "sedan-home",
+      "equal_service_annual_saving_kg": 661.8,
+      "equal_service_reference_work": 18000.0,
+      "display": {
+        "units": "metric",
+        "distance_unit": "km",
+        "currency": "CNY",
+        "annual_distance": 12000.0,
+        "g_per_vehicle_distance": 107.35,
+        "cost_per_vehicle_distance": 0.2696,
+        "energy_per_100_distance": {
+          "gasoline": 2.6,
+          "electricity": 7.7
+        },
+        "energy_units": {
+          "gasoline": "L",
+          "electricity": "kWh"
+        },
+        "gasoline_mpg": null,
+        "diesel_mpg": null,
+        "payload": null,
+        "payload_unit": "metric tonne",
+        "transport_work": 18000.0,
+        "transport_unit": "passenger-km",
+        "g_per_transport_unit": 71.56666666666666,
+        "cost_per_transport_unit": 0.17973333333333333,
+        "lifecycle_g_per_vehicle_distance": 191.40555555555557,
+        "lifecycle_g_per_transport_unit": 127.6037037037037
+      },
+      "lifecycle": {
+        "coverage": "complete",
+        "inventory_complete": true,
+        "coverage_statement": "Complete only under the declared boundary; not ISO verification or a GREET model result",
+        "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+        "allocation_method": "cutoff",
+        "energy_factor_scope": "well_to_wheel",
+        "lifetime_km": 180000.0,
+        "lifetime_years": 15.0,
+        "horizon_km": 180000.0,
+        "end_of_life_applied": true,
+        "lifecycle_breakdown_kg": {
+          "materials": 5300.0,
+          "assembly": 1400.0,
+          "initial_battery": 3500.0,
+          "distribution": 150.0,
+          "maintenance": 1979.9999999999998,
+          "energy_total": 19323.000000000004,
+          "energy_operation": null,
+          "energy_upstream": null,
+          "replacements": 2500.0,
+          "end_of_life_processing": 300.0,
+          "recycling_credit": -0.0,
+          "total": 34453.0
+        },
+        "total_kg": 34453.0,
+        "known_subtotal_kg": 34453.0,
+        "g_per_vehicle_km": 191.40555555555557,
+        "transport_work": 270000.0,
+        "g_per_transport_unit": 127.6037037037037,
+        "missing": [],
+        "source_coverage": [
+          {
+            "field": "lifecycle.production.materials_kg",
+            "value": 5300,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.production.assembly_kg",
+            "value": 1400,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.production.battery_kg",
+            "value": 3500,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.distribution_kg",
+            "value": 150,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.maintenance_kg_per_km",
+            "value": 0.011,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.replacement_events[0].emissions_kg",
+            "value": 2500,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.end_of_life.processing_kg",
+            "value": 300,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          },
+          {
+            "field": "lifecycle.end_of_life.recycling_credit_kg",
+            "value": 0,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区",
+            "complete": true
+          }
+        ],
+        "energy_sources": [
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "gasoline",
+            "factor": {
+              "value": 2.5,
+              "unit": "kg CO2e/L",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          },
+          {
+            "stage_index": 0,
+            "distance_km": 12000.0,
+            "energy": "electricity",
+            "factor": {
+              "value": 0.55,
+              "unit": "kg CO2e/kWh",
+              "source_id": "synthetic-method"
+            },
+            "scope": "well_to_wheel"
+          }
+        ],
+        "applied_replacement_events": [
+          {
+            "id": "battery-1",
+            "distance_km": 120000,
+            "category": "battery_replacement",
+            "emissions_kg": {
+              "value": 2500,
+              "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "cost": 12000
+          }
+        ],
+        "excluded_replacement_events": [],
+        "excluded_processes": [
+          "road construction",
+          "charging-station construction",
+          "user travel unrelated to vehicle operation"
+        ],
+        "tco": 173028.0,
+        "energy_cost": 48527.999999999985,
+        "tco_missing": [],
+        "replacement_cost_added": 12000.0,
+        "maintenance_cost_includes_replacements": false,
+        "inventory": {
+          "schema_version": 1,
+          "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+          "lifetime_km": 180000.0,
+          "lifetime_years": 15.0,
+          "energy_factor_scope": "well_to_wheel",
+          "production": {
+            "materials_kg": {
+              "value": 5300,
+              "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "assembly_kg": {
+              "value": 1400,
+              "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "battery_kg": {
+              "value": 3500,
+              "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            }
+          },
+          "distribution_kg": {
+            "value": 150,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "maintenance_kg_per_km": {
+            "value": 0.011,
+            "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2025,
+            "region": "中国示例地区"
+          },
+          "replacement_events": [
+            {
+              "id": "battery-1",
+              "distance_km": 120000,
+              "category": "battery_replacement",
+              "emissions_kg": {
+                "value": 2500,
+                "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+                "kind": "synthetic",
+                "year": 2025,
+                "region": "中国示例地区"
+              },
+              "cost": 12000
+            }
+          ],
+          "end_of_life": {
+            "processing_kg": {
+              "value": 300,
+              "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "recycling_credit_kg": {
+              "value": 0,
+              "source": "Original synthetic CN PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+              "kind": "synthetic",
+              "year": 2025,
+              "region": "中国示例地区"
+            },
+            "allocation_method": "cutoff"
+          },
+          "excluded_processes": [
+            "road construction",
+            "charging-station construction",
+            "user travel unrelated to vehicle operation"
+          ],
+          "maintenance_cost_includes_replacements": false,
+          "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+          "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+        }
+      },
+      "lifecycle_total_kg": 34453.0,
+      "lifecycle_g_per_vehicle_km": 191.40555555555557,
+      "lifecycle_g_per_transport_unit": 127.6037037037037,
+      "lifecycle_tco": 173028.0,
+      "lifecycle_equal_service_baseline_id": "sedan-home",
+      "lifecycle_equal_service_saving_kg": 3707.000000000003
+    }
+  ],
+  "sources": [
+    {
+      "id": "synthetic-method",
+      "institution": "项目维护者（合成演示）",
+      "url": "about:blank",
+      "locator": "examples/generate_demo.py：演示参数；并非公开统计或实测",
+      "year": 2025,
+      "region": "中国示例地区",
+      "unit": "kg CO2e/L、kg CO2e/kWh、CNY、km、人、t",
+      "boundary": "使用阶段；燃料假定因子与电力假定因子仅用于方法演示",
+      "reuse": "本项目原创合成数据，CC0-1.0"
+    }
+  ],
+  "analysis_basis": "lifecycle"
+}

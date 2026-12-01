@@ -1,0 +1,1110 @@
+{
+  "schema_version": 1,
+  "scenario_id": "epa-47500-operation-lightweight",
+  "currency": "USD",
+  "currency_year": 2024,
+  "vehicle_count": 10,
+  "evaluation_years": 15.0,
+  "baseline": {
+    "name": "2024 Toyota Prius Prime / PHEV",
+    "manufacturing_kg": 10200.0,
+    "energy_per_100km": {
+      "gasoline": 2.450151909722222,
+      "electricity": 9.009882287441341
+    },
+    "energy_units": {
+      "gasoline": "L",
+      "electricity": "kWh"
+    },
+    "lifecycle": {
+      "schema_version": 1,
+      "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+      "lifetime_km": 289681.92,
+      "lifetime_years": 15.0,
+      "energy_factor_scope": "well_to_wheel",
+      "production": {
+        "materials_kg": {
+          "value": 5300,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "assembly_kg": {
+          "value": 1400,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "battery_kg": {
+          "value": 3500,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        }
+      },
+      "distribution_kg": {
+        "value": 150,
+        "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+        "kind": "synthetic",
+        "year": 2024,
+        "region": "United States (illustrative)"
+      },
+      "maintenance_kg_per_km": {
+        "value": 0.011,
+        "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+        "kind": "synthetic",
+        "year": 2024,
+        "region": "United States (illustrative)"
+      },
+      "replacement_events": [
+        {
+          "id": "battery-1",
+          "distance_km": 120000,
+          "category": "battery_replacement",
+          "emissions_kg": {
+            "value": 2500,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "cost": 2000
+        }
+      ],
+      "end_of_life": {
+        "processing_kg": {
+          "value": 300,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "recycling_credit_kg": {
+          "value": 0,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "allocation_method": "cutoff"
+      },
+      "excluded_processes": [
+        "road construction",
+        "charging-station construction",
+        "user travel unrelated to vehicle operation"
+      ],
+      "maintenance_cost_includes_replacements": false,
+      "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+      "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+    }
+  },
+  "improved": {
+    "name": "2024 Toyota Prius Prime / PHEV (synthetic energy-saving counterfactual)",
+    "manufacturing_kg": 10800.0,
+    "energy_per_100km": {
+      "gasoline": 2.450151909722222,
+      "electricity": 8.009882287441341
+    },
+    "energy_units": {
+      "gasoline": "L",
+      "electricity": "kWh"
+    },
+    "lifecycle": {
+      "schema_version": 1,
+      "boundary_id": "vehicle-fuel-cradle-to-grave-v1",
+      "lifetime_km": 289681.92,
+      "lifetime_years": 15.0,
+      "energy_factor_scope": "well_to_wheel",
+      "production": {
+        "materials_kg": {
+          "value": 5900.0,
+          "source": "Synthetic counterfactual: baseline material inventory plus additional manufacturing assumption",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "assembly_kg": {
+          "value": 1400,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "battery_kg": {
+          "value": 3500,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        }
+      },
+      "distribution_kg": {
+        "value": 150,
+        "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+        "kind": "synthetic",
+        "year": 2024,
+        "region": "United States (illustrative)"
+      },
+      "maintenance_kg_per_km": {
+        "value": 0.011,
+        "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+        "kind": "synthetic",
+        "year": 2024,
+        "region": "United States (illustrative)"
+      },
+      "replacement_events": [
+        {
+          "id": "battery-1",
+          "distance_km": 120000,
+          "category": "battery_replacement",
+          "emissions_kg": {
+            "value": 2500,
+            "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+            "kind": "synthetic",
+            "year": 2024,
+            "region": "United States (illustrative)"
+          },
+          "cost": 2000
+        }
+      ],
+      "end_of_life": {
+        "processing_kg": {
+          "value": 300,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "recycling_credit_kg": {
+          "value": 0,
+          "source": "Original synthetic US PHEV lifecycle scenario in examples/lifecycle_demo.py; not manufacturer/EPA/Audi data, GREET output, or an ISO verification",
+          "kind": "synthetic",
+          "year": 2024,
+          "region": "United States (illustrative)"
+        },
+        "allocation_method": "cutoff"
+      },
+      "excluded_processes": [
+        "road construction",
+        "charging-station construction",
+        "user travel unrelated to vehicle operation"
+      ],
+      "maintenance_cost_includes_replacements": false,
+      "factor_assumption_note": "For this synthetic lifecycle scenario, the existing demonstration energy factors are explicitly treated as bundled well-to-wheel CO2e factors, used once. They are not verified full fuel-cycle factors for the real vehicle; replace them with sourced, boundary-compatible factors before drawing empirical conclusions.",
+      "powertrain_assumption": "PHEV: initial battery is separately listed; replacement emissions include the replaced component's production and disposal and are not added again in final disposal."
+    }
+  },
+  "stages": [
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 18.019764574882682
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 16.019764574882682
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0.0
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 18.019764574882682
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 16.019764574882682
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0.0
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 18.019764574882682
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 16.019764574882682
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0.0
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 18.019764574882682
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 16.019764574882682
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0.0
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 18.019764574882682
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 16.019764574882682
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0.0
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 18.019764574882682
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 16.019764574882682
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0.0
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 18.019764574882682
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 16.019764574882682
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0.0
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 18.019764574882682
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 16.019764574882682
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0.0
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 18.019764574882682
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 16.019764574882682
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0.0
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 18.019764574882682
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 16.019764574882682
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0.0
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 18.019764574882682
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 16.019764574882682
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0.0
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 18.019764574882682
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 16.019764574882682
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0.0
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 18.019764574882682
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 16.019764574882682
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0.0
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 18.019764574882682
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 16.019764574882682
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0.0
+      }
+    },
+    {
+      "distance_km": 9656.064,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 18.019764574882682
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 0,
+        "electricity": 16.019764574882682
+      }
+    },
+    {
+      "distance_km": 9656.063999999793,
+      "factors": {
+        "gasoline": {
+          "value": 3,
+          "unit": "kg CO2e/L",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        },
+        "electricity": {
+          "value": 0.4,
+          "unit": "kg CO2e/kWh",
+          "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+        }
+      },
+      "baseline_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0
+      },
+      "improved_energy_per_100km": {
+        "gasoline": 4.900303819444444,
+        "electricity": 0.0
+      }
+    }
+  ],
+  "provenance": {
+    "vehicle_id": "epa-47500",
+    "source_scenario_id": "epa-47500-operation",
+    "assumption_kind": "synthetic",
+    "note": "Synthetic manufacturing emissions and reduction of 1 kWh/100 km in electricity; other energy unchanged. Mode-specific consumption is reduced proportionally to preserve the assumed distance mix. Not an observed retrofit effect.",
+    "source_ids": [
+      "epa-47500",
+      "epa-47500",
+      "us-assumptions"
+    ],
+    "sources": [
+      {
+        "id": "epa-47500",
+        "institution": "US EPA / US Department of Energy, FuelEconomy.gov",
+        "url": "https://www.fueleconomy.gov/ws/rest/vehicle/47500",
+        "locator": "MY2024 vehicle record 47500; source-native fields: {\"comb08\": 48, \"comb08_unit\": \"US mpg, charge-sustaining mode\", \"combE\": 29, \"combE_unit\": \"kWh/100 mi, charge-depleting mode\", \"combinedCD\": 0, \"combinedCD_unit\": \"USgal/100 mi\", \"combinedUF\": 0.677, \"phevComb\": 79, \"phevComb_unit\": \"MPGe, not gasoline mpg\", \"rangeA\": 40, \"rangeA_unit\": \"mi\", \"phevBlended\": true}",
+        "year": 2024,
+        "region": "United States",
+        "unit": "mpg (US); kWh/100 mi; MPGe where explicitly noted",
+        "boundary": "EPA nominal fuel economy and mode-specific energy, not harmonized CO2e factors",
+        "reuse": "US federal factual vehicle data; retain official attribution and field definitions; no logos or full source document redistributed"
+      },
+      {
+        "id": "us-assumptions",
+        "institution": "Project contributors (synthetic assumptions)",
+        "url": "about:blank",
+        "locator": "examples/generate_us.py: US operating conditions and hypothetical commercial variants",
+        "year": 2024,
+        "region": "United States (illustrative)",
+        "unit": "USD; USgal; kWh; mi; metric tonnes internally",
+        "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+        "reuse": "Original synthetic data: CC0-1.0"
+      }
+    ],
+    "lifecycle_assumptions": "Both scenarios retain explicitly shared distribution, maintenance, replacement and end-of-life assumptions; the chosen energy rate and material production delta differ. All demo lifecycle quantities are synthetic, including official-vehicle operating scenarios.",
+    "omitted_events_after_lifetime": [],
+    "inventory_coverage": "complete under the declared boundary only"
+  }
+}
