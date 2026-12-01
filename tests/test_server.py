@@ -48,6 +48,28 @@ class ServerTests(unittest.TestCase):
             urllib.request.urlopen(self.base + "/../LICENSE")
         self.assertEqual(err.exception.code, 404)
 
+    def test_english_us_route_and_dataset(self):
+        with urllib.request.urlopen(self.base + "/?lang=en&market=US") as r:
+            html = r.read().decode("utf-8")
+            self.assertIn('lang="en"', html)
+            self.assertIn('name="default-market" content="US"', html)
+        with urllib.request.urlopen(self.base + "/api/demo?market=US") as r:
+            self.assertEqual(len(json.load(r)["vehicles"]), 36)
+
+    def test_english_us_native_api_and_invalid_boolean(self):
+        data = load_dataset(market="US")
+        body = {"dataset": data, "scenario_ids": ["epa-47343-operation"], "lang": "en", "units": "us", "display_inputs": True, "overrides": {"epa-47343-operation": {"annual_distance": 12000, "prices": {"gasoline": 3.5}}}}
+        req = urllib.request.Request(self.base + "/api/calculate", json.dumps(body).encode(), {"Content-Type": "application/json", "X-Language": "en"})
+        with urllib.request.urlopen(req) as r:
+            row = json.load(r)["rows"][0]
+            self.assertAlmostEqual(row["annual_energy_cost"], 12000 / 35 * 3.5)
+            self.assertNotIn("tco_cny", row)
+        body["overrides"]["epa-47343-operation"]["annual_distance"] = True
+        req = urllib.request.Request(self.base + "/api/calculate", json.dumps(body).encode(), {"Content-Type": "application/json", "X-Language": "en"})
+        with self.assertRaises(urllib.error.HTTPError) as err:
+            urllib.request.urlopen(req)
+        self.assertNotRegex(json.load(err.exception)["error"], r"[\u4e00-\u9fff]")
+
 
 if __name__ == "__main__":
     unittest.main()

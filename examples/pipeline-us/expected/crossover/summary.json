@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "scenario_id": "epa-47343-operation-lightweight",
+  "units": {
+    "distance": "km",
+    "emissions": "kg CO2e/vehicle",
+    "net_abatement": "kg CO2e/vehicle"
+  },
+  "horizon_km": 96560.64,
+  "equality_points_km": [
+    20000.000000000015
+  ],
+  "equality_intervals_km": [],
+  "sustained_breakeven_km": 20000.000000000015,
+  "sustained_breakeven_scope": "Through the supplied observation horizon only; equality included",
+  "status": "Break-even reached within horizon",
+  "language": "en",
+  "display": {
+    "distance_unit": "mi",
+    "horizon_distance": 59999.99999999999,
+    "equality_points": [
+      12427.423844746687
+    ],
+    "equality_intervals": [],
+    "sustained_breakeven_distance": 12427.423844746687
+  },
+  "baseline_total_kg": 25467.832032,
+  "improved_total_kg": 23171.012832,
+  "net_abatement_kg": 2296.819199999998,
+  "vehicle_count": 10,
+  "evaluation_years": 5.0,
+  "currency": "USD",
+  "segments": [
+    {
+      "stage_index": 0,
+      "stage_name": "Stage 1",
+      "start_km": 0.0,
+      "end_km": 96560.64,
+      "distance_km": 96560.64,
+      "baseline_kg_per_km": 0.2016125,
+      "improved_kg_per_km": 0.1716125,
+      "baseline_use_kg": 19467.832032,
+      "improved_use_kg": 16571.012832,
+      "baseline_total_kg": 25467.832032,
+      "improved_total_kg": 23171.012832,
+      "net_abatement_kg": 2296.819199999998
+    }
+  ],
+  "points": [
+    {
+      "distance_km": 0.0,
+      "baseline_kg": 6000.0,
+      "improved_kg": 6600.0,
+      "net_abatement_kg": -600.0
+    },
+    {
+      "distance_km": 96560.64,
+      "baseline_kg": 25467.832032,
+      "improved_kg": 23171.012832,
+      "net_abatement_kg": 2296.819199999998
+    }
+  ],
+  "input": {
+    "schema_version": 1,
+    "scenario_id": "epa-47343-operation-lightweight",
+    "currency": "USD",
+    "currency_year": 2024,
+    "vehicle_count": 10,
+    "evaluation_years": 5.0,
+    "baseline": {
+      "name": "2024 Toyota Corolla / ICE",
+      "manufacturing_kg": 6000.0,
+      "energy_per_100km": {
+        "gasoline": 6.720416666666666
+      },
+      "energy_units": {
+        "gasoline": "L"
+      }
+    },
+    "improved": {
+      "name": "2024 Toyota Corolla / ICE (synthetic energy-saving counterfactual)",
+      "manufacturing_kg": 6600.0,
+      "energy_per_100km": {
+        "gasoline": 5.720416666666666
+      },
+      "energy_units": {
+        "gasoline": "L"
+      }
+    },
+    "stages": [
+      {
+        "distance_km": 96560.64,
+        "factors": {
+          "gasoline": {
+            "value": 3,
+            "unit": "kg CO2e/L",
+            "source": "Project contributors (synthetic assumptions): examples/generate_us.py: US operating conditions and hypothetical commercial variants (about:blank)",
+            "year": 2024,
+            "region": "United States (illustrative)",
+            "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory."
+          }
+        }
+      }
+    ],
+    "provenance": {
+      "vehicle_id": "epa-47343",
+      "source_scenario_id": "epa-47343-operation",
+      "assumption_kind": "synthetic",
+      "note": "Synthetic manufacturing emissions and reduction of 1 L/100 km in gasoline; other energy unchanged. Mode-specific consumption is reduced proportionally to preserve the assumed distance mix. Not an observed retrofit effect.",
+      "source_ids": [
+        "epa-47343",
+        "epa-47343",
+        "us-assumptions"
+      ],
+      "sources": [
+        {
+          "id": "epa-47343",
+          "institution": "US EPA / US Department of Energy, FuelEconomy.gov",
+          "url": "https://www.fueleconomy.gov/ws/rest/vehicle/47343",
+          "locator": "MY2024 vehicle record 47343; source-native fields: {\"comb08\": 35, \"fuel_economy_unit\": \"US mpg\", \"VClass\": \"Compact Cars\", \"displ\": 2.0, \"trany\": \"Automatic (AV-S10)\", \"drive\": \"Front-Wheel Drive\"}",
+          "year": 2024,
+          "region": "United States",
+          "unit": "mpg (US); kWh/100 mi; MPGe where explicitly noted",
+          "boundary": "EPA nominal fuel economy and mode-specific energy, not harmonized CO2e factors",
+          "reuse": "US federal factual vehicle data; retain official attribution and field definitions; no logos or full source document redistributed"
+        },
+        {
+          "id": "us-assumptions",
+          "institution": "Project contributors (synthetic assumptions)",
+          "url": "about:blank",
+          "locator": "examples/generate_us.py: US operating conditions and hypothetical commercial variants",
+          "year": 2024,
+          "region": "United States (illustrative)",
+          "unit": "USD; USgal; kWh; mi; metric tonnes internally",
+          "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+          "reuse": "Original synthetic data: CC0-1.0"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+﻿budget,max_abatement_t,upfront_cost,net_cost,selected_ids
+0,0,0,0,
+3000,4,3000,-900,official-tuning
+5000,10,5000,-1200,delivery-route
+7000,22.968192,7000,2800,benchmark-lightweight
+8000,22.968192,7000,2800,benchmark-lightweight
+10000,26.968192,10000,1900,benchmark-lightweight|official-tuning
+12000,32.968192,12000,1600,benchmark-lightweight|delivery-route

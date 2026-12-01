@@ -1,0 +1,3 @@
+﻿id,group,name,upfront_cost,net_cost,abatement_t,scenario_id,vehicle_count,evaluation_years,currency,currency_year,data_status
+benchmark-lightweight,US passenger fleet retrofit,2024 Toyota Corolla / ICE (synthetic energy-saving counterfactual),7000,2800,22.968192,epa-47343-operation-lightweight,10,5.0,USD,2024,
+delivery-route,Independent delivery fleet,Delivery route optimization,5000,-1200,10,us-independent-delivery,10,5,USD,2024,Synthetic example

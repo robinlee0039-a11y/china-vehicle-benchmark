@@ -1,12 +1,18 @@
 {
   "schema_version": 1,
+  "lang": "zh",
+  "display_units": "metric",
   "configuration_count": 3,
   "scenario_count": 3,
   "sample_only": true,
   "currency": "CNY",
+  "currencies": [
+    "CNY"
+  ],
   "rows": [
     {
       "scenario_id": "sedan-home",
+      "market": "CN",
       "vehicle_id": "sedan",
       "name": "示例汽油轿车",
       "use": "家庭出行",
@@ -33,17 +39,17 @@
       },
       "annual_emissions_kg": 1950.0,
       "g_per_vehicle_km": 162.5,
-      "annual_energy_cost_cny": 6240.0,
-      "cny_per_vehicle_km": 0.52,
+      "annual_energy_cost": 6240.0,
+      "cost_per_vehicle_km": 0.52,
       "transport_work": 18000.0,
       "transport_unit": "人公里",
       "g_per_transport_unit": 108.33333333333333,
-      "cny_per_transport_unit": 0.3466666666666667,
+      "cost_per_transport_unit": 0.3466666666666667,
       "occupancy": 1.5,
       "payload_t": null,
       "empty_ratio": 0.0,
       "evaluation_years": 5.0,
-      "tco_cny": 118700.0,
+      "tco": 118700.0,
       "cost": {
         "purchase": 100000,
         "maintenance_per_year": 2500,
@@ -76,12 +82,39 @@
         }
       ],
       "missing": [],
+      "annual_energy_cost_cny": 6240.0,
+      "cny_per_vehicle_km": 0.52,
+      "cny_per_transport_unit": 0.3466666666666667,
+      "tco_cny": 118700.0,
       "equal_service_baseline_id": "sedan-home",
       "equal_service_annual_saving_kg": 0.0,
-      "equal_service_reference_work": 18000.0
+      "equal_service_reference_work": 18000.0,
+      "display": {
+        "units": "metric",
+        "distance_unit": "km",
+        "currency": "CNY",
+        "annual_distance": 12000.0,
+        "g_per_vehicle_distance": 162.5,
+        "cost_per_vehicle_distance": 0.52,
+        "energy_per_100_distance": {
+          "gasoline": 6.5
+        },
+        "energy_units": {
+          "gasoline": "L"
+        },
+        "gasoline_mpg": null,
+        "diesel_mpg": null,
+        "payload": null,
+        "payload_unit": "metric tonne",
+        "transport_work": 18000.0,
+        "transport_unit": "passenger-km",
+        "g_per_transport_unit": 108.33333333333333,
+        "cost_per_transport_unit": 0.3466666666666667
+      }
     },
     {
       "scenario_id": "electric-sedan-home",
+      "market": "CN",
       "vehicle_id": "electric-sedan",
       "name": "示例纯电轿车",
       "use": "家庭出行",
@@ -108,17 +141,17 @@
       },
       "annual_emissions_kg": 924.0000000000001,
       "g_per_vehicle_km": 77.00000000000001,
-      "annual_energy_cost_cny": 1344.0,
-      "cny_per_vehicle_km": 0.112,
+      "annual_energy_cost": 1344.0,
+      "cost_per_vehicle_km": 0.112,
       "transport_work": 18000.0,
       "transport_unit": "人公里",
       "g_per_transport_unit": 51.33333333333334,
-      "cny_per_transport_unit": 0.07466666666666667,
+      "cost_per_transport_unit": 0.07466666666666667,
       "occupancy": 1.5,
       "payload_t": null,
       "empty_ratio": 0.0,
       "evaluation_years": 5.0,
-      "tco_cny": 114220.0,
+      "tco": 114220.0,
       "cost": {
         "purchase": 120000,
         "maintenance_per_year": 2500,
@@ -151,12 +184,39 @@
         }
       ],
       "missing": [],
+      "annual_energy_cost_cny": 1344.0,
+      "cny_per_vehicle_km": 0.112,
+      "cny_per_transport_unit": 0.07466666666666667,
+      "tco_cny": 114220.0,
       "equal_service_baseline_id": "sedan-home",
       "equal_service_annual_saving_kg": 1025.9999999999998,
-      "equal_service_reference_work": 18000.0
+      "equal_service_reference_work": 18000.0,
+      "display": {
+        "units": "metric",
+        "distance_unit": "km",
+        "currency": "CNY",
+        "annual_distance": 12000.0,
+        "g_per_vehicle_distance": 77.00000000000001,
+        "cost_per_vehicle_distance": 0.112,
+        "energy_per_100_distance": {
+          "electricity": 14.000000000000002
+        },
+        "energy_units": {
+          "electricity": "kWh"
+        },
+        "gasoline_mpg": null,
+        "diesel_mpg": null,
+        "payload": null,
+        "payload_unit": "metric tonne",
+        "transport_work": 18000.0,
+        "transport_unit": "passenger-km",
+        "g_per_transport_unit": 51.33333333333334,
+        "cost_per_transport_unit": 0.07466666666666667
+      }
     },
     {
       "scenario_id": "phev-sedan-home",
+      "market": "CN",
       "vehicle_id": "phev-sedan",
       "name": "示例轿车 · 插电混动 PHEV",
       "use": "家庭出行",
@@ -185,17 +245,17 @@
       },
       "annual_emissions_kg": 1288.2,
       "g_per_vehicle_km": 107.35,
-      "annual_energy_cost_cny": 3235.2,
-      "cny_per_vehicle_km": 0.2696,
+      "annual_energy_cost": 3235.2,
+      "cost_per_vehicle_km": 0.2696,
       "transport_work": 18000.0,
       "transport_unit": "人公里",
       "g_per_transport_unit": 71.56666666666666,
-      "cny_per_transport_unit": 0.17973333333333333,
+      "cost_per_transport_unit": 0.17973333333333333,
       "occupancy": 1.5,
       "payload_t": null,
       "empty_ratio": 0.0,
       "evaluation_years": 5.0,
-      "tco_cny": 103676.0,
+      "tco": 103676.0,
       "cost": {
         "purchase": 100000,
         "maintenance_per_year": 2500,
@@ -235,9 +295,37 @@
         }
       ],
       "missing": [],
+      "annual_energy_cost_cny": 3235.2,
+      "cny_per_vehicle_km": 0.2696,
+      "cny_per_transport_unit": 0.17973333333333333,
+      "tco_cny": 103676.0,
       "equal_service_baseline_id": "sedan-home",
       "equal_service_annual_saving_kg": 661.8,
-      "equal_service_reference_work": 18000.0
+      "equal_service_reference_work": 18000.0,
+      "display": {
+        "units": "metric",
+        "distance_unit": "km",
+        "currency": "CNY",
+        "annual_distance": 12000.0,
+        "g_per_vehicle_distance": 107.35,
+        "cost_per_vehicle_distance": 0.2696,
+        "energy_per_100_distance": {
+          "gasoline": 2.6,
+          "electricity": 7.7
+        },
+        "energy_units": {
+          "gasoline": "L",
+          "electricity": "kWh"
+        },
+        "gasoline_mpg": null,
+        "diesel_mpg": null,
+        "payload": null,
+        "payload_unit": "metric tonne",
+        "transport_work": 18000.0,
+        "transport_unit": "passenger-km",
+        "g_per_transport_unit": 71.56666666666666,
+        "cost_per_transport_unit": 0.17973333333333333
+      }
     }
   ],
   "sources": [

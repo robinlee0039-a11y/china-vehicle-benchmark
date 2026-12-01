@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "market": "US",
+  "language": "en",
+  "horizon_miles": 60000,
+  "horizon_km": 96560.64,
+  "net_abatement_kg_per_vehicle": 2296.8192,
+  "vehicle_count": 10,
+  "fleet_metric_tonnes_CO2e": 22.968192,
+  "currency": "USD",
+  "currency_year": 2024,
+  "budget_abatement_t": 32.968192,
+  "budget_net_cost": 1600,
+  "target_abatement_t": 14,
+  "target_net_cost": -2100,
+  "data_note": "EPA nominal fuel economy; all retrofit, emissions-factor, operating and investment assumptions are illustrative.",
+  "execution": "Three installed CLIs executed in isolated Python subprocesses, entirely offline."
+}

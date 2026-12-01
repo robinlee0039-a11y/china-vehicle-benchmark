@@ -1,5 +1,11 @@
 # 中国车型减碳与经济性分析
 
+[English / United States](README.en.md) · 0.2.0 支持独立切换界面语言与市场。美国版使用 USD、英里、USgal 与实际短吨载荷，内部及跨项目交换保持 SI；不进行隐式汇率换算。
+
+```bash
+python -m china_vehicle_benchmark serve --lang en --market US
+```
+
 一个可离线运行的中文研究台，用相同运输任务比较车辆使用阶段排放、能源费和总拥有成本。原生 Python 计算、浏览器交互，没有运行时第三方依赖、CDN 或遥测。
 
 ![从演示数据生成的运行排放比较](examples/comparison.svg)

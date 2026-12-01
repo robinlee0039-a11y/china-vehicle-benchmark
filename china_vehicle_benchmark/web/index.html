@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中国车型 · 运行研究台</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<head><meta charset="utf-8"><meta name="default-lang" content="zh"><meta name="default-market" content="CN"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中国车型 · 运行研究台</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
 <body>
-<header class="masthead"><div class="mark" aria-hidden="true"><span></span><span></span><span></span></div><div><strong>中国车型</strong><span class="brand-sub">运行研究台</span></div><div class="header-end"><span class="offline">本机离线计算</span><button id="restore" class="quiet">恢复演示数据</button><label class="button quiet" for="import-file">导入本地 JSON</label><input type="file" accept=".json,application/json" id="import-file" hidden></div></header>
+<header class="masthead"><div class="mark" aria-hidden="true"><span></span><span></span><span></span></div><div><strong>中国车型</strong><span class="brand-sub">运行研究台</span></div><div class="header-end"><label>语言<select id="language"><option value="zh">中文</option><option value="en">English</option></select></label><label>市场<select id="market"><option value="CN">中国</option><option value="US">美国</option></select></label><span class="offline">本机离线计算</span><button id="restore" class="quiet">恢复演示数据</button><label class="button quiet" for="import-file">导入本地 JSON</label><input type="file" accept=".json,application/json" id="import-file" hidden></div></header>
 <main>
 <section class="intro"><div><p class="intro-kicker">车辆 · 能源 · 运输任务</p><h1>同一程，算清每一份排放。</h1><p>选择车辆和运行场景，把每公里排放、能源费与运输效率放在同一张研究台上。</p></div><div class="coverage"><strong id="coverage-count">—</strong><span>车型配置 / 运行场景</span><small id="dataset-note">正在读取离线数据</small></div></section>
 <div id="notice" class="notice" role="status">演示数据包含合成假设；它们用于验证计算方法，不代表中国车辆总体。</div><p id="error" class="error" role="alert" hidden></p>

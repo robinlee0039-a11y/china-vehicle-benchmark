@@ -1,0 +1,2 @@
+﻿stage_index,stage_name,start_km,end_km,distance_km,baseline_kg_per_km,improved_kg_per_km,baseline_use_kg,improved_use_kg,baseline_total_kg,improved_total_kg,net_abatement_kg
+0,Stage 1,0.0,96560.64,96560.64,0.2016125,0.1716125,19467.832032,16571.012832,25467.832032,23171.012832,2296.819199999998

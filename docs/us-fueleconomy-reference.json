@@ -1,0 +1,113 @@
+{
+  "retrieved_on": "2026-12-01",
+  "publisher": "U.S. DOE / EPA, FuelEconomy.gov, administered by ORNL",
+  "documentation": "https://fueleconomy.gov/feg/ws/index.shtml",
+  "data_terms": "U.S. government factual extracts; retain attribution. Code MIT does not grant rights in third-party trademarks.",
+  "units": {
+    "comb08": "US MPG for gasoline/HEV and charge-sustaining PHEV; MPGe for EV, never gasoline gallons",
+    "combE": "kWh per 100 miles",
+    "combinedCD": "US gallons per 100 miles in charge-depleting mode",
+    "combinedUF": "EPA utility factor (not a physical energy consumption value)",
+    "phevComb": "MPGe; never treat as gasoline MPG"
+  },
+  "operating_assumptions": "Annual mileage, charging shares, prices and costs are user assumptions, not EPA observations.",
+  "records": [
+    {
+      "id": "47343",
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/47343",
+      "raw_xml_sha256": "36f1a2502e0db64884bb4d3bcb05ac12e837ceb4a221d801706bb32b2e91e62b",
+      "fields": {
+        "id": "47343",
+        "year": "2024",
+        "make": "Toyota",
+        "model": "Corolla",
+        "fuelType1": "Regular Gasoline",
+        "VClass": "Compact Cars",
+        "comb08": "35",
+        "comb08U": "35.0",
+        "combE": "0.0",
+        "combinedCD": "0.0",
+        "combinedUF": "0.0",
+        "phevBlended": "false",
+        "phevComb": "0",
+        "drive": "Front-Wheel Drive",
+        "trany": "Automatic (AV-S10)",
+        "modifiedOn": "2024-01-18T00:00:00-05:00"
+      }
+    },
+    {
+      "id": "47909",
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/47909",
+      "raw_xml_sha256": "61af802df72f1c865da6db4e632ce7c2b3a122b9122cfcf6279872475c8109ec",
+      "fields": {
+        "id": "47909",
+        "year": "2024",
+        "make": "Tesla",
+        "model": "Model 3 RWD",
+        "atvType": "EV",
+        "fuelType1": "Electricity",
+        "VClass": "Midsize Cars",
+        "comb08": "132",
+        "comb08U": "132.4508",
+        "combE": "25.4472",
+        "combinedCD": "0.0",
+        "combinedUF": "0.0",
+        "phevBlended": "false",
+        "phevComb": "0",
+        "drive": "Rear-Wheel Drive",
+        "trany": "Automatic (A1)",
+        "modifiedOn": "2024-08-25T00:00:00-04:00"
+      }
+    },
+    {
+      "id": "47243",
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/47243",
+      "raw_xml_sha256": "9626cbd2819191d420c2abe4be2b26e40c99fc2746c802abbf2e964d5ca1a640",
+      "fields": {
+        "id": "47243",
+        "year": "2024",
+        "make": "Toyota",
+        "model": "Prius",
+        "atvType": "Hybrid",
+        "fuelType1": "Regular Gasoline",
+        "VClass": "Midsize Cars",
+        "comb08": "57",
+        "comb08U": "57.0",
+        "combE": "0.0",
+        "combinedCD": "0.0",
+        "combinedUF": "0.0",
+        "phevBlended": "false",
+        "phevComb": "0",
+        "drive": "Front-Wheel Drive",
+        "trany": "Automatic (variable gear ratios)",
+        "modifiedOn": "2024-01-18T00:00:00-05:00"
+      }
+    },
+    {
+      "id": "47500",
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/47500",
+      "raw_xml_sha256": "be7d6ab019ef24d51d1b005c5a036863cda0f9653c6f93df6245a310a4a3ead6",
+      "fields": {
+        "id": "47500",
+        "year": "2024",
+        "make": "Toyota",
+        "model": "Prius Prime",
+        "atvType": "Plug-in Hybrid",
+        "fuelType1": "Regular Gasoline",
+        "fuelType2": "Electricity",
+        "VClass": "Midsize Cars",
+        "comb08": "48",
+        "comb08U": "48.0",
+        "combE": "29.0",
+        "combinedCD": "0.0",
+        "combinedUF": "0.677",
+        "phevBlended": "true",
+        "phevComb": "79",
+        "rangeA": "40",
+        "drive": "Front-Wheel Drive",
+        "trany": "Automatic (variable gear ratios)",
+        "modifiedOn": "2024-01-18T00:00:00-05:00"
+      }
+    }
+  ]
+}

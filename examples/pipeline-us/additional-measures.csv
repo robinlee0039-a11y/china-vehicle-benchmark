@@ -1,0 +1,3 @@
+id,group,name,upfront_cost,net_cost,abatement_t,scenario_id,vehicle_count,evaluation_years,currency,currency_year,data_status
+delivery-route,Independent delivery fleet,Delivery route optimization,5000,-1200,10,us-independent-delivery,10,5,USD,2024,Synthetic example
+official-tuning,Independent service fleet,Service fleet maintenance,3000,-900,4,us-independent-service,10,5,USD,2024,Synthetic example

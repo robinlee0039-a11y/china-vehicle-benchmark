@@ -1,6 +1,6 @@
 # 数据字段与边界（schema_version = 1）
 
-UTF-8 JSON 顶层为 `{schema_version:1, sources:[], vehicles:[], scenarios:[]}`。所有数量必须有限，布尔值不能代替数字。ID 在各表内唯一；缺值用 `null`，禁止用 `0` 表示未知。金额首版统一 CNY；年度与地区来自场景，不据文件目录推断车型年款。
+UTF-8 JSON 顶层为 `{schema_version:1, sources:[], vehicles:[], scenarios:[]}`。所有数量必须有限，布尔值不能代替数字。ID 在各表内唯一；缺值用 `null`，禁止用 `0` 表示未知。金额明确采用 CNY 或 USD，市场与币种匹配；年度与地区来自场景，不据文件目录推断车型年款。
 
 ## sources：来源表
 
@@ -48,7 +48,7 @@ UTF-8 JSON 顶层为 `{schema_version:1, sources:[], vehicles:[], scenarios:[]}`
 | occupancy | 客运平均实际乘员，人；缺数据 null |
 | payload_t | 载货时实际平均吨数，不是额定载重；缺数据 null |
 | empty_ratio | 空驶里程/总里程，0–1；仅货运分母使用 |
-| currency、currency_year | CNY 与统一币值年 |
+| currency、currency_year | CNY/USD 与统一币值年 |
 | evaluation_years | 评价年数，>0 |
 | cost | `{purchase,maintenance_per_year,residual}`，单位 CNY；可缺值 null |
 | energy_kind、price_kind、factor_kind | 各自公开实值 / 用户输入 / 合成示例 |
@@ -71,4 +71,7 @@ UTF-8 JSON 顶层为 `{schema_version:1, sources:[], vehicles:[], scenarios:[]}`
 
 `crossover` 命令导出 schema_version、scenario_id、currency、currency_year、vehicle_count、evaluation_years；baseline/improved 各含 name、manufacturing_kg、energy_per_100km、energy_units；stages 含 distance_km、每能源因子的 value/unit/source/year/region/boundary。provenance 保留原场景、车型、假设及完整来源对象。
 
-快捷对照适用于燃油、纯电、HEV、PHEV。`energy` 指定要减少的能源；未给时优先非零汽油，否则首个非零能源。`reduction` 的单位为所选能源的原单位/100 km，范围 0 至基准能源用量；其余能源不变。制造基准 6000 kg、制造增排 600 kg 与默认节约量 1 都是可改合成输入，不能用作跨动力制造排放事实。分阶段能耗不同的场景拒绝快捷导出，避免把阶段实测错误压成固定能耗。能源因子可随阶段变化。
+快捷对照适用于燃油、纯电、HEV、PHEV。`energy` 指定要减少的能源；未给时优先非零汽油，否则首个非零能源。`reduction` 的单位为所选能源的原单位/100 km，范围 0 至基准能源用量；其余能源不变。制造基准 6000 kg、制造增排 600 kg 与默认节约量 1 都是可改合成输入，不能用作跨动力制造排放事实。分阶段能耗不同的场景保留逐阶段能耗，所选能源按比例减少并保持其他能源和零值模式。能源因子可随阶段变化。
+
+
+0.2.0 美国单位、通用成本字段和本地 API 详见 [English field reference](data-schema.en.md)。USD 行不包含 CNY 命名的兼容字段。

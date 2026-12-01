@@ -1,0 +1,2800 @@
+{
+  "schema_version": 1,
+  "market": "US",
+  "title": "US vehicle operating emissions workbench",
+  "sources": [
+    {
+      "id": "us-assumptions",
+      "institution": "Project contributors (synthetic assumptions)",
+      "url": "about:blank",
+      "locator": "examples/generate_us.py: US operating conditions and hypothetical commercial variants",
+      "year": 2024,
+      "region": "United States (illustrative)",
+      "unit": "USD; USgal; kWh; mi; metric tonnes internally",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "reuse": "Original synthetic data: CC0-1.0"
+    },
+    {
+      "id": "epa-47343",
+      "institution": "US EPA / US Department of Energy, FuelEconomy.gov",
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/47343",
+      "locator": "MY2024 vehicle record 47343; source-native fields: {\"comb08\": 35, \"fuel_economy_unit\": \"US mpg\", \"VClass\": \"Compact Cars\", \"displ\": 2.0, \"trany\": \"Automatic (AV-S10)\", \"drive\": \"Front-Wheel Drive\"}",
+      "year": 2024,
+      "region": "United States",
+      "unit": "mpg (US); kWh/100 mi; MPGe where explicitly noted",
+      "boundary": "EPA nominal fuel economy and mode-specific energy, not harmonized CO2e factors",
+      "reuse": "US federal factual vehicle data; retain official attribution and field definitions; no logos or full source document redistributed"
+    },
+    {
+      "id": "epa-47243",
+      "institution": "US EPA / US Department of Energy, FuelEconomy.gov",
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/47243",
+      "locator": "MY2024 vehicle record 47243; source-native fields: {\"comb08\": 57, \"fuel_economy_unit\": \"US mpg\", \"VClass\": \"Midsize Cars\", \"drive\": \"Front-Wheel Drive\", \"trany\": \"Automatic (variable gear ratios)\"}",
+      "year": 2024,
+      "region": "United States",
+      "unit": "mpg (US); kWh/100 mi; MPGe where explicitly noted",
+      "boundary": "EPA nominal fuel economy and mode-specific energy, not harmonized CO2e factors",
+      "reuse": "US federal factual vehicle data; retain official attribution and field definitions; no logos or full source document redistributed"
+    },
+    {
+      "id": "epa-47909",
+      "institution": "US EPA / US Department of Energy, FuelEconomy.gov",
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/47909",
+      "locator": "MY2024 vehicle record 47909; source-native fields: {\"combE\": 25.4472, \"energy_unit\": \"kWh/100 mi\", \"comb08\": 132, \"comb08_unit\": \"MPGe, not gasoline mpg\", \"drive\": \"Rear-Wheel Drive\", \"trany\": \"Automatic (A1)\"}",
+      "year": 2024,
+      "region": "United States",
+      "unit": "mpg (US); kWh/100 mi; MPGe where explicitly noted",
+      "boundary": "EPA nominal fuel economy and mode-specific energy, not harmonized CO2e factors",
+      "reuse": "US federal factual vehicle data; retain official attribution and field definitions; no logos or full source document redistributed"
+    },
+    {
+      "id": "epa-47500",
+      "institution": "US EPA / US Department of Energy, FuelEconomy.gov",
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/47500",
+      "locator": "MY2024 vehicle record 47500; source-native fields: {\"comb08\": 48, \"comb08_unit\": \"US mpg, charge-sustaining mode\", \"combE\": 29, \"combE_unit\": \"kWh/100 mi, charge-depleting mode\", \"combinedCD\": 0, \"combinedCD_unit\": \"USgal/100 mi\", \"combinedUF\": 0.677, \"phevComb\": 79, \"phevComb_unit\": \"MPGe, not gasoline mpg\", \"rangeA\": 40, \"rangeA_unit\": \"mi\", \"phevBlended\": true}",
+      "year": 2024,
+      "region": "United States",
+      "unit": "mpg (US); kWh/100 mi; MPGe where explicitly noted",
+      "boundary": "EPA nominal fuel economy and mode-specific energy, not harmonized CO2e factors",
+      "reuse": "US federal factual vehicle data; retain official attribution and field definitions; no logos or full source document redistributed"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "us-sedan",
+      "name": "Synthetic sedan / ICE gasoline",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "passenger",
+      "subtype": null,
+      "body": "sedan",
+      "mass_class": null,
+      "structure": "轿车",
+      "powertrain": "ICE gasoline",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "gasoline": 6.5
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-electric-sedan",
+      "name": "Synthetic sedan / BEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "passenger",
+      "subtype": null,
+      "body": "sedan",
+      "mass_class": null,
+      "structure": "轿车",
+      "powertrain": "BEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "electricity": 14
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-suv",
+      "name": "Synthetic SUV / ICE gasoline",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "passenger",
+      "subtype": null,
+      "body": "SUV",
+      "mass_class": null,
+      "structure": "SUV",
+      "powertrain": "ICE gasoline",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "gasoline": 8
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-electric-suv",
+      "name": "Synthetic SUV / BEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "passenger",
+      "subtype": null,
+      "body": "SUV",
+      "mass_class": null,
+      "structure": "SUV",
+      "powertrain": "BEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "electricity": 18
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-mpv",
+      "name": "Synthetic MPV / ICE gasoline",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "passenger",
+      "subtype": null,
+      "body": "MPV",
+      "mass_class": null,
+      "structure": "MPV",
+      "powertrain": "ICE gasoline",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "gasoline": 9
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-light-truck",
+      "name": "Synthetic light truck / BEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "freight",
+      "body": "rigid truck",
+      "mass_class": "light truck",
+      "structure": "普通载货",
+      "powertrain": "BEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "electricity": 38
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-medium-truck",
+      "name": "Synthetic medium truck / ICE diesel",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "freight",
+      "body": "rigid truck",
+      "mass_class": "medium truck",
+      "structure": "普通载货",
+      "powertrain": "ICE diesel",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "diesel": 18
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-heavy-truck",
+      "name": "Synthetic heavy truck / ICE diesel",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "freight",
+      "body": "rigid truck",
+      "mass_class": "heavy truck",
+      "structure": "普通载货",
+      "powertrain": "ICE diesel",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "diesel": 30
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-tractor",
+      "name": "Synthetic heavy semitrailer tractor / ICE diesel",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "freight",
+      "body": "semitrailer tractor",
+      "mass_class": "heavy truck",
+      "structure": "半挂牵引车",
+      "powertrain": "ICE diesel",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "diesel": 35
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-bus",
+      "name": "Synthetic commercial bus / BEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "bus",
+      "body": "commercial bus",
+      "mass_class": null,
+      "structure": "客车",
+      "powertrain": "BEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "electricity": 75
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-hev-sedan",
+      "name": "Synthetic sedan / HEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "passenger",
+      "subtype": null,
+      "body": "sedan",
+      "mass_class": null,
+      "structure": "轿车",
+      "powertrain": "HEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "gasoline": 5.2
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-phev-sedan",
+      "name": "Synthetic sedan / PHEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "passenger",
+      "subtype": null,
+      "body": "sedan",
+      "mass_class": null,
+      "structure": "轿车",
+      "powertrain": "PHEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "gasoline": 2.6,
+        "electricity": 7.7
+      },
+      "energy_units": {
+        "gasoline": "L",
+        "electricity": "kWh"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-hev-suv",
+      "name": "Synthetic SUV / HEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "passenger",
+      "subtype": null,
+      "body": "SUV",
+      "mass_class": null,
+      "structure": "SUV",
+      "powertrain": "HEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "gasoline": 6.4
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-phev-suv",
+      "name": "Synthetic SUV / PHEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "passenger",
+      "subtype": null,
+      "body": "SUV",
+      "mass_class": null,
+      "structure": "SUV",
+      "powertrain": "PHEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "gasoline": 3.2,
+        "electricity": 9.9
+      },
+      "energy_units": {
+        "gasoline": "L",
+        "electricity": "kWh"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-electric-mpv",
+      "name": "Synthetic MPV / BEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "passenger",
+      "subtype": null,
+      "body": "MPV",
+      "mass_class": null,
+      "structure": "MPV",
+      "powertrain": "BEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "electricity": 22
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-hev-mpv",
+      "name": "Synthetic MPV / HEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "passenger",
+      "subtype": null,
+      "body": "MPV",
+      "mass_class": null,
+      "structure": "MPV",
+      "powertrain": "HEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "gasoline": 7.2
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-phev-mpv",
+      "name": "Synthetic MPV / PHEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "passenger",
+      "subtype": null,
+      "body": "MPV",
+      "mass_class": null,
+      "structure": "MPV",
+      "powertrain": "PHEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "gasoline": 3.6,
+        "electricity": 12.1
+      },
+      "energy_units": {
+        "gasoline": "L",
+        "electricity": "kWh"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-ice-light-truck",
+      "name": "Synthetic light truck / ICE diesel",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "freight",
+      "body": "rigid truck",
+      "mass_class": "light truck",
+      "structure": "普通载货",
+      "powertrain": "ICE diesel",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "diesel": 11
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-hev-light-truck",
+      "name": "Synthetic light truck / HEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "freight",
+      "body": "rigid truck",
+      "mass_class": "light truck",
+      "structure": "普通载货",
+      "powertrain": "HEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "diesel": 8.8
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-phev-light-truck",
+      "name": "Synthetic light truck / PHEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "freight",
+      "body": "rigid truck",
+      "mass_class": "light truck",
+      "structure": "普通载货",
+      "powertrain": "PHEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "diesel": 4.4,
+        "electricity": 20.9
+      },
+      "energy_units": {
+        "diesel": "L",
+        "electricity": "kWh"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-electric-medium-truck",
+      "name": "Synthetic medium truck / BEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "freight",
+      "body": "rigid truck",
+      "mass_class": "medium truck",
+      "structure": "普通载货",
+      "powertrain": "BEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "electricity": 65
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-hev-medium-truck",
+      "name": "Synthetic medium truck / HEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "freight",
+      "body": "rigid truck",
+      "mass_class": "medium truck",
+      "structure": "普通载货",
+      "powertrain": "HEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "diesel": 14.4
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-phev-medium-truck",
+      "name": "Synthetic medium truck / PHEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "freight",
+      "body": "rigid truck",
+      "mass_class": "medium truck",
+      "structure": "普通载货",
+      "powertrain": "PHEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "diesel": 7.2,
+        "electricity": 35.75
+      },
+      "energy_units": {
+        "diesel": "L",
+        "electricity": "kWh"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-electric-heavy-truck",
+      "name": "Synthetic heavy truck / BEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "freight",
+      "body": "rigid truck",
+      "mass_class": "heavy truck",
+      "structure": "普通载货",
+      "powertrain": "BEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "electricity": 115
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-hev-heavy-truck",
+      "name": "Synthetic heavy truck / HEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "freight",
+      "body": "rigid truck",
+      "mass_class": "heavy truck",
+      "structure": "普通载货",
+      "powertrain": "HEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "diesel": 24.0
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-phev-heavy-truck",
+      "name": "Synthetic heavy truck / PHEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "freight",
+      "body": "rigid truck",
+      "mass_class": "heavy truck",
+      "structure": "普通载货",
+      "powertrain": "PHEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "diesel": 12.0,
+        "electricity": 63.25
+      },
+      "energy_units": {
+        "diesel": "L",
+        "electricity": "kWh"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-electric-tractor",
+      "name": "Synthetic heavy semitrailer tractor / BEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "freight",
+      "body": "semitrailer tractor",
+      "mass_class": "heavy truck",
+      "structure": "半挂牵引车",
+      "powertrain": "BEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "electricity": 145
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-hev-tractor",
+      "name": "Synthetic heavy semitrailer tractor / HEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "freight",
+      "body": "semitrailer tractor",
+      "mass_class": "heavy truck",
+      "structure": "半挂牵引车",
+      "powertrain": "HEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "diesel": 28.0
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-phev-tractor",
+      "name": "Synthetic heavy semitrailer tractor / PHEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "freight",
+      "body": "semitrailer tractor",
+      "mass_class": "heavy truck",
+      "structure": "半挂牵引车",
+      "powertrain": "PHEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "diesel": 14.0,
+        "electricity": 79.75
+      },
+      "energy_units": {
+        "diesel": "L",
+        "electricity": "kWh"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-ice-bus",
+      "name": "Synthetic commercial bus / ICE diesel",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "bus",
+      "body": "commercial bus",
+      "mass_class": null,
+      "structure": "客车",
+      "powertrain": "ICE diesel",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "diesel": 28
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-hev-bus",
+      "name": "Synthetic commercial bus / HEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "bus",
+      "body": "commercial bus",
+      "mass_class": null,
+      "structure": "客车",
+      "powertrain": "HEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "diesel": 22.4
+      },
+      "energy_units": {
+        "diesel": "L"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "us-phev-bus",
+      "name": "Synthetic commercial bus / PHEV",
+      "original_name": "Hypothetical demonstration, not an on-sale vehicle",
+      "model_year": 2024,
+      "category": "commercial",
+      "subtype": "bus",
+      "body": "commercial bus",
+      "mass_class": null,
+      "structure": "客车",
+      "powertrain": "PHEV",
+      "gross_mass_kg": null,
+      "classification_standard": "Project sample categories; US GVWR class and FMVSS category not verified",
+      "classification_status": "Hypothetical configuration; not an EPA or FMVSS classification determination",
+      "energy_per_100km": {
+        "diesel": 11.2,
+        "electricity": 41.25
+      },
+      "energy_units": {
+        "diesel": "L",
+        "electricity": "kWh"
+      },
+      "energy_kind": "synthetic",
+      "consumption_basis": "synthetic",
+      "test_cycle": "Synthetic matched operating cycle",
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US"
+    },
+    {
+      "id": "epa-47343",
+      "market": "US",
+      "name": "2024 Toyota Corolla / ICE",
+      "original_name": "2024 Toyota Corolla / ICE",
+      "model_year": 2024,
+      "category": "passenger",
+      "subtype": null,
+      "body": "sedan",
+      "mass_class": null,
+      "structure": "passenger car",
+      "powertrain": "ICE gasoline",
+      "gross_mass_kg": null,
+      "classification_standard": "EPA FuelEconomy.gov VClass: Compact Cars; not a Chinese GB/GA classification",
+      "classification_status": "EPA VClass preserved; FMVSS category not independently assessed",
+      "energy_per_100km": {
+        "gasoline": 6.720416666666666
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "energy_kind": "public",
+      "consumption_basis": "nominal",
+      "test_cycle": "EPA combined (nominal)",
+      "source_ids": [
+        "epa-47343"
+      ],
+      "source_native": {
+        "comb08": 35,
+        "fuel_economy_unit": "US mpg",
+        "VClass": "Compact Cars",
+        "displ": 2.0,
+        "trany": "Automatic (AV-S10)",
+        "drive": "Front-Wheel Drive"
+      }
+    },
+    {
+      "id": "epa-47243",
+      "market": "US",
+      "name": "2024 Toyota Prius / HEV",
+      "original_name": "2024 Toyota Prius / HEV",
+      "model_year": 2024,
+      "category": "passenger",
+      "subtype": null,
+      "body": "sedan",
+      "mass_class": null,
+      "structure": "passenger car",
+      "powertrain": "HEV",
+      "gross_mass_kg": null,
+      "classification_standard": "EPA FuelEconomy.gov VClass: Midsize Cars; not a Chinese GB/GA classification",
+      "classification_status": "EPA VClass preserved; FMVSS category not independently assessed",
+      "energy_per_100km": {
+        "gasoline": 4.126571637426901
+      },
+      "energy_units": {
+        "gasoline": "L"
+      },
+      "energy_kind": "public",
+      "consumption_basis": "nominal",
+      "test_cycle": "EPA combined (nominal)",
+      "source_ids": [
+        "epa-47243"
+      ],
+      "source_native": {
+        "comb08": 57,
+        "fuel_economy_unit": "US mpg",
+        "VClass": "Midsize Cars",
+        "drive": "Front-Wheel Drive",
+        "trany": "Automatic (variable gear ratios)"
+      }
+    },
+    {
+      "id": "epa-47909",
+      "market": "US",
+      "name": "2024 Tesla Model 3 RWD / BEV",
+      "original_name": "2024 Tesla Model 3 RWD / BEV",
+      "model_year": 2024,
+      "category": "passenger",
+      "subtype": null,
+      "body": "sedan",
+      "mass_class": null,
+      "structure": "passenger car",
+      "powertrain": "BEV",
+      "gross_mass_kg": null,
+      "classification_standard": "EPA FuelEconomy.gov VClass: Midsize Cars; not a Chinese GB/GA classification",
+      "classification_status": "EPA VClass preserved; FMVSS category not independently assessed",
+      "energy_per_100km": {
+        "electricity": 15.812157003101882
+      },
+      "energy_units": {
+        "electricity": "kWh"
+      },
+      "energy_kind": "public",
+      "consumption_basis": "nominal",
+      "test_cycle": "EPA combined (nominal)",
+      "source_ids": [
+        "epa-47909"
+      ],
+      "source_native": {
+        "combE": 25.4472,
+        "energy_unit": "kWh/100 mi",
+        "comb08": 132,
+        "comb08_unit": "MPGe, not gasoline mpg",
+        "drive": "Rear-Wheel Drive",
+        "trany": "Automatic (A1)"
+      }
+    },
+    {
+      "id": "epa-47500",
+      "market": "US",
+      "name": "2024 Toyota Prius Prime / PHEV",
+      "original_name": "2024 Toyota Prius Prime / PHEV",
+      "model_year": 2024,
+      "category": "passenger",
+      "subtype": null,
+      "body": "sedan",
+      "mass_class": null,
+      "structure": "passenger car",
+      "powertrain": "PHEV",
+      "gross_mass_kg": null,
+      "classification_standard": "EPA FuelEconomy.gov VClass: Midsize Cars; not a Chinese GB/GA classification",
+      "classification_status": "EPA VClass preserved; FMVSS category not independently assessed",
+      "energy_per_100km": {
+        "gasoline": 2.450151909722222,
+        "electricity": 9.009882287441341
+      },
+      "energy_units": {
+        "gasoline": "L",
+        "electricity": "kWh"
+      },
+      "energy_kind": "user",
+      "consumption_basis": "synthetic",
+      "test_cycle": "EPA combined (nominal)",
+      "source_ids": [
+        "epa-47500"
+      ],
+      "source_native": {
+        "comb08": 48,
+        "comb08_unit": "US mpg, charge-sustaining mode",
+        "combE": 29,
+        "combE_unit": "kWh/100 mi, charge-depleting mode",
+        "combinedCD": 0,
+        "combinedCD_unit": "USgal/100 mi",
+        "combinedUF": 0.677,
+        "phevComb": 79,
+        "phevComb_unit": "MPGe, not gasoline mpg",
+        "rangeA": 40,
+        "rangeA_unit": "mi",
+        "phevBlended": true
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "epa-47343-operation",
+      "vehicle_id": "epa-47343",
+      "market": "US",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Personal travel",
+      "annual_km": 19312.128,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "public",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "source_ids": [
+        "epa-47343",
+        "us-assumptions"
+      ],
+      "cost": {
+        "purchase": null,
+        "maintenance_per_year": null,
+        "residual": null
+      },
+      "assumption_note": "12000 mi/year, 1.5 occupants, USD 3.50/USgal and 0.16/kWh are user assumptions; use-phase CO2e uses synthetic harmonized factors, not EPA tailpipe CO2",
+      "stages": [
+        {
+          "name": "Annual nominal operating proxy",
+          "km": 19312.128,
+          "factors": {
+            "gasoline": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "gasoline": 0.9246021832535195
+          }
+        }
+      ]
+    },
+    {
+      "id": "epa-47243-operation",
+      "vehicle_id": "epa-47243",
+      "market": "US",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Personal travel",
+      "annual_km": 19312.128,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "public",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "source_ids": [
+        "epa-47243",
+        "us-assumptions"
+      ],
+      "cost": {
+        "purchase": null,
+        "maintenance_per_year": null,
+        "residual": null
+      },
+      "assumption_note": "12000 mi/year, 1.5 occupants, USD 3.50/USgal and 0.16/kWh are user assumptions; use-phase CO2e uses synthetic harmonized factors, not EPA tailpipe CO2",
+      "stages": [
+        {
+          "name": "Annual nominal operating proxy",
+          "km": 19312.128,
+          "factors": {
+            "gasoline": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "gasoline": 0.9246021832535195
+          }
+        }
+      ]
+    },
+    {
+      "id": "epa-47909-operation",
+      "vehicle_id": "epa-47909",
+      "market": "US",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Personal travel",
+      "annual_km": 19312.128,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "public",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "source_ids": [
+        "epa-47909",
+        "us-assumptions"
+      ],
+      "cost": {
+        "purchase": null,
+        "maintenance_per_year": null,
+        "residual": null
+      },
+      "assumption_note": "12000 mi/year, 1.5 occupants, USD 3.50/USgal and 0.16/kWh are user assumptions; use-phase CO2e uses synthetic harmonized factors, not EPA tailpipe CO2",
+      "stages": [
+        {
+          "name": "Annual nominal operating proxy",
+          "km": 19312.128,
+          "factors": {
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "electricity": 0.16
+          }
+        }
+      ]
+    },
+    {
+      "id": "epa-47500-operation",
+      "vehicle_id": "epa-47500",
+      "market": "US",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Personal travel",
+      "annual_km": 19312.128,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "user",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "source_ids": [
+        "epa-47500",
+        "us-assumptions"
+      ],
+      "cost": {
+        "purchase": null,
+        "maintenance_per_year": null,
+        "residual": null
+      },
+      "assumption_note": "12000 mi/year, 1.5 occupants, USD 3.50/USgal and 0.16/kWh are user assumptions; use-phase CO2e uses synthetic harmonized factors, not EPA tailpipe CO2; illustrative 50% charge-depleting + 50% charge-sustaining distance; EPA combinedUF=.677 retained as source fact, not applied as the assumed share",
+      "stages": [
+        {
+          "name": "Charge-depleting (50% assumed distance)",
+          "km": 9656.064,
+          "energy_per_100km": {
+            "gasoline": 0,
+            "electricity": 18.019764574882682
+          },
+          "factors": {
+            "gasoline": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            },
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "gasoline": 0.9246021832535195,
+            "electricity": 0.16
+          }
+        },
+        {
+          "name": "Charge-sustaining (50% assumed distance)",
+          "km": 9656.064,
+          "energy_per_100km": {
+            "gasoline": 4.900303819444444,
+            "electricity": 0
+          },
+          "factors": {
+            "gasoline": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            },
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "gasoline": 0.9246021832535195,
+            "electricity": 0.16
+          }
+        }
+      ],
+      "test_cycle": "EPA combined (nominal)"
+    },
+    {
+      "id": "us-sedan-operation",
+      "vehicle_id": "us-sedan",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Personal travel",
+      "annual_km": 19312.128,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 30000,
+        "maintenance_per_year": 600,
+        "residual": 6000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 19312.128,
+          "factors": {
+            "gasoline": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "gasoline": 0.9246021832535195
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US",
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
+    },
+    {
+      "id": "us-electric-sedan-operation",
+      "vehicle_id": "us-electric-sedan",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Personal travel",
+      "annual_km": 19312.128,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 30000,
+        "maintenance_per_year": 600,
+        "residual": 6000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 19312.128,
+          "factors": {
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "electricity": 0.16
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US",
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
+    },
+    {
+      "id": "us-suv-operation",
+      "vehicle_id": "us-suv",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Personal travel",
+      "annual_km": 24140.16,
+      "occupancy": 2,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 30000,
+        "maintenance_per_year": 600,
+        "residual": 6000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 24140.16,
+          "factors": {
+            "gasoline": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "gasoline": 0.9246021832535195
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US",
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
+    },
+    {
+      "id": "us-electric-suv-operation",
+      "vehicle_id": "us-electric-suv",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Personal travel",
+      "annual_km": 24140.16,
+      "occupancy": 2,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 30000,
+        "maintenance_per_year": 600,
+        "residual": 6000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 24140.16,
+          "factors": {
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "electricity": 0.16
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US",
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
+    },
+    {
+      "id": "us-mpv-operation",
+      "vehicle_id": "us-mpv",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Personal travel",
+      "annual_km": 28968.192000000003,
+      "occupancy": 3,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 30000,
+        "maintenance_per_year": 600,
+        "residual": 6000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 28968.192000000003,
+          "factors": {
+            "gasoline": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "gasoline": 0.9246021832535195
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US",
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
+    },
+    {
+      "id": "us-light-truck-operation",
+      "vehicle_id": "us-light-truck",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Freight delivery",
+      "annual_km": 80467.20000000001,
+      "occupancy": null,
+      "payload_t": 2,
+      "empty_ratio": 0.2,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 80467.20000000001,
+          "factors": {
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "electricity": 0.16
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US",
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
+    },
+    {
+      "id": "us-medium-truck-operation",
+      "vehicle_id": "us-medium-truck",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Freight delivery",
+      "annual_km": 112654.08,
+      "occupancy": null,
+      "payload_t": 6,
+      "empty_ratio": 0.2,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 112654.08,
+          "factors": {
+            "diesel": {
+              "value": 3.3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "diesel": 0.9246021832535195
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US",
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
+    },
+    {
+      "id": "us-heavy-truck-operation",
+      "vehicle_id": "us-heavy-truck",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Freight delivery",
+      "annual_km": 160934.40000000002,
+      "occupancy": null,
+      "payload_t": 10,
+      "empty_ratio": 0.25,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 160934.40000000002,
+          "factors": {
+            "diesel": {
+              "value": 3.3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "diesel": 0.9246021832535195
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US",
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
+    },
+    {
+      "id": "us-tractor-operation",
+      "vehicle_id": "us-tractor",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Freight delivery",
+      "annual_km": 225308.16,
+      "occupancy": null,
+      "payload_t": 25,
+      "empty_ratio": 0.15,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 225308.16,
+          "factors": {
+            "diesel": {
+              "value": 3.3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "diesel": 0.9246021832535195
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US",
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
+    },
+    {
+      "id": "us-bus-operation",
+      "vehicle_id": "us-bus",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Passenger service",
+      "annual_km": 96560.64,
+      "occupancy": 25,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 96560.64,
+          "factors": {
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "electricity": 0.16
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "market": "US",
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices"
+    },
+    {
+      "id": "us-hev-sedan-operation",
+      "vehicle_id": "us-hev-sedan",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Personal travel",
+      "annual_km": 19312.128,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 30000,
+        "maintenance_per_year": 600,
+        "residual": 6000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 19312.128,
+          "factors": {
+            "gasoline": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "gasoline": 0.9246021832535195
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-phev-sedan-operation",
+      "vehicle_id": "us-phev-sedan",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Personal travel",
+      "annual_km": 19312.128,
+      "occupancy": 1.5,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 30000,
+        "maintenance_per_year": 600,
+        "residual": 6000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 19312.128,
+          "factors": {
+            "gasoline": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            },
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "gasoline": 0.9246021832535195,
+            "electricity": 0.16
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-hev-suv-operation",
+      "vehicle_id": "us-hev-suv",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Personal travel",
+      "annual_km": 24140.16,
+      "occupancy": 2,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 30000,
+        "maintenance_per_year": 600,
+        "residual": 6000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 24140.16,
+          "factors": {
+            "gasoline": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "gasoline": 0.9246021832535195
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-phev-suv-operation",
+      "vehicle_id": "us-phev-suv",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Personal travel",
+      "annual_km": 24140.16,
+      "occupancy": 2,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 30000,
+        "maintenance_per_year": 600,
+        "residual": 6000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 24140.16,
+          "factors": {
+            "gasoline": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            },
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "gasoline": 0.9246021832535195,
+            "electricity": 0.16
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-electric-mpv-operation",
+      "vehicle_id": "us-electric-mpv",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Personal travel",
+      "annual_km": 28968.192000000003,
+      "occupancy": 3,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 30000,
+        "maintenance_per_year": 600,
+        "residual": 6000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 28968.192000000003,
+          "factors": {
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "electricity": 0.16
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-hev-mpv-operation",
+      "vehicle_id": "us-hev-mpv",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Personal travel",
+      "annual_km": 28968.192000000003,
+      "occupancy": 3,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 30000,
+        "maintenance_per_year": 600,
+        "residual": 6000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 28968.192000000003,
+          "factors": {
+            "gasoline": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "gasoline": 0.9246021832535195
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-phev-mpv-operation",
+      "vehicle_id": "us-phev-mpv",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Personal travel",
+      "annual_km": 28968.192000000003,
+      "occupancy": 3,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 30000,
+        "maintenance_per_year": 600,
+        "residual": 6000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 28968.192000000003,
+          "factors": {
+            "gasoline": {
+              "value": 3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            },
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "gasoline": 0.9246021832535195,
+            "electricity": 0.16
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-ice-light-truck-operation",
+      "vehicle_id": "us-ice-light-truck",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Freight delivery",
+      "annual_km": 80467.20000000001,
+      "occupancy": null,
+      "payload_t": 2,
+      "empty_ratio": 0.2,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 80467.20000000001,
+          "factors": {
+            "diesel": {
+              "value": 3.3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "diesel": 0.9246021832535195
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-hev-light-truck-operation",
+      "vehicle_id": "us-hev-light-truck",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Freight delivery",
+      "annual_km": 80467.20000000001,
+      "occupancy": null,
+      "payload_t": 2,
+      "empty_ratio": 0.2,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 80467.20000000001,
+          "factors": {
+            "diesel": {
+              "value": 3.3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "diesel": 0.9246021832535195
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-phev-light-truck-operation",
+      "vehicle_id": "us-phev-light-truck",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Freight delivery",
+      "annual_km": 80467.20000000001,
+      "occupancy": null,
+      "payload_t": 2,
+      "empty_ratio": 0.2,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 80467.20000000001,
+          "factors": {
+            "diesel": {
+              "value": 3.3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            },
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "diesel": 0.9246021832535195,
+            "electricity": 0.16
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-electric-medium-truck-operation",
+      "vehicle_id": "us-electric-medium-truck",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Freight delivery",
+      "annual_km": 112654.08,
+      "occupancy": null,
+      "payload_t": 6,
+      "empty_ratio": 0.2,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 112654.08,
+          "factors": {
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "electricity": 0.16
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-hev-medium-truck-operation",
+      "vehicle_id": "us-hev-medium-truck",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Freight delivery",
+      "annual_km": 112654.08,
+      "occupancy": null,
+      "payload_t": 6,
+      "empty_ratio": 0.2,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 112654.08,
+          "factors": {
+            "diesel": {
+              "value": 3.3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "diesel": 0.9246021832535195
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-phev-medium-truck-operation",
+      "vehicle_id": "us-phev-medium-truck",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Freight delivery",
+      "annual_km": 112654.08,
+      "occupancy": null,
+      "payload_t": 6,
+      "empty_ratio": 0.2,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 112654.08,
+          "factors": {
+            "diesel": {
+              "value": 3.3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            },
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "diesel": 0.9246021832535195,
+            "electricity": 0.16
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-electric-heavy-truck-operation",
+      "vehicle_id": "us-electric-heavy-truck",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Freight delivery",
+      "annual_km": 160934.40000000002,
+      "occupancy": null,
+      "payload_t": 10,
+      "empty_ratio": 0.25,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 160934.40000000002,
+          "factors": {
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "electricity": 0.16
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-hev-heavy-truck-operation",
+      "vehicle_id": "us-hev-heavy-truck",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Freight delivery",
+      "annual_km": 160934.40000000002,
+      "occupancy": null,
+      "payload_t": 10,
+      "empty_ratio": 0.25,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 160934.40000000002,
+          "factors": {
+            "diesel": {
+              "value": 3.3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "diesel": 0.9246021832535195
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-phev-heavy-truck-operation",
+      "vehicle_id": "us-phev-heavy-truck",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Freight delivery",
+      "annual_km": 160934.40000000002,
+      "occupancy": null,
+      "payload_t": 10,
+      "empty_ratio": 0.25,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 160934.40000000002,
+          "factors": {
+            "diesel": {
+              "value": 3.3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            },
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "diesel": 0.9246021832535195,
+            "electricity": 0.16
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-electric-tractor-operation",
+      "vehicle_id": "us-electric-tractor",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Freight delivery",
+      "annual_km": 225308.16,
+      "occupancy": null,
+      "payload_t": 25,
+      "empty_ratio": 0.15,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 225308.16,
+          "factors": {
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "electricity": 0.16
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-hev-tractor-operation",
+      "vehicle_id": "us-hev-tractor",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Freight delivery",
+      "annual_km": 225308.16,
+      "occupancy": null,
+      "payload_t": 25,
+      "empty_ratio": 0.15,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 225308.16,
+          "factors": {
+            "diesel": {
+              "value": 3.3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "diesel": 0.9246021832535195
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-phev-tractor-operation",
+      "vehicle_id": "us-phev-tractor",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Freight delivery",
+      "annual_km": 225308.16,
+      "occupancy": null,
+      "payload_t": 25,
+      "empty_ratio": 0.15,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 225308.16,
+          "factors": {
+            "diesel": {
+              "value": 3.3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            },
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "diesel": 0.9246021832535195,
+            "electricity": 0.16
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-ice-bus-operation",
+      "vehicle_id": "us-ice-bus",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Passenger service",
+      "annual_km": 96560.64,
+      "occupancy": 25,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 96560.64,
+          "factors": {
+            "diesel": {
+              "value": 3.3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "diesel": 0.9246021832535195
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-hev-bus-operation",
+      "vehicle_id": "us-hev-bus",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Passenger service",
+      "annual_km": 96560.64,
+      "occupancy": 25,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 96560.64,
+          "factors": {
+            "diesel": {
+              "value": 3.3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "diesel": 0.9246021832535195
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    },
+    {
+      "id": "us-phev-bus-operation",
+      "vehicle_id": "us-phev-bus",
+      "region": "United States (illustrative)",
+      "year": 2024,
+      "currency": "USD",
+      "currency_year": 2024,
+      "use": "Passenger service",
+      "annual_km": 96560.64,
+      "occupancy": 25,
+      "payload_t": null,
+      "empty_ratio": 0,
+      "evaluation_years": 5,
+      "energy_kind": "synthetic",
+      "price_kind": "user",
+      "factor_kind": "synthetic",
+      "boundary": "Synthetic harmonized well-to-wheel CO2e: gasoline 3 kg/L; diesel 3.3 kg/L; electricity 0.4 kg/kWh. Not EPA tailpipe CO2 or a certified lifecycle inventory.",
+      "cost": {
+        "purchase": 100000,
+        "maintenance_per_year": 3000,
+        "residual": 20000.0
+      },
+      "stages": [
+        {
+          "name": "Annual operation",
+          "km": 96560.64,
+          "factors": {
+            "diesel": {
+              "value": 3.3,
+              "unit": "kg CO2e/L",
+              "source_id": "us-assumptions"
+            },
+            "electricity": {
+              "value": 0.4,
+              "unit": "kg CO2e/kWh",
+              "source_id": "us-assumptions"
+            }
+          },
+          "prices": {
+            "diesel": 0.9246021832535195,
+            "electricity": 0.16
+          }
+        }
+      ],
+      "source_ids": [
+        "us-assumptions"
+      ],
+      "assumption_note": "Synthetic US operating conditions; no currency conversion from Chinese prices",
+      "market": "US"
+    }
+  ]
+}
